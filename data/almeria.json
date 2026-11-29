@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:48:09+00:00",
+  "updated": "2026-11-29T14:48:43+00:00",
   "stats": [
     {
       "value": "1.120 M€",
@@ -7,13 +7,6 @@
       "source": "El Español, 2 nov",
       "url": "https://www.elespanol.com/invertia/economia/20261102/invernaderos-almerienses-sin-armas-plaga-arrasa-pimiento-anuales-juego/1003744442197_0.html",
       "date": "2026-11-02"
-    },
-    {
-      "value": "−9,8 %",
-      "label": "Producción de la campaña 2025/26 (estimación de un consultor)",
-      "source": "HortiDaily, 29 oct",
-      "url": "https://www.hortidaily.com/article/9887461/examining-almeria-s-2025-26-season-and-2026-27-outlook/",
-      "date": "2026-10-29"
     },
     {
       "value": "2,06 €/kg",
@@ -24,6 +17,17 @@
     }
   ],
   "items": [
+    {
+      "id": "spain-s-agriculture-minister-rules-out-a-pepper-sh-2026-11-27",
+      "date": "2026-11-27",
+      "title": "El ministro descarta una escasez de pimiento en Europa por la plaga de trips en Almería",
+      "summary": "Luis Planas descarta que la plaga de trips que afecta a la horticultura almeriense provoque una falta de producto en los mercados europeos. Sin embargo, reconoce que la plaga encarece la producción y reduce la rentabilidad de las explotaciones. Lo dijo durante una visita que realizó a una explotación.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9896908/spain-s-agriculture-minister-rules-out-a-pepper-shortage-caused-by-thrips/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "el-thrips-parvispinus-tensiona-el-mercado-del-pimi-2026-11-27",
       "date": "2026-11-27",
@@ -177,20 +181,9 @@
       "source": "El Español (Invertia)",
       "url": "https://www.elespanol.com/invertia/economia/20261102/invernaderos-almerienses-sin-armas-plaga-arrasa-pimiento-anuales-juego/1003744442197_0.html",
       "status": "revisada"
-    },
-    {
-      "id": "balance-perspectivas-2026-10-29",
-      "date": "2026-10-29",
-      "tag": "mercados",
-      "importancia": 4,
-      "title": "Balance de la campaña 2025/26 en Almería: menos producción, precios más altos y el pimiento bajo presión",
-      "summary": "Un consultor que visitó la provincia cifra la caída de producción en un 9,8 % (pimiento −16 %, tomate −17,3 %), con un valor cercano a 3.900 millones compensado por los precios. Para 2026/27 apunta a un 5-10 % menos de superficie de pimiento California y trasplantes unas dos semanas más tarde por el trips. Es una valoración personal, no un dato oficial.",
-      "source": "HortiDaily (Alberto Lizarraga)",
-      "url": "https://www.hortidaily.com/article/9887461/examining-almeria-s-2025-26-season-and-2026-27-outlook/",
-      "status": "revisada"
     }
   ],
-  "checked": "2026-11-28T14:48:09+00:00",
+  "checked": "2026-11-29T14:48:43+00:00",
   "charts": [
     {
       "id": "precios",
@@ -239,32 +232,6 @@
           "label": "Calabacín",
           "value": 0.46,
           "src": "Coexphal, semana 40"
-        }
-      ]
-    },
-    {
-      "id": "campana",
-      "title": "Producción 2025/26 frente a la campaña anterior",
-      "unit": "%",
-      "date": "2026-10-29",
-      "decimals": 1,
-      "signed": true,
-      "intro": "Estimación de un consultor publicada en HortiDaily; no es un dato oficial.",
-      "bars": [
-        {
-          "label": "Total provincia",
-          "value": -9.8,
-          "src": "HortiDaily, 29 oct"
-        },
-        {
-          "label": "Pimiento",
-          "value": -16.0,
-          "src": "HortiDaily, 29 oct"
-        },
-        {
-          "label": "Tomate",
-          "value": -17.3,
-          "src": "HortiDaily, 29 oct"
         }
       ]
     }

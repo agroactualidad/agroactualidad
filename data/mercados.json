@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T14:48:09+00:00",
-  "checked": "2026-11-28T14:48:09+00:00",
+  "updated": "2026-11-29T14:48:43+00:00",
+  "checked": "2026-11-29T14:48:43+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,18 @@
     }
   ],
   "items": [
+    {
+      "id": "m-hay-una-buena-demanda-de-lichis-sudafricanos-pero-2026-11-27",
+      "date": "2026-11-27",
+      "title": "Sudáfrica vive a pleno rendimiento su temporada de lichis con buena demanda, pero el transporte aéreo es un reto",
+      "summary": "La campaña de lichis sudafricana alcanza su máximo ritmo, según la empresa holandesa N&K, con variedades tempranas ya en el mercado y volúmenes importantes de la variedad principal a partir de ahora. La demanda es buena, aunque garantizar capacidad de transporte aéreo sigue siendo un desafío.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9896081/hay-una-buena-demanda-de-lichis-sudafricanos-pero-garantizar-la-capacidad-de-transporte-aereo-sigue-suponiendo-un-reto/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-sud-frica-exporta-18-128-toneladas-de-ar-ndanos-y-2026-11-27",
       "date": "2026-11-27",
@@ -1211,18 +1223,6 @@
       "summary": "Vicasol explica que el trasplante se retrasó por las plagas y el calor, así que el volumen no llegó hasta mediados de noviembre en vez de las semanas 44-45. Los precios citados rondan 2,06 €/kg en plum y 2,11 €/kg en rama, muy por encima de la media de tres años.",
       "source": "HortiDaily (Vicasol)",
       "url": "https://www.hortidaily.com/article/9888140/delay-in-spain-s-tomato-season-and-low-supply-across-europe-continue-to-drive-prices-up/",
-      "status": "revisada"
-    },
-    {
-      "id": "balance-perspectivas-2026-10-29",
-      "date": "2026-10-29",
-      "ambito": "almeria",
-      "tag": "mercados",
-      "importancia": 4,
-      "title": "Balance 2025/26: menos producción, precios más altos y pimiento bajo presión",
-      "summary": "Un consultor que visitó la provincia cifra la caída de producción en un 9,8 % (pimiento −16 %, tomate −17,3 %), con un valor cercano a 3.900 millones compensado por los precios. Para 2026/27 apunta a un 5-10 % menos de superficie de pimiento California. Es una valoración personal, no un dato oficial.",
-      "source": "HortiDaily (Alberto Lizarraga)",
-      "url": "https://www.hortidaily.com/article/9887461/examining-almeria-s-2025-26-season-and-2026-27-outlook/",
       "status": "revisada"
     }
   ]
