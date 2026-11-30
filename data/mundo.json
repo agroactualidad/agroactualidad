@@ -1,8 +1,60 @@
 {
-  "updated": "2026-11-29T14:48:43+00:00",
-  "checked": "2026-11-29T14:48:43+00:00",
+  "updated": "2026-11-30T17:52:40+00:00",
+  "checked": "2026-11-30T17:52:40+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-nutrien-targets-9-boost-in-potash-fertilizer-outpu-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Nutrien prevé aumentar un 9 % su producción de fertilizante potásico para 2029",
+      "summary": "La empresa Nutrien planea incrementar la producción de potasa y de nitrógeno hasta 2029. El objetivo es amortiguar las subidas de precio de los fertilizantes ante los riesgos de suministro mundial.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/crop-protection/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Mundial"
+    },
+    {
+      "id": "w-ecuador-defiende-el-precio-de-fairtrade-como-punto-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Ecuador defiende el precio Fairtrade como base en la negociación con los supermercados",
+      "summary": "El Task Force Latinoamericano del Banano ha expresado su preocupación por las recientes ofertas comerciales de Lidl. La Asociación de Exportadores de Banano del Ecuador sostiene que la metodología Fairtrade es una referencia técnica y objetiva para fijar precios.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897161/ecuador-defiende-el-precio-de-fairtrade-como-punto-de-partida-en-las-negociaciones-con-los-supermercados/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "Ecuador"
+    },
+    {
+      "id": "w-organto-foods-eleva-sus-ventas-un-67-en-el-tercer-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Organto Foods dispara sus ventas un 67% en el tercer trimestre y alcanza un récord histórico",
+      "summary": "La empresa Organto Foods, con sede en Vancouver (Canadá) y Breda (Países Bajos), ha presentado sus resultados de los tres y nueve meses cerrados el 30 de septiembre de 2026. Sus ventas del tercer trimestre subieron un 67% y llegaron a un nivel histórico.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897342/organto-foods-eleva-sus-ventas-un-67-en-el-tercer-trimestre/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Canadá y Países Bajos"
+    },
+    {
+      "id": "w-los-productores-griegos-de-pepino-se-enfrentan-a-m-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Los productores griegos de pepino afrontan costes más altos y problemas de cultivo por el clima",
+      "summary": "La campaña de pepino en Grecia empieza con dificultades por el calor inusual, que ha favorecido las plagas y ha reducido la oferta temprana. Aunque la superficie plantada es algo mayor que el año pasado, se prevé una caída de la producción. Además, los productores se enfrentan a un encarecimiento de los costes.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897353/los-productores-griegos-de-pepino-se-enfrentan-a-mayores-costes-y-desafios-de-cultivo-relacionados-con-el-tiempo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "campo",
+      "ambito": "clima",
+      "pais": "Grecia"
+    },
     {
       "id": "w-crece-el-inter-s-por-las-frutas-tropicales-deshidr-2026-11-27",
       "date": "2026-11-27",

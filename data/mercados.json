@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T14:48:43+00:00",
-  "checked": "2026-11-29T14:48:43+00:00",
+  "updated": "2026-11-30T17:52:40+00:00",
+  "checked": "2026-11-30T17:52:40+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,102 @@
     }
   ],
   "items": [
+    {
+      "id": "m-cooperativas-agro-alimentarias-de-espa-a-estima-un-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Cooperativas Agroalimentarias prevé una cosecha española de arroz de 693.017 t en 2026/2027, un 7,3 % menos",
+      "summary": "Cooperativas Agroalimentarias de España calcula en su primera estimación para la campaña 2026/2027 una producción nacional de arroz cáscara de unas 693.017 toneladas. Supone un descenso del 7,3 % frente a la campaña anterior, mientras que la superficie cultivada apenas varía, con 97.877 hectáreas.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/cooperativas-agro-alimentarias-de-espana-estima-una-cosecha-de-arroz-de-693-000-toneladas-un-73-menos-que-en-la-campana-anterior/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-la-temporada-alemana-de-coliflor-pr-xima-a-su-fin-2026-11-30",
+      "date": "2026-11-30",
+      "title": "La coliflor alemana entra en la fase final de su temporada y reduce su presencia en los mercados",
+      "summary": "La oferta de coliflor de producción nacional en Alemania bajó de forma notable en la semana 47, cuando la campaña se acercaba a su final. Según la BLE, en paralelo aumentaron las llegadas de otro origen.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9896938/la-temporada-alemana-de-coliflor-proxima-a-su-fin/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-china-produce-m-s-peras-pero-los-precios-est-n-cay-2026-11-30",
+      "date": "2026-11-30",
+      "title": "China prevé una cosecha de pera mayor, pero los precios bajan",
+      "summary": "La producción china de pera se estima en 22 millones de toneladas para la campaña 2026/27, casi un 3 % más que el año anterior. Según un informe del Departamento de Agricultura estadounidense, esa subida coincide con una caída de los precios.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897285/china-produce-mas-peras-pero-los-precios-estan-cayendo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-la-temporada-de-c-tricos-turca-avanza-con-una-ofer-2026-11-30",
+      "date": "2026-11-30",
+      "title": "La campaña citrícola turca arranca con más oferta que la temporada anterior",
+      "summary": "El sector citrícola de Turquía prevé cosechas más abundantes de mandarinas, naranjas y limones que el año pasado. Una ingeniera agrónoma de la empresa Biberciler describe esta temporada como más sólida en volumen.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897337/la-temporada-de-citricos-turca-avanza-con-una-oferta-mas-solida-que-el-ano-pasado/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-la-producci-n-citr-cola-del-hemisferio-norte-crece-2026-11-30",
+      "date": "2026-11-30",
+      "title": "La WCO prevé un aumento del 10,72% en la producción citrícola del hemisferio norte para 2026-2027",
+      "summary": "La Organización Mundial de los Cítricos ha publicado su previsión anual para la campaña 2026-2027 en el hemisferio norte. Según el titular, anticipa un crecimiento del 10,72% en la producción.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897366/la-produccion-citricola-del-hemisferio-norte-crecera-un-10-72-en-la-temporada-2026-2027/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-hay-un-excedente-de-producci-n-y-de-mercanc-a-que-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Italia y Europa acumulan excedentes de ajo que sus mercados no logran absorber",
+      "summary": "El mercado italiano del ajo no muestra signos de mejora, con exceso de oferta y una demanda poco activa. Esta presión también afecta al mercado europeo, y las perspectivas para los próximos meses son poco favorables según un responsable de Agrimpex Farming.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897378/hay-un-excedente-de-produccion-y-de-mercancia-que-ni-el-mercado-italiano-ni-el-europeo-son-capaces-de-absorber/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-la-demanda-de-ex-ticos-aumenta-y-se-adelanta-la-c-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Crece la demanda de frutas exóticas en Múnich y se adelanta la campaña de naranja sanguina",
+      "summary": "El mercado mayorista de Múnich recupera actividad tras una primera quincena de noviembre tranquila. Las frutas exóticas son ahora las más destacadas, con mango aéreo peruano de variedad Kent disponible en todos los calibres. La campaña de naranja sanguina también se adelanta.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-murcia-autorregula-la-producci-n-de-lechugas-ante-2026-11-30",
+      "date": "2026-11-30",
+      "title": "Murcia autorregula la producción de lechuga por el desequilibrio entre oferta y demanda",
+      "summary": "Las organizaciones de productores y cooperativas agrarias de Murcia señalan que han tenido que destruir producción en campo ante la falta de equilibrio entre oferta y demanda. El texto apunta a una autorregulación del cultivo de lechuga en esa región.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897625/murcia-autorregula-la-produccion-de-lechugas-ante-el-desequilibrio-entre-oferta-y-demanda/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
     {
       "id": "m-hay-una-buena-demanda-de-lichis-sudafricanos-pero-2026-11-27",
       "date": "2026-11-27",
