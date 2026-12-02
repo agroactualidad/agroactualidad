@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:52:40+00:00",
+  "updated": "2026-12-02T00:47:08+00:00",
   "stats": [
     {
       "value": "1.120 M€",
@@ -17,6 +17,17 @@
     }
   ],
   "items": [
+    {
+      "id": "las-palmerillas-acoge-la-presentaci-n-de-los-resul-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Las Palmerillas presentará resultados científicos sobre salud del suelo y calidad de frutas y hortalizas",
+      "summary": "La Universidad de Almería y la Universidad de Granada presentarán los resultados de un estudio sobre cómo influyen la salud del suelo y las prácticas agrícolas regenerativas en la calidad de las frutas y hortalizas. La presentación está prevista para el miércoles 2 de diciembre y forma parte del modelo de Epigen Healthy Bite.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/agricultura-regenerativa-epigen-healthy-bite-almeria/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "innovacion"
+    },
     {
       "id": "hemos-dividido-la-producci-n-entre-espa-a-y-portu-2026-11-30",
       "date": "2026-11-30",
@@ -194,7 +205,7 @@
       "status": "revisada"
     }
   ],
-  "checked": "2026-11-30T17:52:40+00:00",
+  "checked": "2026-12-02T00:47:08+00:00",
   "charts": [
     {
       "id": "precios",

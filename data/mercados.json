@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T17:52:40+00:00",
-  "checked": "2026-11-30T17:52:40+00:00",
+  "updated": "2026-12-02T00:47:08+00:00",
+  "checked": "2026-12-02T00:47:08+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,78 @@
     }
   ],
   "items": [
+    {
+      "id": "m-el-futuro-del-aguacate-exige-un-enfoque-global-y-2026-12-01",
+      "date": "2026-12-01",
+      "title": "El aguacate europeo necesita un enfoque global y más flexibilidad para crecer",
+      "summary": "El mercado europeo del aguacate aún tiene margen de crecimiento. Según Sigfrido Molina, de Sigfrido Fruit, el futuro del producto dependerá menos del volumen y más de la calidad y la fiabilidad. La empresa familiar española lleva 14 años en el sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897313/el-futuro-del-aguacate-exige-un-enfoque-global-y-una-mayor-flexibilidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-hay-producto-y-es-bueno-el-mercado-debe-valorarlo-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Arranca la recolección de cítricos en Catania con buena calidad y volúmenes interesantes",
+      "summary": "Han empezado las tareas de recogida de cítricos en Catania, Italia, pese a temperaturas superiores a la media. Los responsables destacan la excelente calidad del producto y la satisfacción con el primer tramo de la campaña, y piden que el mercado valore más esa fruta.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897371/hay-producto-y-es-bueno-el-mercado-debe-valorarlo-mas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-los-precios-de-las-naranjas-en-la-ue-caen-un-16-an-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Caen un 16% los precios de la naranja en la UE por el aumento de las importaciones de cítricos",
+      "summary": "En octubre de 2026, los precios europeos de naranjas y limones bajaron frente al mismo mes del año anterior, mientras las importaciones de naranjas, pequeños cítricos y limones aumentaron. Los datos proceden del panel de seguimiento de cítricos de la Comisión Europea, actualizado el 25 de noviembre de 2026.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897897/los-precios-de-las-naranjas-en-la-ue-caen-un-16-ante-el-aumento-de-las-importaciones-de-citricos/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-espa-a-consolida-su-liderazgo-en-el-cultivo-europe-2026-12-01",
+      "date": "2026-12-01",
+      "title": "España mantiene el liderazgo europeo en producción de arándanos en la campaña 2025/2026",
+      "summary": "España siguió como primer productor de arándanos de la Unión Europea en la campaña 2025/2026, con 69.060 toneladas recogidas, según el Observatorio de Precios y Mercados andaluz. La superficie cultivada creció un 12,8% entre 2022 y 2026, con un avance interanual del 3,7%.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897898/espana-consolida-su-liderazgo-en-el-cultivo-europeo-de-arandanos/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-la-oferta-de-ajo-fresco-es-ajustada-en-ee-uu-antes-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Escasez de ajo fresco en EE. UU. y precios firmes antes de la campaña argentina",
+      "summary": "La oferta de ajo fresco en Estados Unidos es limitada y los precios se sostienen. Las lluvias durante la cosecha en China han reducido las llegadas, y los tiempos de transporte marítimo desde ese país se han alargado, provocando retrasos importantes.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897914/la-oferta-de-ajo-fresco-es-ajustada-en-ee-uu-antes-de-la-temporada-argentina/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-las-exportaciones-de-fresas-griegas-crecen-a-o-tr-2026-12-01",
+      "date": "2026-12-01",
+      "title": "La campaña de fresa griega arranca antes de lo habitual con envíos a inicios de noviembre",
+      "summary": "La temporada de fresa griega ha comenzado con adelanto, y los primeros envíos llegaron a principios de noviembre, unas dos o tres semanas antes de lo normal. Según el extracto, el clima favorable del otoño en origen y la creciente profesionalización del sector explican este inicio temprano.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897967/las-exportaciones-de-fresas-griegas-crecen-ano-tras-ano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
     {
       "id": "m-cooperativas-agro-alimentarias-de-espa-a-estima-un-2026-11-30",
       "date": "2026-11-30",

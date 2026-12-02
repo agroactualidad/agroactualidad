@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T14:48:43+00:00",
-  "checked": "2026-11-30T17:52:40+00:00",
+  "updated": "2026-12-02T00:47:08+00:00",
+  "checked": "2026-12-02T00:47:08+00:00",
   "charts": [
     {
       "id": "mallas",
@@ -29,6 +29,18 @@
     }
   ],
   "items": [
+    {
+      "id": "i-new-irrigation-tech-could-boost-water-use-efficien-2026-12-01",
+      "date": "2026-12-01",
+      "title": "Investigadores del Medio Sur de EE. UU. presentan innovaciones en riego por surcos para mejorar el uso del agua",
+      "summary": "Investigadores de la región del Medio Sur de EE. UU. analizan novedades en sistemas de cultivo con riego por surcos. El objetivo es conservar las aguas subterráneas y mejorar la rentabilidad de las explotaciones.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/technology/new-irrigation-tech-could-boost-water-use-efficiency",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "maquinaria"
+    },
     {
       "id": "i-geothermal-cooling-and-substrate-free-growing-for-2026-11-27",
       "date": "2026-11-27",
