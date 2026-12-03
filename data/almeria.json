@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-02T00:47:08+00:00",
+  "updated": "2026-12-03T05:57:48+00:00",
   "stats": [
-    {
-      "value": "1.120 M€",
-      "label": "Valor anual del pimiento en Almería (12.500 ha)",
-      "source": "El Español, 2 nov",
-      "url": "https://www.elespanol.com/invertia/economia/20261102/invernaderos-almerienses-sin-armas-plaga-arrasa-pimiento-anuales-juego/1003744442197_0.html",
-      "date": "2026-11-02"
-    },
     {
       "value": "2,06 €/kg",
       "label": "Precio medio del tomate plum en subasta",
@@ -17,6 +10,28 @@
     }
   ],
   "items": [
+    {
+      "id": "capgen-seeds-presenta-robroy-su-nuevo-tomate-cockt-2026-12-02",
+      "date": "2026-12-02",
+      "title": "CapGen Seeds presenta Robroy, un tomate cocktail en rama con resistencia intermedia al virus rugoso",
+      "summary": "CapGen Seeds ha dado a conocer en Campohermoso (Níjar) Robroy, una nueva variedad de tomate cocktail en rama. Destaca por su productividad, la uniformidad del calibre y su buena conservación tras la cosecha, orientada a la exportación. Además, muestra una resistencia intermedia al virus rugoso del tomate.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/robroy-tomate-cocktail-capgen-seeds/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "innovacion"
+    },
+    {
+      "id": "robroy-novedad-en-tomate-cocktail-para-recolecci-n-2026-12-02",
+      "date": "2026-12-02",
+      "title": "CapGen Seeds presenta Robroy, un tomate cocktail para ramo con resistencia intermedia al ToBRFV",
+      "summary": "CapGen Seeds ha lanzado Robroy, una nueva variedad de tomate cocktail pensada para la recolección en ramo. Incorpora resistencia intermedia al virus rugoso del tomate (ToBRFV), un problema importante en el cultivo bajo plástico. La novedad se mostró en una jornada celebrada en Campohermoso, en Níjar.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898689/robroy-novedad-en-tomate-cocktail-para-recoleccion-en-ramo/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "innovacion"
+    },
     {
       "id": "las-palmerillas-acoge-la-presentaci-n-de-los-resul-2026-12-01",
       "date": "2026-12-01",
@@ -192,20 +207,9 @@
       "source": "HortiDaily (Vicasol)",
       "url": "https://www.hortidaily.com/article/9888140/delay-in-spain-s-tomato-season-and-low-supply-across-europe-continue-to-drive-prices-up/",
       "status": "revisada"
-    },
-    {
-      "id": "pimiento-trips-sin-armas-2026-11-02",
-      "date": "2026-11-02",
-      "tag": "sanidad",
-      "importancia": 4,
-      "title": "El trips sigue sin solución eficaz en el pimiento almeriense, con 1.120 millones en juego",
-      "summary": "El Español recoge que el Thrips parvispinus se ha extendido por los invernaderos de pimiento, un cultivo de 12.500 ha y más de 900.000 toneladas. ASAJA denuncia que la situación se ha agravado y pide herramientas eficaces; Cohexpal plantea un «paro biológico»; y la Junta cuenta 800 inspecciones y 224 expedientes. El Ministerio denegó el uso excepcional del spirotetramat.",
-      "source": "El Español (Invertia)",
-      "url": "https://www.elespanol.com/invertia/economia/20261102/invernaderos-almerienses-sin-armas-plaga-arrasa-pimiento-anuales-juego/1003744442197_0.html",
-      "status": "revisada"
     }
   ],
-  "checked": "2026-12-02T00:47:08+00:00",
+  "checked": "2026-12-03T05:57:48+00:00",
   "charts": [
     {
       "id": "precios",

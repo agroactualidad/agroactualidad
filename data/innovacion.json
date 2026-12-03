@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T00:47:08+00:00",
-  "checked": "2026-12-02T00:47:08+00:00",
+  "updated": "2026-12-03T05:57:48+00:00",
+  "checked": "2026-12-03T05:57:48+00:00",
   "charts": [
     {
       "id": "mallas",
@@ -29,6 +29,18 @@
     }
   ],
   "items": [
+    {
+      "id": "i-un-nuevo-proceso-permite-fabricar-paneles-de-autom-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Nissan y Food Reborn desarrollan paneles de carrocería con fibras obtenidas de hojas de piña",
+      "summary": "Nissan y Food Reborn han creado conjuntamente los primeros paneles exteriores de carrocería de automóviles fabricados con plástico reforzado con fibras naturales. Las fibras proceden de hojas de piña, un residuo agrícola que se aprovecha como materia prima industrial.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897847/un-nuevo-proceso-permite-fabricar-paneles-de-automoviles-con-fibras-de-hojas-de-pina/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "maquinaria"
+    },
     {
       "id": "i-new-irrigation-tech-could-boost-water-use-efficien-2026-12-01",
       "date": "2026-12-01",

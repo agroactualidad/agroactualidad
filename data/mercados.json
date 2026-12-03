@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T00:47:08+00:00",
-  "checked": "2026-12-02T00:47:08+00:00",
+  "updated": "2026-12-03T05:57:48+00:00",
+  "checked": "2026-12-03T05:57:48+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,66 @@
     }
   ],
   "items": [
+    {
+      "id": "m-castilla-y-le-n-publica-el-estudio-de-costes-de-pr-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Castilla y León publica un estudio de costes de la remolacha azucarera con ocho escenarios de cultivo",
+      "summary": "La Consejería de Agricultura de Castilla y León ha difundido un estudio sobre lo que cuesta producir remolacha azucarera en la comunidad. Distingue ocho escenarios según el sistema de riego y la modalidad de cultivo. Los rendimientos de referencia se sitúan entre 104,06 y 109,10 toneladas por hectárea.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/castilla-y-leon-publica-el-estudio-de-costes-de-produccion-de-remolacha-azucarera-con-ocho-escenarios-segun-el-sistema-de-riego-y-tipo-de-cultivo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-a-veces-hay-que-seleccionar-con-cuidado-pero-la-o-2026-12-02",
+      "date": "2026-12-02",
+      "title": "La oferta de cítricos en Bélgica se amplía con clementinas españolas e italianas",
+      "summary": "Un mayorista belga de frutas y hortalizas ya trabaja en plena temporada de cítricos y ha recibido las primeras clementinas españolas y variedades italianas. En las próximas semanas incorporará naranjas sanguinas y otras variedades especiales a su oferta.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897816/a-veces-hay-que-seleccionar-con-cuidado-pero-la-oferta-de-citricos-es-cada-vez-mas-amplia/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-italia-lidera-las-exportaciones-mundiales-de-manza-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Italia encabeza las exportaciones mundiales de manzana con el 17% del mercado",
+      "summary": "Italia volvió a ser el mayor exportador mundial de manzana en la campaña 2025/26, por segundo año consecutivo. Según datos de ISMEA basados en cifras del ITC, su cuota fue del 17%, por delante de Estados Unidos (14%) y China (13%).",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898371/italia-lidera-las-exportaciones-mundiales-de-manzana-con-una-cuota-de-mercado-del-17/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-este-a-o-la-cosecha-de-mandarina-china-ha-sido-ab-2026-12-02",
+      "date": "2026-12-02",
+      "title": "La cosecha china de mandarina es abundante y las exportaciones a Rusia se intensifican en diciembre",
+      "summary": "Las exportaciones chinas a Rusia alcanzan su temporada alta en diciembre por la demanda de las fiestas de Año Nuevo. Una empresa con experiencia en ese mercado envía actualmente mandarina china y mango camboyano, y la campaña de mandarina de este año se describe como abundante.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9896943/este-ano-la-cosecha-de-mandarina-china-ha-sido-abundante/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-este-a-o-notamos-m-s-cautela-en-la-temporada-de-f-2026-12-02",
+      "date": "2026-12-02",
+      "title": "La temporada de fresa egipcia arranca con cautela por el clima y el stock de la campaña anterior",
+      "summary": "La nueva campaña de fresa egipcia empieza con prudencia, condicionada por el clima y por el stock que quedó de la temporada anterior. Según un responsable de la empresa EgyBerries, la fruta fresca ya llega a los mercados de exportación y las primeras partidas destinadas a congelación empiezan a salir.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898389/este-ano-notamos-mas-cautela-en-la-temporada-de-fresas-egipcias/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-el-futuro-del-aguacate-exige-un-enfoque-global-y-2026-12-01",
       "date": "2026-12-01",

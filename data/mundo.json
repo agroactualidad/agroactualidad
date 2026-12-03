@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-02T00:47:08+00:00",
-  "checked": "2026-12-02T00:47:08+00:00",
+  "updated": "2026-12-03T05:57:48+00:00",
+  "checked": "2026-12-03T05:57:48+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-china-abre-nuevas-oportunidades-a-la-fruta-extranj-2026-12-02",
+      "date": "2026-12-02",
+      "title": "China amplía el acceso y rebaja aranceles a proveedores extranjeros de fruta y apoya a sus productores",
+      "summary": "China busca mejorar la calidad de su producción frutícola y, a la vez, facilita el acceso a varios proveedores extranjeros con menores aranceles. La fruta importada tendrá que competir en un mercado interno cada vez más exigente.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898352/china-abre-nuevas-oportunidades-a-la-fruta-extranjera-con-cambios-en-sus-politicas-comerciales/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "China"
+    },
+    {
+      "id": "w-las-lluvias-dejan-manchas-internas-en-el-ajo-argen-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Las lluvias en Argentina dejan manchas internas en el ajo y aumentan el descarte",
+      "summary": "La campaña argentina de ajo entra en su fase comercial más intensa con problemas de calidad causados por el clima. Aunque las precipitaciones cesaron a tiempo para evitar daños mayores, han dejado afecciones en el interior del bulbo que elevan las pérdidas en selección.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898488/las-lluvias-dejan-manchas-internas-en-el-ajo-argentino-y-elevan-el-descarte/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "campo",
+      "ambito": "clima",
+      "pais": "Argentina"
+    },
+    {
+      "id": "w-este-a-o-hemos-exportado-casi-un-25-menos-de-mand-2026-12-02",
+      "date": "2026-12-02",
+      "title": "Una empresa peruana exporta un 25% menos de mandarina tras centrarse en la calidad",
+      "summary": "La compañía peruana Siembra Alta ha cerrado su campaña de exportación de mandarinas, que terminó hace unas semanas. Según su gerente general, este año las ventas al exterior han caído cerca de un cuarto, mientras la empresa ha priorizado la calidad del producto.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898491/este-ano-hemos-exportado-casi-un-25-menos-de-mandarina-porque-nos-hemos-enfocado-mas-en-calidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Perú"
+    },
     {
       "id": "w-usda-sets-per-acre-rates-for-harvest-fuel-relief-2026-12-01",
       "date": "2026-12-01",
