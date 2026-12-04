@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-03T05:57:48+00:00",
-  "checked": "2026-12-03T05:57:48+00:00",
+  "updated": "2026-12-04T06:38:52+00:00",
+  "checked": "2026-12-04T06:38:52+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-una-firma-italiana-de-maquinaria-agr-cola-celebra-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Un fabricante italiano de maquinaria agrícola cumple cincuenta años en la feria Eima",
+      "summary": "La firma Checchi & Magli, dedicada a fabricar trasplantadoras, sembradoras y equipos para patata y cebolla, celebró su aniversario con un acto en la feria Eima de Bolonia. El evento reunió a numerosos asistentes del sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897930/una-firma-italiana-de-maquinaria-agricola-celebra-medio-siglo-de-historia-en-eima/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "empresas",
+      "pais": "Italia"
+    },
+    {
+      "id": "w-a-pesar-de-la-tendencia-a-la-baja-siempre-hemos-c-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Una empresa israelí de exportación sigue apostando por el pimiento pese a la caída de precios",
+      "summary": "MOR International es una compañía internacional con raíces en el sector hortofrutícola de Israel. Se creó hace casi 30 años para vender productos de distintos productores en mercados de todo el mundo, buscando el mayor retorno posible. La noticia recoge que, pese a la tendencia a la baja, la empresa mantiene su confianza en las exportaciones de pimiento israelí.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898810/a-pesar-de-la-tendencia-a-la-baja-siempre-hemos-creido-en-las-exportaciones-israelies-de-pimiento/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Israel"
+    },
     {
       "id": "w-china-abre-nuevas-oportunidades-a-la-fruta-extranj-2026-12-02",
       "date": "2026-12-02",

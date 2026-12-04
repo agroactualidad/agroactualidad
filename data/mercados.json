@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T05:57:48+00:00",
-  "checked": "2026-12-03T05:57:48+00:00",
+  "updated": "2026-12-04T06:38:52+00:00",
+  "checked": "2026-12-04T06:38:52+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,78 @@
     }
   ],
   "items": [
+    {
+      "id": "m-top-tips-can-grain-markets-go-into-winter-on-a-hot-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Los granos mantienen esperanzas de repunte tras la cosecha pese a presiones de cara a 2026",
+      "summary": "Los precios del maíz y la soja conservan la posibilidad de una subida tras la cosecha. Sin embargo, el mercado afronta varios factores adversos cuando se acerca el cierre de 2026.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/management/top-tips-can-grain-markets-go-into-winter-on-a-hot-streak-",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-are-you-ready-to-sell-your-stored-grain-2026-12-03",
+      "date": "2026-12-03",
+      "title": "¿Es el momento de vender el grano almacenado? Pasos prácticos para decidir",
+      "summary": "Muchos agricultores guardan grano de la cosecha de otoño, pero retenerlo no siempre es la opción más rentable. Dos expertos en un webinar proponen pasos concretos para valorar cuándo vender.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/marketing/are-you-ready-to-sell-your-stored-grain-",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-la-granada-griega-remonta-tras-una-temporada-desas-2026-12-03",
+      "date": "2026-12-03",
+      "title": "La granada griega se recupera tras una campaña muy mala en el Mediterráneo",
+      "summary": "La campaña de granada en Grecia ha cerrado con volúmenes muy superiores a los del año anterior. Un productor de la región de Drama atribuye el retraso en el cuajado del fruto a las condiciones meteorológicas.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898821/la-granada-griega-remonta-tras-una-temporada-desastrosa-en-toda-la-cuenca-mediterranea/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-las-exportaciones-hortofrut-colas-fuera-de-europa-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Las exportaciones hortofrutícolas a destinos no europeos avanzan con fuerza hasta septiembre de 2026",
+      "summary": "Las ventas de frutas y hortalizas españolas a mercados fuera de Europa crecieron más que el conjunto de las exportaciones agroalimentarias entre enero y septiembre de 2026. En valor, estos envíos alcanzaron 341 millones de euros, con un incremento del 6% respecto al mismo periodo anterior.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899304/las-exportaciones-hortofruticolas-fuera-de-europa-crecen-un-20-hasta-septiembre/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-moldavia-espera-595-000-toneladas-de-manzanas-170-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Moldavia prevé cosechar 595.000 toneladas de manzana en 2026 y exportar hasta 170.000",
+      "summary": "La asociación Moldova Fruct calcula que la producción de manzana de Moldavia crecerá más de un tercio en 2026 respecto al año anterior. Las ventas de manzana fresca al exterior podrían alcanzar unas 170.000 toneladas, por encima de la campaña previa.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898845/moldavia-espera-595-000-toneladas-de-manzanas-170-000-toneladas-para-exportacion/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-preocupan-los-precios-en-la-temporada-de-mango-aus-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Preocupan los precios en la temporada australiana de mango",
+      "summary": "La campaña australiana de mango está cobrando impulso tras un arranque lento y tardío. Sin embargo, los productores temen que los precios caigan más deprisa de lo que pueden soportar.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897343/preocupan-los-precios-en-la-temporada-de-mango-australiana/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-castilla-y-le-n-publica-el-estudio-de-costes-de-pr-2026-12-02",
       "date": "2026-12-02",
@@ -1439,18 +1511,6 @@
       "summary": "El Ministerio de Desarrollo Agrario y Riego cifra en 4.798,9 millones de dólares las ventas de enero a agosto, frente a 4.167,8 del año anterior. Las frutas aportan 4.381,7 millones (+16,6 %) y las hortalizas 417,2 millones (+1,7 %). Suponen el 63,5 % de la agroexportación no tradicional.",
       "source": "Agraria.pe (datos de Midagri)",
       "url": "https://agraria.pe/noticias/exportaciones-de-frutas-y-hortalizas-sumaron-us-4-798-897-00-43414",
-      "status": "revisada"
-    },
-    {
-      "id": "tomate-retraso-precios-2026-11-03",
-      "date": "2026-11-03",
-      "ambito": "almeria",
-      "tag": "mercados",
-      "importancia": 5,
-      "title": "El tomate se paga muy por encima de la media en las subastas almerienses",
-      "summary": "Vicasol explica que el trasplante se retrasó por las plagas y el calor, así que el volumen no llegó hasta mediados de noviembre en vez de las semanas 44-45. Los precios citados rondan 2,06 €/kg en plum y 2,11 €/kg en rama, muy por encima de la media de tres años.",
-      "source": "HortiDaily (Vicasol)",
-      "url": "https://www.hortidaily.com/article/9888140/delay-in-spain-s-tomato-season-and-low-supply-across-europe-continue-to-drive-prices-up/",
       "status": "revisada"
     }
   ]

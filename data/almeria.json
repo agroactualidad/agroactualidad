@@ -1,15 +1,18 @@
 {
-  "updated": "2026-12-03T05:57:48+00:00",
-  "stats": [
-    {
-      "value": "2,06 €/kg",
-      "label": "Precio medio del tomate plum en subasta",
-      "source": "HortiDaily, 3 nov",
-      "url": "https://www.hortidaily.com/article/9888140/delay-in-spain-s-tomato-season-and-low-supply-across-europe-continue-to-drive-prices-up/",
-      "date": "2026-11-03"
-    }
-  ],
+  "updated": "2026-12-04T06:38:52+00:00",
+  "stats": [],
   "items": [
+    {
+      "id": "la-gesti-n-integrada-clave-para-combatir-la-expans-2026-12-03",
+      "date": "2026-12-03",
+      "title": "El control integrado, clave para frenar la expansión de Thrips parvispinus en Almería",
+      "summary": "Una jornada técnica sobre Thrips parvispinus concluyó que ninguna medida aislada basta para contener esta plaga. Por ello, es necesario combinar varias estrategias de control.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898836/la-gestion-integrada-clave-para-combatir-la-expansion-de-thrips-parvispinus-en-almeria/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "capgen-seeds-presenta-robroy-su-nuevo-tomate-cockt-2026-12-02",
       "date": "2026-12-02",
@@ -196,70 +199,8 @@
       "url": "https://www.hortidaily.com/article/9889545/almeria-kicks-off-the-season-with-price-slumps-in-eggplant-zucchini-and-cucumber/",
       "status": "revisada",
       "importancia": 4
-    },
-    {
-      "id": "tomate-retraso-precios-2026-11-03",
-      "date": "2026-11-03",
-      "tag": "mercados",
-      "importancia": 4,
-      "title": "Campaña de tomate retrasada: precios muy por encima de la media en las subastas almerienses",
-      "summary": "Según Vicasol, muchos productores retrasaron el trasplante por las plagas y el calor, y el volumen no llegará hasta mediados de noviembre, cuando suele estar en las semanas 44-45. Los precios medios citados rondan 2,06 €/kg en tomate plum y 2,11 €/kg en rama. Marruecos va 10-15 días retrasado y el sector teme que coincidan los picos.",
-      "source": "HortiDaily (Vicasol)",
-      "url": "https://www.hortidaily.com/article/9888140/delay-in-spain-s-tomato-season-and-low-supply-across-europe-continue-to-drive-prices-up/",
-      "status": "revisada"
     }
   ],
-  "checked": "2026-12-03T05:57:48+00:00",
-  "charts": [
-    {
-      "id": "precios",
-      "title": "Precios en origen de referencia",
-      "unit": "€/kg",
-      "date": "2026-11-03",
-      "decimals": 2,
-      "intro": "Cada barra viene de una fuente y semana distintas (indicadas debajo); sirven para comparar órdenes de magnitud, no como cotización de hoy.",
-      "bars": [
-        {
-          "label": "Pimiento California amarillo",
-          "value": 2.34,
-          "src": "Agroejido, 27 oct"
-        },
-        {
-          "label": "Tomate en rama",
-          "value": 2.11,
-          "src": "Agropizarra, media citada el 3 nov"
-        },
-        {
-          "label": "Tomate plum",
-          "value": 2.06,
-          "src": "Agropizarra, media citada el 3 nov"
-        },
-        {
-          "label": "Pimiento California rojo",
-          "value": 1.75,
-          "src": "Agroejido, 27 oct"
-        },
-        {
-          "label": "Pimiento California verde",
-          "value": 1.74,
-          "src": "Agroejido, 27 oct"
-        },
-        {
-          "label": "Berenjena",
-          "value": 0.63,
-          "src": "Coexphal, semana 39"
-        },
-        {
-          "label": "Pepino (mínimo)",
-          "value": 0.52,
-          "src": "Coexphal, semana 39"
-        },
-        {
-          "label": "Calabacín",
-          "value": 0.46,
-          "src": "Coexphal, semana 40"
-        }
-      ]
-    }
-  ]
+  "checked": "2026-12-04T06:38:52+00:00",
+  "charts": []
 }
