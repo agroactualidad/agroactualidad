@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T06:38:52+00:00",
-  "checked": "2026-12-04T06:38:52+00:00",
+  "updated": "2026-12-05T14:57:25+00:00",
+  "checked": "2026-12-05T14:57:25+00:00",
   "charts": [
     {
       "id": "europa-precios",
@@ -85,6 +85,90 @@
     }
   ],
   "items": [
+    {
+      "id": "m-el-sector-del-ajo-espa-ol-pide-a-la-distribuci-n-q-2026-12-05",
+      "date": "2026-12-05",
+      "title": "El ajo español pide a la distribución identificar con claridad el origen de los productos",
+      "summary": "La patronal del ajo español reclama a la distribución que deje claro el origen de cada partida. Apoya su petición en seis alertas europeas por cadmio en lotes procedentes de China entre marzo y junio. Los casos salieron a la luz en autocontroles de empresas y reabren el debate sobre cómo se verifica cada lote antes de venderlo.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/el-sector-del-ajo-espanol-pide-a-la-distribucion-que-identifique-con-claridad-el-origen/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-la-temporada-de-endibias-en-austria-llega-a-su-fin-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Austria cierra la temporada de endibias con exceso de oferta y temor a escasez futura",
+      "summary": "La temporada 2026 de endibias en Austria termina tras un año de superávit, con muchas raíces en el mercado. Se espera que la nueva campaña, prevista para finales de año, llegue con menos producto por el calor.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898445/la-temporada-de-endibias-en-austria-llega-a-su-fin-marcada-por-el-exceso-de-oferta-y-la-amenaza-de-escasez-futura/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-denuncian-las-ofertas-de-c-tricos-de-lidl-aldi-y-e-2026-12-04",
+      "date": "2026-12-04",
+      "title": "AVA-ASAJA denuncia las promociones de cítricos de Lidl, Aldi y Edeka en Alemania durante la campaña",
+      "summary": "La asociación valenciana AVA-ASAJA ha presentado una queja ante las administraciones y las organizaciones de consumidores contra las campañas promocionales de tres cadenas de supermercados alemanas. Las ofertas afectan a naranjas y mandarinas españolas e italianas, y se producen en pleno periodo de comercialización citrícola.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899807/denuncian-las-ofertas-de-citricos-de-lidl-aldi-y-edeka-en-plena-campana-citricola/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-el-kiwi-franc-s-presenta-una-cosecha-menos-abundan-2026-12-04",
+      "date": "2026-12-04",
+      "title": "El kiwi francés arranca su campaña con menos volumen y buena calidad",
+      "summary": "La comercialización del kiwi en Francia empezó oficialmente el 6 de noviembre con una cosecha más corta que la del año anterior. Las condiciones meteorológicas han reducido las cantidades, pero los parámetros de calidad se consideran satisfactorios.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898460/el-kiwi-frances-presenta-una-cosecha-menos-abundante-pero-de-calidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-resumen-del-mercado-global-del-ajo-2026-12-04",
+      "date": "2026-12-04",
+      "title": "El mercado mundial del ajo: exceso de oferta en Europa y precios altos en Norteamérica",
+      "summary": "La oferta de ajo supera a la demanda en buena parte de Europa, mientras que en Norteamérica hay menos disponibilidad y los precios son más altos. Las ventas del ajo español avanzan más lentas de lo previsto, por problemas que el extracto no detalla por completo.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899399/resumen-del-mercado-global-del-ajo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-creo-que-ser-un-buen-a-o-para-chile-puesto-que-pe-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Menor cosecha peruana de uva de mesa podría beneficiar a Chile esta temporada",
+      "summary": "La caída de la producción de uva de mesa en Perú podría impulsar las exportaciones chilenas durante la campaña actual. Persisten dudas por el clima en la zona central de Chile y por la evolución de la demanda en Latinoamérica.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899466/creo-que-sera-un-buen-ano-para-chile-puesto-que-peru-registra-una-disminucion-de-la-produccion-de-alrededor-del-30/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-melones-japoneses-a-69-d-lares-la-pieza-en-san-fra-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Un supermercado de San Francisco vende melones japoneses Crown a 69 dólares la unidad",
+      "summary": "Un supermercado de San Francisco ofrece melones Crown japoneses a 69 dólares cada uno. Estos melones se producen en la prefectura de Shizuoka con un sistema que deja una sola fruta por planta.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899390/melones-japoneses-a-69-dolares-la-pieza-en-san-francisco/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-top-tips-can-grain-markets-go-into-winter-on-a-hot-2026-12-03",
       "date": "2026-12-03",

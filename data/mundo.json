@@ -1,8 +1,21 @@
 {
-  "updated": "2026-12-04T06:38:52+00:00",
-  "checked": "2026-12-04T06:38:52+00:00",
+  "updated": "2026-12-05T14:57:25+00:00",
+  "checked": "2026-12-05T14:57:25+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-los-exportadores-chilenos-de-cerezas-afrontan-una-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Los exportadores chilenos de cereza encaran una campaña con menos volumen, problemas de calidad e incertidumbre en China",
+      "summary": "La climatología adversa está reduciendo de forma notable la producción de cereza en Chile y ha provocado problemas de calidad en la fruta. A esto se suma un arranque de la campaña comercial en China más lento de lo previsto.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899485/los-exportadores-chilenos-de-cerezas-afrontan-una-campana-marcada-por-la-incertidumbre-productiva-y-comercial/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "Chile"
+    },
     {
       "id": "w-una-firma-italiana-de-maquinaria-agr-cola-celebra-2026-12-03",
       "date": "2026-12-03",
@@ -690,19 +703,6 @@
       "summary": "CF Industries, que cifra sus ventas del tercer trimestre en 1.860 millones de dólares (1.659 un año antes), dice que las exportaciones de urea de Oriente Medio se han recortado más o menos a la mitad desde el inicio de la guerra de Irán. En octubre, el 37 % de la capacidad europea de amoníaco estaba parada o a ritmo reducido por el gas, y Trinidad cierra de forma definitiva el 35 % de la suya. India importará más de 10 millones de toneladas de urea y China podría restringir sus exportaciones. Son valoraciones de un productor de abonos.",
       "source": "AgNavigator (CF Industries)",
       "url": "https://www.agnavigator.com/Article/2026/11/05/nitrogen-market-update-cf-industries-reports-q3-2026-results/",
-      "status": "revisada"
-    },
-    {
-      "id": "w-deere-fabricas-2026-11-04",
-      "date": "2026-11-04",
-      "ambito": "empresas",
-      "pais": "EE. UU.",
-      "tag": "mercados",
-      "importancia": 3,
-      "title": "John Deere reorganiza su producción y cerrará dos plantas de Iowa",
-      "summary": "Trasladará hileradoras (windrowers) y empacadoras redondas de Ottumwa a Des Moines, y los pulverizadores Hagie de Clarion a Thibodaux; las cosechadoras de caña pasarán de Luisiana a Brasil. No ha detallado el impacto en empleo. La empresa insiste en que 2026 marcará el fondo del ciclo de maquinaria agrícola; presenta resultados anuales el 25 de noviembre.",
-      "source": "AgNavigator (John Deere)",
-      "url": "https://www.agnavigator.com/Article/2026/11/04/john-deere-to-close-2-iowa-facilities-during-ag-machinery-slowdown/",
       "status": "revisada"
     }
   ]

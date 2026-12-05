@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-04T06:38:52+00:00",
+  "updated": "2026-12-05T14:57:25+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "el-nuevo-convenio-de-manipulado-hortofrut-cola-de-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Almería firma el convenio del manipulado hortofrutícola, con estabilidad para el sector hasta 2030",
+      "summary": "La consejera de Empleo, Empresa y Trabajo Autónomo ha celebrado la firma del convenio colectivo del manipulado y envasado de frutas, hortalizas y flores de Almería. El acuerdo se firmó este viernes y busca dar estabilidad a una actividad clave para la provincia.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899804/el-nuevo-convenio-de-manipulado-hortofruticola-de-almeria-da-estabilidad-al-sector-hasta-2030/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "politica"
+    },
     {
       "id": "la-gesti-n-integrada-clave-para-combatir-la-expans-2026-12-03",
       "date": "2026-12-03",
@@ -201,6 +212,6 @@
       "importancia": 4
     }
   ],
-  "checked": "2026-12-04T06:38:52+00:00",
+  "checked": "2026-12-05T14:57:25+00:00",
   "charts": []
 }

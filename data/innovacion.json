@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T05:57:48+00:00",
-  "checked": "2026-12-04T06:38:52+00:00",
+  "updated": "2026-12-05T14:57:25+00:00",
+  "checked": "2026-12-05T14:57:25+00:00",
   "charts": [
     {
       "id": "mallas",
@@ -29,6 +29,18 @@
     }
   ],
   "items": [
+    {
+      "id": "i-nuevas-variedades-de-banana-resistentes-a-enfermed-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Nuevas variedades de banana resistentes a enfermedades llegarían al mercado a partir de 2030",
+      "summary": "Un programa de mejora genética iniciado en 2020 busca crear variedades de banana resistentes a enfermedades que se parezcan lo máximo posible a la Cavendish, la variedad más conocida. Según el anuncio, estas nuevas variedades llegarían al mercado a partir de la década de 2030.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897302/nuevas-variedades-de-banana-resistentes-a-enfermedades-llegaran-al-mercado-a-partir-de-la-decada-de-2030/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-un-nuevo-proceso-permite-fabricar-paneles-de-autom-2026-12-02",
       "date": "2026-12-02",
@@ -423,18 +435,6 @@
       "summary": "La empresa británica ofrece Incapsulex (microencapsulado estable más de 17 meses a temperatura ambiente), Adhesulex y BiofilmTech, un biofertilizante de consorcios microbianos. Syngenta compró dos de sus bioinsecticidas en 2021. El artículo cita los objetivos de Bayer, Corteva y FMC en biológicos.",
       "source": "Infoagro",
       "url": "https://www.infoagro.com/noticias/2026/bionema_abre_sus_plataformas_tecnologicas_de_biocontrol_a_la_concesion.asp",
-      "status": "revisada"
-    },
-    {
-      "id": "i-tomate-roma-solstic-2026-11-04",
-      "date": "2026-11-04",
-      "ambito": "variedades",
-      "tag": "innovacion",
-      "importancia": 4,
-      "title": "De Ruiter presenta Solstic, su primer tomate Roma con resistencia intermedia al virus rugoso",
-      "summary": "La variedad, de la marca de semillas de Bayer, tiene resistencia intermedia multigénica a ToBRFV y al oídio, y está pensada para invernadero de alta tecnología, con o sin iluminación. Da fruto rojo, oval y uniforme de 90 a 110 gramos. El artículo no ofrece datos de rendimiento.",
-      "source": "HortiDaily (De Ruiter)",
-      "url": "https://www.hortidaily.com/article/9889221/introducing-solstic-roma-tomato-variety-with-resistance-to-tobrfv/",
       "status": "revisada"
     }
   ]
