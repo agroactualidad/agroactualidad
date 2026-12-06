@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T14:57:25+00:00",
-  "checked": "2026-12-05T14:57:25+00:00",
+  "updated": "2026-12-06T14:55:56+00:00",
+  "checked": "2026-12-06T14:55:56+00:00",
   "charts": [
     {
       "id": "mallas",
@@ -29,6 +29,18 @@
     }
   ],
   "items": [
+    {
+      "id": "i-una-vida-til-de-hasta-98-d-as-ofrece-una-mayor-fle-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Una uva con vida útil de hasta 98 días amplía las opciones de exportadores y envasadores",
+      "summary": "Una nueva solución permite alargar la conservación de la uva en buen estado durante periodos de almacenamiento y transportes de larga distancia. Esta mayor duración facilita gestionar los envíos y llegar a mercados lejanos.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897297/una-vida-util-de-hasta-98-dias-ofrece-una-mayor-flexibilidad-a-exportadores-y-envasadores-de-uva/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
     {
       "id": "i-nuevas-variedades-de-banana-resistentes-a-enfermed-2026-12-04",
       "date": "2026-12-04",
@@ -423,18 +435,6 @@
       "summary": "El consejero delegado, Mike Pooley, y su equipo se reunieron en La Mojonera con los gestores de Coexphal y recorrieron empresas asociadas. Hablaron de disponibilidad de envases en picos de campaña, logística de recogida, higiene y gestión de incidencias. Acordaron mantener abierto el canal.",
       "source": "Infoagro (IFCO)",
       "url": "https://www.infoagro.com/noticias/2026/la_cupula_mundial_de_ifco_visita_coexphal_para_conocer_las_necesidades.asp",
-      "status": "revisada"
-    },
-    {
-      "id": "i-bionema-licencias-2026-11-05",
-      "date": "2026-11-05",
-      "ambito": "bioinsumos",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Bionema abre al mundo sus plataformas de biocontrol para licencias y alianzas",
-      "summary": "La empresa británica ofrece Incapsulex (microencapsulado estable más de 17 meses a temperatura ambiente), Adhesulex y BiofilmTech, un biofertilizante de consorcios microbianos. Syngenta compró dos de sus bioinsecticidas en 2021. El artículo cita los objetivos de Bayer, Corteva y FMC en biológicos.",
-      "source": "Infoagro",
-      "url": "https://www.infoagro.com/noticias/2026/bionema_abre_sus_plataformas_tecnologicas_de_biocontrol_a_la_concesion.asp",
       "status": "revisada"
     }
   ]

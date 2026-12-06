@@ -1,8 +1,21 @@
 {
-  "updated": "2026-12-05T14:57:25+00:00",
-  "checked": "2026-12-05T14:57:25+00:00",
+  "updated": "2026-12-06T14:55:56+00:00",
+  "checked": "2026-12-06T14:55:56+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-el-adelanto-de-las-importaciones-de-mandarinas-chi-2026-12-04",
+      "date": "2026-12-04",
+      "title": "Importadores indios que se adelantaron con mandarinas chinas afrontan un inicio de campaña difícil",
+      "summary": "Los importadores de la India que compraron por adelantado mandarinas Wogan chinas, anticipando precios altos, tienen un arranque de temporada complicado. Las primeras remesas llegaron antes de que la fruta alcanzara el dulzor esperado.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9898357/el-adelanto-de-las-importaciones-de-mandarinas-chinas-complica-el-inicio-de-campana-en-la-india/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "India"
+    },
     {
       "id": "w-los-exportadores-chilenos-de-cerezas-afrontan-una-2026-12-04",
       "date": "2026-12-04",
@@ -690,19 +703,6 @@
       "summary": "Según S&P Global, el Gobierno se reunió el 4 de noviembre y estudiaría limitar las ventas de arroz blanco 100 % partido por la subida de precios internos y la competencia de la industria del etanol y de los piensos. No hay notificación oficial y un directivo del sector cree que es pronto para esperar una medida. El precio de referencia en Kakinada fue de 336 dólares por tonelada (un 5 % más que hace un mes). S&P prevé una producción india de 146 millones de toneladas en 2026/27, 8 millones menos por El Niño.",
       "source": "S&P Global",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/110626-indian-rice-exporters-brace-for-possible-curbs-on-100-broken-wr-exports",
-      "status": "revisada"
-    },
-    {
-      "id": "w-cf-nitrogeno-2026-11-05",
-      "date": "2026-11-05",
-      "ambito": "economia",
-      "pais": "Mundial",
-      "tag": "mercados",
-      "importancia": 4,
-      "title": "Los abonos nitrogenados siguen caros: la urea de Oriente Medio se ha reducido a la mitad",
-      "summary": "CF Industries, que cifra sus ventas del tercer trimestre en 1.860 millones de dólares (1.659 un año antes), dice que las exportaciones de urea de Oriente Medio se han recortado más o menos a la mitad desde el inicio de la guerra de Irán. En octubre, el 37 % de la capacidad europea de amoníaco estaba parada o a ritmo reducido por el gas, y Trinidad cierra de forma definitiva el 35 % de la suya. India importará más de 10 millones de toneladas de urea y China podría restringir sus exportaciones. Son valoraciones de un productor de abonos.",
-      "source": "AgNavigator (CF Industries)",
-      "url": "https://www.agnavigator.com/Article/2026/11/05/nitrogen-market-update-cf-industries-reports-q3-2026-results/",
       "status": "revisada"
     }
   ]
