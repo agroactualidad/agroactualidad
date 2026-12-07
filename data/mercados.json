@@ -1,50 +1,20 @@
 {
-  "updated": "2026-12-06T14:55:56+00:00",
-  "checked": "2026-12-06T14:55:56+00:00",
-  "charts": [
-    {
-      "id": "fao",
-      "title": "Índice FAO de octubre: variación mensual por grupo",
-      "unit": "%",
-      "date": "2026-11-06",
-      "decimals": 1,
-      "signed": true,
-      "intro": "Variación respecto a septiembre. El índice general quedó en 133,9 puntos.",
-      "bars": [
-        {
-          "label": "Azúcar",
-          "value": 6.6,
-          "src": "FAO, octubre"
-        },
-        {
-          "label": "Aceites vegetales",
-          "value": 0.3,
-          "src": "FAO, octubre"
-        },
-        {
-          "label": "Índice general",
-          "value": -1.2,
-          "src": "FAO, octubre"
-        },
-        {
-          "label": "Lácteos",
-          "value": -1.1,
-          "src": "FAO, octubre"
-        },
-        {
-          "label": "Carne",
-          "value": -1.2,
-          "src": "FAO, octubre"
-        },
-        {
-          "label": "Cereales",
-          "value": -4.5,
-          "src": "FAO, octubre"
-        }
-      ]
-    }
-  ],
+  "updated": "2026-12-07T17:57:32+00:00",
+  "checked": "2026-12-07T17:57:32+00:00",
+  "charts": [],
   "items": [
+    {
+      "id": "m-el-adelanto-de-las-cosechas-de-uva-en-el-sur-del-p-2026-12-07",
+      "date": "2026-12-07",
+      "title": "La cosecha de uva en el sur de Perú avanza y compensa en parte la menor producción del norte",
+      "summary": "La campaña de uva de mesa en Perú avanza con buenas condiciones comerciales para las variedades verdes, cuyos precios en Estados Unidos son bastante superiores a los de la temporada anterior. Mientras tanto, las adversidades meteorológicas en el norte del país están afectando a la producción de la zona.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9900248/el-adelanto-de-las-cosechas-de-uva-en-el-sur-del-peru-compensa-parcialmente-la-menor-produccion-del-norte/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-la-producci-n-espa-ola-de-cereales-ha-bajado-m-s-d-2026-12-06",
       "date": "2026-12-06",
@@ -1591,18 +1561,6 @@
       "summary": "En las sesiones del 3 y 4 de noviembre, el trigo se pagó a 226 €/t en León y 236 €/t en Salamanca, y la cebada a 221 y 231 €/t, con bajadas de uno y dos euros. El maíz cedió hasta 243 €/t en Salamanca; en León no hubo precio al no haber acuerdo entre compradores y vendedores.",
       "source": "Agronews Castilla y León",
       "url": "https://www.agronewscastillayleon.com/precios-agrarios-2-6-noviembre-2026-porcino-cereales-vacuno",
-      "status": "revisada"
-    },
-    {
-      "id": "fao-indice-precios-2026-11-06",
-      "date": "2026-11-06",
-      "ambito": "mundo",
-      "tag": "mercados",
-      "importancia": 5,
-      "title": "El índice de precios de los alimentos de la FAO baja un 1,2 % en octubre, con el azúcar disparado",
-      "summary": "El indicador quedó en 133,9 puntos, un 1,2 % menos que en septiembre pero un 5,9 % por encima de octubre de 2025. Los cereales cayeron un 4,5 %, la carne un 1,2 % y los lácteos un 1,1 %, mientras el azúcar subió un 6,6 %, cuarto mes al alza y máximo desde diciembre de 2024.",
-      "source": "Tribuna do Sertão (datos de la FAO)",
-      "url": "https://www.tribunadosertao.com.br/geral/2026/11/06/1014931-indice-da-fao-de-precos-de-alimentos-recua-12-em-outubro",
       "status": "revisada"
     }
   ]

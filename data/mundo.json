@@ -1,8 +1,60 @@
 {
-  "updated": "2026-12-06T14:55:56+00:00",
-  "checked": "2026-12-06T14:55:56+00:00",
+  "updated": "2026-12-07T17:57:32+00:00",
+  "checked": "2026-12-07T17:57:32+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-los-altos-precios-y-el-exceso-de-oferta-frenan-las-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Precios altos y exceso de oferta frenan la exportación de manzana polaca",
+      "summary": "La temporada de manzana en Polonia se ve condicionada por el exceso de oferta. La cosecha ha bajado cerca de un 20 % por las heladas de primavera, pero las grandes existencias de la campaña anterior siguen compitiendo en el mercado.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899871/los-altos-precios-y-el-exceso-de-oferta-frenan-las-exportaciones-de-manzana-polaca-esta-temporada/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "Polonia"
+    },
+    {
+      "id": "w-pakist-n-prev-una-cosecha-r-cord-de-c-tricos-de-3-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Pakistán anticipa una cosecha de cítricos muy superior y de mejor calidad, pero con dificultades para exportar",
+      "summary": "Pakistán prevé una campaña de cítricos bastante más abundante que la habitual, con fruta de mejor calibre y calidad. Sin embargo, el cierre de la frontera con Afganistán y un fuerte encarecimiento complicarían la llegada del producto a los compradores internacionales.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899362/pakistan-preve-una-cosecha-record-de-citricos-de-3-8-millones-de-toneladas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "logistica",
+      "ambito": "politica",
+      "pais": "Pakistán"
+    },
+    {
+      "id": "w-los-retrasos-portuarios-y-el-ni-o-complican-el-sum-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Retrasos portuarios y El Niño complican el suministro de ajo argentino a América del Norte",
+      "summary": "Los envíos de ajo argentino hacia América del Norte están a punto de empezar, pero las lluvias lentas y constantes en Argentina dejaron el producto húmedo. Por eso hubo que esperar a que se secara antes de embarcarlo, y los retrasos portuarios junto con El Niño complican el suministro.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899404/los-retrasos-portuarios-y-el-nino-complican-el-suministro-de-ajo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "logistica",
+      "ambito": "clima",
+      "pais": "Argentina"
+    },
+    {
+      "id": "w-no-hay-escasez-en-el-mercado-a-pesar-de-que-el-ni-2026-12-07",
+      "date": "2026-12-07",
+      "title": "El Niño reduce la oferta temprana de mango peruano, pero el mercado mantiene el suministro",
+      "summary": "La situación del mercado del mango es excepcional por una combinación de factores. Las lluvias asociadas a El Niño han afectado gran parte de la oferta temprana procedente de Perú, aunque el suministro se mantiene sin escasez.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899320/no-hay-escasez-en-el-mercado-a-pesar-de-que-el-nino-ha-destruido-gran-parte-de-la-oferta-temprana-de-mango-peruano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "clima",
+      "pais": "Perú"
+    },
     {
       "id": "w-el-adelanto-de-las-importaciones-de-mandarinas-chi-2026-12-04",
       "date": "2026-12-04",
@@ -690,19 +742,6 @@
       "summary": "El organismo de la ONU prevé que el fenómeno alcance su máximo entre octubre y diciembre y que sus efectos sobre siembras, cosechas y precios se alarguen hasta principios de 2028. Señala riesgo de sequía en el Corredor Seco centroamericano, el Sahel, África oriental y austral, y de inundaciones en el Cuerno de África y partes de Sudamérica. Pide a la COP31 más financiación anticipada: hoy supone menos del 2 % de la ayuda humanitaria.",
       "source": "Programa Mundial de Alimentos",
       "url": "https://www.wfp.org/news/cop31-world-food-programme-urges-use-innovative-finance-prevent-climate-shocks-becoming-hunger",
-      "status": "revisada"
-    },
-    {
-      "id": "w-india-arroz-restricciones-2026-11-06",
-      "date": "2026-11-06",
-      "ambito": "politica",
-      "pais": "India",
-      "tag": "politica",
-      "importancia": 3,
-      "title": "Los exportadores indios temen nuevas restricciones a la exportación de arroz partido",
-      "summary": "Según S&P Global, el Gobierno se reunió el 4 de noviembre y estudiaría limitar las ventas de arroz blanco 100 % partido por la subida de precios internos y la competencia de la industria del etanol y de los piensos. No hay notificación oficial y un directivo del sector cree que es pronto para esperar una medida. El precio de referencia en Kakinada fue de 336 dólares por tonelada (un 5 % más que hace un mes). S&P prevé una producción india de 146 millones de toneladas en 2026/27, 8 millones menos por El Niño.",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/110626-indian-rice-exporters-brace-for-possible-curbs-on-100-broken-wr-exports",
       "status": "revisada"
     }
   ]

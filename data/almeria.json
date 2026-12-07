@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-05T14:57:25+00:00",
+  "updated": "2026-12-07T17:57:32+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "las-demoras-en-las-inspecciones-del-puerto-de-alme-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Retrasos en el PIF del puerto de Almería preocupan al sector hortofrutícola",
+      "summary": "Los operadores hortofrutícolas se muestran preocupados por la lentitud de los controles en el Punto de Inspección Fronteriza del puerto de Almería. La ralentización afecta sobre todo a la entrada de frutas y hortalizas procedentes de Marruecos. Todo ello pone en duda el papel del puerto como plataforma logística del sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899810/las-demoras-en-las-inspecciones-del-puerto-de-almeria-ponen-en-riesgo-su-potencial-como-plataforma-logistica-hortofruticola/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "logistica"
+    },
     {
       "id": "el-nuevo-convenio-de-manipulado-hortofrut-cola-de-2026-12-04",
       "date": "2026-12-04",
@@ -201,6 +212,6 @@
       "importancia": 3
     }
   ],
-  "checked": "2026-12-06T14:55:56+00:00",
+  "checked": "2026-12-07T17:57:32+00:00",
   "charts": []
 }
