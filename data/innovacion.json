@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-07T17:57:32+00:00",
-  "checked": "2026-12-07T17:57:32+00:00",
+  "updated": "2026-12-08T17:30:32+00:00",
+  "checked": "2026-12-08T17:30:32+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-new-late-june-bearing-strawberry-variety-introduce-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Flevo Berry presenta Flynt, una nueva variedad de fresa de fructificación tardía",
+      "summary": "Flevo Berry ha presentado Flynt, una variedad de fresa de fructificación tardía que se plantea como sucesora de alta gama de Faith. Según el extracto, encaja bien en el calendario de cosecha y ofrece una calidad de fruto pensada para los exigentes programas de las cadenas de distribución.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9899002/new-late-june-bearing-strawberry-variety-introduced/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
+    {
+      "id": "i-demand-grows-for-passive-greenhouse-lighting-solut-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Crece la demanda de una cubierta pasiva de iluminación para invernaderos",
+      "summary": "La empresa UbiQD indica que la cubierta UbiGro Cover para invernaderos gana adopción comercial. Para atender la demanda prevista hasta 2027, amplía su volumen de fabricación. Ya ha recibido pedidos de más de treinta y cinco explotaciones, a través de venta directa y distribuidores.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9900547/demand-grows-for-passive-greenhouse-lighting-solution/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "maquinaria"
+    },
     {
       "id": "i-nuestro-programa-de-mejora-varietal-ha-despertado-2026-12-07",
       "date": "2026-12-07",

@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-07T17:57:32+00:00",
-  "checked": "2026-12-07T17:57:32+00:00",
+  "updated": "2026-12-08T17:30:32+00:00",
+  "checked": "2026-12-08T17:30:32+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-us-farm-bill-deal-emerges-at-last-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Estados Unidos logra por fin un acuerdo sobre su ley agraria tras tres prórrogas",
+      "summary": "Tras tres prórrogas, el Congreso de Estados Unidos ha presentado una propuesta bipartidista para la farm bill, la ley agraria del país. El avance supone desbloquear una negociación que llevaba mucho tiempo estancada.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23537-us-farm-bill-deal-emerges-at-last",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-south-korea-incheon-becomes-first-to-receive-agric-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Incheon, primera ciudad metropolitana de Corea del Sur en recibir un premio del Ministerio de Agricultura en horticultura",
+      "summary": "Incheon ha obtenido la máxima calificación en la evaluación de 2026 del Ministerio de Agricultura surcoreano sobre sus programas locales de horticultura protegida. Con este resultado, se convierte en la primera ciudad metropolitana que recibe una distinción institucional del ministerio.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9899006/south-korea-incheon-becomes-first-to-receive-agriculture-ministry-award-for-horticulture/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "Corea del Sur"
+    },
+    {
+      "id": "w-saudi-arabia-nadec-completes-sar-85-m-acquisition-2026-12-08",
+      "date": "2026-12-08",
+      "title": "NADEC completa la compra de activos de un invernadero high-tech en Arabia Saudí por 85 millones de riyales",
+      "summary": "La empresa NADEC ha cerrado la adquisición de los activos de una instalación de invernaderos de alta tecnología de seis hectáreas por 85 millones de riyales saudíes. La autoridad de competencia le ha comunicado que la operación no requiere notificación previa.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9899008/saudi-arabia-nadec-completes-sar-85-m-acquisition-of-greenhouse-facility-assets/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Arabia Saudí"
+    },
     {
       "id": "w-los-altos-precios-y-el-exceso-de-oferta-frenan-las-2026-12-07",
       "date": "2026-12-07",

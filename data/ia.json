@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T05:57:48+00:00",
-  "checked": "2026-12-07T17:57:32+00:00",
+  "updated": "2026-12-08T17:30:32+00:00",
+  "checked": "2026-12-08T17:30:32+00:00",
   "charts": [
     {
       "id": "cosecha-mecanica",
@@ -24,6 +24,33 @@
     }
   ],
   "items": [
+    {
+      "id": "a-from-thermostats-to-data-driven-greenhouses-the-ne-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Los invernaderos pasan de los termostatos a la gestión basada en datos del clima y el riego",
+      "summary": "El artículo repasa la evolución del control ambiental en invernaderos, desde los sistemas sencillos de termostato hasta los equipos actuales. Hoy los productores disponen de sensores, ordenadores de control climático, monitorización del riego y previsiones meteorológicas que generan grandes volúmenes de información diaria.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9899119/from-thermostats-to-data-driven-greenhouses-the-next-step-in-environmental-control/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "datos",
+      "origen": "mundo"
+    },
+    {
+      "id": "a-our-next-farm-s-design-will-certainly-include-thi-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Growy automatiza la retirada de residuos vegetales en su granja vertical de Ámsterdam",
+      "summary": "La empresa Growy ha incorporado en su granja vertical de Ámsterdam un sistema de transporte por vacío (HYTT) para retirar los restos de las plantas. Tras la cosecha de la lechuga, raíces y sustrato se envían por tuberías a un contenedor situado fuera de la zona de producción. Según la noticia, esto ahorra entre dos y tres horas de trabajo al día.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9900616/our-next-farm-s-design-will-certainly-include-this-system/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "robots",
+      "origen": "europa",
+      "pais": "Países Bajos"
+    },
     {
       "id": "a-un-robot-logra-un-92-de-xito-en-el-agarre-de-racim-2026-12-02",
       "date": "2026-12-02",

@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-07T17:57:32+00:00",
-  "checked": "2026-12-07T17:57:32+00:00",
+  "updated": "2026-12-08T17:30:32+00:00",
+  "checked": "2026-12-08T17:30:32+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-promising-start-to-the-french-lettuce-season-2026-12-08",
+      "date": "2026-12-08",
+      "title": "La lechuga francesa gana presencia en los mercados mayoristas alemanes ante la Navidad",
+      "summary": "La oferta de lechuga importada de Francia en los mercados mayoristas alemanes aumenta poco a poco a medida que se acerca la Navidad. La producción alemana, favorecida por el tiempo, tuvo suficiente volumen durante bastante tiempo, por lo que la campaña francesa arrancó con algo de retraso.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9900413/promising-start-to-the-french-lettuce-season/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
     {
       "id": "m-el-adelanto-de-las-cosechas-de-uva-en-el-sur-del-p-2026-12-07",
       "date": "2026-12-07",
@@ -1549,18 +1561,6 @@
       "summary": "El informe WASDE de noviembre estima un rendimiento de 179,6 bushels por acre en maíz y existencias finales de 1.758 millones, con la soja en 53,3 bushels por acre y 4.574 millones de producción. La producción mundial de trigo queda en 827,51 millones de toneladas.",
       "source": "USDA (informe WASDE)",
       "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf",
-      "status": "revisada"
-    },
-    {
-      "id": "lonjas-cereales-2026-11-07",
-      "date": "2026-11-07",
-      "ambito": "espana",
-      "tag": "mercados",
-      "importancia": 3,
-      "title": "Los cereales cierran la semana a la baja en las lonjas de León, Salamanca y Barcelona",
-      "summary": "En las sesiones del 3 y 4 de noviembre, el trigo se pagó a 226 €/t en León y 236 €/t en Salamanca, y la cebada a 221 y 231 €/t, con bajadas de uno y dos euros. El maíz cedió hasta 243 €/t en Salamanca; en León no hubo precio al no haber acuerdo entre compradores y vendedores.",
-      "source": "Agronews Castilla y León",
-      "url": "https://www.agronewscastillayleon.com/precios-agrarios-2-6-noviembre-2026-porcino-cereales-vacuno",
       "status": "revisada"
     }
   ]
