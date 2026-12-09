@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-08T17:30:32+00:00",
-  "checked": "2026-12-08T17:30:32+00:00",
+  "updated": "2026-12-09T19:44:52+00:00",
+  "checked": "2026-12-09T19:44:52+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-una-delegaci-n-internacional-visita-china-para-exp-2026-12-09",
+      "date": "2026-12-09",
+      "title": "Una misión internacional de líderes del arándano explora oportunidades comerciales en China",
+      "summary": "Más de treinta representantes del sector del arándano de distintos países viajaron a China en una misión empresarial organizada por la Organización Internacional del Arándano. El objetivo es analizar el potencial de este mercado para productores y exportadores.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9900320/una-delegacion-internacional-visita-china-para-explorar-el-potencial-del-sector-del-arandano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "China"
+    },
+    {
+      "id": "w-china-abre-su-mercado-a-los-ar-ndanos-frescos-marr-2026-12-09",
+      "date": "2026-12-09",
+      "title": "China abre por primera vez su mercado a los arándanos frescos de Marruecos",
+      "summary": "Las autoridades sanitarias marroquíes y la asociación de productores de frutos rojos animan a productores y exportadores a iniciar los trámites para vender arándanos frescos en China. El mercado chino acaba de abrirse a esta fruta procedente de Marruecos.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9900915/china-abre-su-mercado-a-los-arandanos-frescos-marroquies/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "China y Marruecos"
+    },
     {
       "id": "w-us-farm-bill-deal-emerges-at-last-2026-12-08",
       "date": "2026-12-08",
