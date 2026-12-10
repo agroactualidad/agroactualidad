@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-09T19:44:52+00:00",
-  "checked": "2026-12-09T19:44:52+00:00",
+  "updated": "2026-12-10T21:41:35+00:00",
+  "checked": "2026-12-10T21:41:35+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-trump-says-u-s-will-extend-its-trade-truce-with-ch-2026-12-10",
+      "date": "2026-12-10",
+      "title": "EE. UU. prorrogará la tregua comercial con China y la soja sube de precio",
+      "summary": "Estados Unidos anuncia que mantendrá la tregua comercial con China. La medida impulsa al alza el precio de la soja, con la promesa de más compras de cosecha y un alivio arancelario para los agricultores estadounidenses.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/farm-policy/trump-says-u-s-will-extend-its-trade-truce-with-china",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "EE. UU. y China"
+    },
+    {
+      "id": "w-la-ue-reserva-13-9-millones-para-promocionar-fruta-2026-12-10",
+      "date": "2026-12-10",
+      "title": "La UE destinará 13,9 millones a promocionar frutas y hortalizas frescas en 2027",
+      "summary": "La Comisión Europea reservará 13,9 millones de euros en 2027 para programas que impulsen el consumo de fruta y hortaliza fresca en el mercado comunitario. Esta partida forma parte de un presupuesto agroalimentario de 167 millones de euros.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9900900/la-ue-reserva-13-9-millones-para-promocionar-frutas-y-hortalizas-frescas-en-2027/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "UE"
+    },
     {
       "id": "w-una-delegaci-n-internacional-visita-china-para-exp-2026-12-09",
       "date": "2026-12-09",
@@ -781,32 +807,6 @@
       "summary": "La conferencia, en Antalya hasta el 20 de noviembre, arrancó con un llamamiento de la FAO a invertir más en seguridad alimentaria y agricultura resistente al clima. El Ministerio de Agricultura turco y el FIDA presentaron un informe sobre cómo la volatilidad de precios de 2026 agrava los efectos del clima. Turquía lanzó además la iniciativa Turquoise Nexus, con compromisos de los países a partir de 2027. La FAO recuerda que la agricultura supone el 70 % de las extracciones de agua dulce.",
       "source": "Global Agriculture (FAO)",
       "url": "https://www.global-agriculture.com/global-agriculture/fao-warns-el-nino-heat-is-threatening-food-production-as-cop31-opens/",
-      "status": "revisada"
-    },
-    {
-      "id": "w-cnh-kobelco-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "empresas",
-      "pais": "Mundial",
-      "tag": "mercados",
-      "importancia": 3,
-      "title": "CNH vende el 70 % de su negocio de construcción a Kobelco para centrarse en maquinaria agrícola",
-      "summary": "La sociedad conjunta se valora en 1.000 millones de dólares y CNH espera ingresar unos 700 millones para reducir deuda; el cierre se prevé para finales de 2027. En el tercer trimestre, los ingresos fueron planos (4.350 millones) y el beneficio ajustado casi se duplicó (205 millones). Su consejero delegado habla de «mejores indicadores del ciclo en Norteamérica», con volatilidad en Europa, Oriente Medio, África y Brasil.",
-      "source": "AgNavigator (CNH)",
-      "url": "https://www.agnavigator.com/Article/2026/11/09/cnh-sharpens-agriculture-focus-with-kobelco-deal-as-farm-machinery-recovery-gathers-pace/",
-      "status": "revisada"
-    },
-    {
-      "id": "w-wfp-el-nino-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "clima",
-      "pais": "Mundial",
-      "tag": "clima",
-      "importancia": 4,
-      "title": "El PMA calcula que El Niño puede llevar al hambre aguda a otros 49 millones de personas a finales de 2027",
-      "summary": "El organismo de la ONU prevé que el fenómeno alcance su máximo entre octubre y diciembre y que sus efectos sobre siembras, cosechas y precios se alarguen hasta principios de 2028. Señala riesgo de sequía en el Corredor Seco centroamericano, el Sahel, África oriental y austral, y de inundaciones en el Cuerno de África y partes de Sudamérica. Pide a la COP31 más financiación anticipada: hoy supone menos del 2 % de la ayuda humanitaria.",
-      "source": "Programa Mundial de Alimentos",
-      "url": "https://www.wfp.org/news/cop31-world-food-programme-urges-use-innovative-finance-prevent-climate-shocks-becoming-hunger",
       "status": "revisada"
     }
   ]

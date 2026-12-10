@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-08T17:30:32+00:00",
-  "checked": "2026-12-09T19:44:52+00:00",
+  "updated": "2026-12-10T21:41:35+00:00",
+  "checked": "2026-12-10T21:41:35+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-sakata-extender-los-recubrimientos-de-semillas-sin-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Sakata extenderá a toda Sudamérica sus recubrimientos de semillas libres de microplásticos",
+      "summary": "Sakata Seed Sudamérica incorporará a su catálogo regional una nueva película de recubrimiento para semillas que no contiene microplásticos. La introducción está prevista para agosto de 2026. La medida se enmarca en las iniciativas de la compañía.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901477/sakata-extendera-los-recubrimientos-de-semillas-sin-microplasticos-a-toda-sudamerica/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
+    {
+      "id": "i-zespri-aprueba-una-nueva-variedad-de-kiwi-green146-2026-12-10",
+      "date": "2026-12-10",
+      "title": "Zespri aprueba comercializar Green146, una nueva variedad de kiwi verde para productores neozelandeses",
+      "summary": "El consejo de Zespri ha dado luz verde a la venta de Green146, un kiwi verde creado para impulsar el crecimiento de esta categoría. La variedad superó un amplio programa de ensayos precomerciales antes de su aprobación.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901147/zespri-aprueba-una-nueva-variedad-de-kiwi-green146-para-los-productores-de-nueva-zelanda/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-new-late-june-bearing-strawberry-variety-introduce-2026-12-08",
       "date": "2026-12-08",
@@ -397,30 +421,6 @@
       "summary": "Ambos plantean un modelo basado en control biológico, higiene y aislamiento, plantas reservorio y químicos solo cuando sean compatibles con la fauna auxiliar. Koppert considera al ácaro depredador A. limonicus la opción más eficaz hoy, sin materias activas autorizadas eficaces. El Ayuntamiento pide actuar de forma colectiva y cumplir el protocolo de la Junta.",
       "source": "Infoagro (Koppert)",
       "url": "https://www.infoagro.com/noticias/2026/el_ayuntamiento_de_el_ejido_y_koppert_reconocen_la_importancia_de_la_l.asp",
-      "status": "revisada"
-    },
-    {
-      "id": "i-sandia-fito-gama-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "variedades",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Fitó presenta su gama de sandía para la campaña de primavera en Almería",
-      "summary": "Incluye dos polinizadores de micropepita, Leiva (trasplantes desde principios de diciembre hasta mediados de febrero) y Amaral, y el triploide rayado Taylor, con buen cuajado en frío. Los frutos apuntan a 2-3 kg y la empresa probará esta primavera una sandía de color más llamativo y algo más pequeña.",
-      "source": "Infoagro (Fitó)",
-      "url": "https://www.infoagro.com/noticias/2026/fito_apuesta_por_la_productividad__la_calidad_y_la_rentabilidad_del_ag.asp",
-      "status": "revisada"
-    },
-    {
-      "id": "i-uva-aledo-sin-semillas-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "variedades",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Un proyecto busca una uva de mesa Aledo sin semillas mediante edición genómica",
-      "summary": "UVANOVA reúne a Madeinplant, ValGenetics y el IBMCP-CSIC, con apoyo de la Agència Valenciana de la Innovació y la UE. Aplicará CRISPR-Cas para eliminar las semillas sin cambiar las características de la variedad. La siguiente fase es un protocolo de regeneración in vitro; el artículo no da plazos ni presupuesto.",
-      "source": "Infoagro (NTG España)",
-      "url": "https://www.infoagro.com/noticias/2026/uvanova__un_nuevo_proyecto_para_obtener_uva_de_mesa_aledo_sin_semillas.asp",
       "status": "revisada"
     }
   ]

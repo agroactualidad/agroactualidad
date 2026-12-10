@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-08T17:30:32+00:00",
-  "checked": "2026-12-09T19:44:52+00:00",
+  "checked": "2026-12-10T21:41:35+00:00",
   "charts": [
     {
       "id": "cosecha-mecanica",
@@ -230,34 +230,6 @@
       "status": "revisada",
       "origen": "almeria",
       "pais": "Adra"
-    },
-    {
-      "id": "a-robots-esparrago-china-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "robots",
-      "tag": "innovacion",
-      "importancia": 2,
-      "title": "China prueba robots para cosechar, transportar y clasificar espárrago de invernadero",
-      "summary": "Investigadores de la Academia de Ciencias Agrícolas de Sichuan presentaron los robots en el condado de Lianshui (Jiangsu), que concentra cerca del 30 % del espárrago de invernadero del país. La mecanización del cultivo está por debajo del 20 %. El artículo no da datos de velocidad ni resultados, y cita el coste de los equipos como freno.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9890630/china-trials-harvesting-robots-for-greenhouse-asparagus/",
-      "status": "revisada",
-      "origen": "mundo",
-      "pais": "China"
-    },
-    {
-      "id": "a-hippo-harvest-robots-ia-2026-11-09",
-      "date": "2026-11-09",
-      "ambito": "ia",
-      "origen": "mundo",
-      "pais": "EE. UU.",
-      "tag": "innovacion",
-      "importancia": 4,
-      "title": "Hippo Harvest combina robots y aprendizaje automático para cultivar hoja verde en invernadero",
-      "summary": "La empresa estadounidense cultiva hortalizas de hoja en un invernadero de unos 0,4 ha (1 acre) con hidroponía sin recirculación y robots guiados por modelos de aprendizaje automático. Prevé ampliar a unas 12 hectáreas en Hollister (California) a partir de finales de 2027. Anunció una ronda de 30 millones de dólares en julio. El artículo no aporta datos de rendimiento.",
-      "source": "FreshPlaza (Hippo Harvest)",
-      "url": "https://www.freshplaza.com/article/9890582/where-robotics-and-ai-meet-greenhouse-growing/",
-      "status": "revisada"
     }
   ]
 }
