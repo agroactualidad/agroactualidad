@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-07T17:57:32+00:00",
+  "updated": "2026-12-11T22:42:30+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "el-pimiento-alcanza-un-66-m-s-de-producci-n-comerc-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Una cubierta blanca de polietileno eleva un 66 % la producción comercial de pimiento en un ensayo de Almería",
+      "summary": "La Universidad de Almería comparó en un ensayo el cultivo de pimiento bajo una cubierta blanca de polietileno y bajo un agrotextil negro de polipropileno. Con la cubierta blanca, el rendimiento comercial fue unos 66 % superior. El estudio se publicó el 31 de enero de 2026 en la revista Horticulturae.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901801/el-pimiento-alcanza-un-66-mas-de-produccion-comercial-con-cubierta-blanca-en-un-ensayo-en-almeria/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "innovacion"
+    },
     {
       "id": "las-demoras-en-las-inspecciones-del-puerto-de-alme-2026-12-07",
       "date": "2026-12-07",
@@ -201,6 +212,6 @@
       "importancia": 2
     }
   ],
-  "checked": "2026-12-10T21:41:35+00:00",
+  "checked": "2026-12-11T22:42:30+00:00",
   "charts": []
 }

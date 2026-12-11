@@ -1,8 +1,92 @@
 {
-  "updated": "2026-12-10T21:41:35+00:00",
-  "checked": "2026-12-10T21:41:35+00:00",
+  "updated": "2026-12-11T22:42:30+00:00",
+  "checked": "2026-12-11T22:42:30+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-las-semanas-de-mayor-volumen-definir-n-el-balance-2026-12-11",
+      "date": "2026-12-11",
+      "title": "El volumen de las próximas semanas decidirá el balance del arándano chileno",
+      "summary": "El Comité de Arándanos de Frutas de Chile prevé 94.071 toneladas de fruta fresca para la temporada 2026/27, un 1 % más que la anterior y un 3 % menos que la estimación de septiembre. Su presidente advierte de que las semanas de mayor volumen serán determinantes para el balance final de la campaña.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902123/las-semanas-de-mayor-volumen-definiran-el-balance-del-arandano-chileno/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-la-campa-a-de-kaki-terminar-antes-mientras-la-nar-2026-12-11",
+      "date": "2026-12-11",
+      "title": "La campaña del kaki en España acabará antes por el granizo en Valencia",
+      "summary": "La campaña de kaki será más corta de lo habitual y producirá menos de lo previsto por los daños del granizo en Valencia. Mientras tanto, la naranja española afronta más competencia en la exportación por la prolongación de la campaña sudafricana.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902126/la-campana-de-kaki-terminara-antes-mientras-la-naranja-sigue-perdiendo-espacio/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-el-principal-problema-son-los-precios-decepcionan-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Campaña citrícola griega: calor, lluvias y demanda débil presionan a la baja los precios",
+      "summary": "La campaña de cítricos en Grecia, que empezó con buenas expectativas, se ha visto afectada por el calor y las lluvias de noviembre. A esto se suman una demanda débil y precios bajos, según el balance de un exportador griego.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901079/el-principal-problema-son-los-precios-decepcionantes-que-estamos-viendo-en-todos-los-calibres-calidades-y-origenes/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-se-estima-que-la-producci-n-polaca-de-zanahoria-ca-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Polonia prevé una caída cercana al 15% en la producción de zanahoria este año",
+      "summary": "La superficie cultivada de zanahoria en Polonia se reduce y los precios mayoristas suben este invierno. Un exportador polaco compara la cosecha actual con la anterior a partir de datos estadísticos nacionales.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901582/se-estima-que-la-produccion-polaca-de-zanahoria-caera-casi-un-15-este-ano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-vuelve-a-dispararse-la-demanda-de-fresas-grandes-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Se dispara de nuevo la demanda de fresas grandes para los mercados navideños",
+      "summary": "La campaña de otoño de la fresa holandesa ya ha terminado y un responsable de Frankort&Koning hace balance y anticipa la temporada de importación. Esta ya ha empezado con fresas procedentes de Grecia y Egipto.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899830/vuelve-a-dispararse-la-demanda-de-fresas-grandes-para-los-mercados-navidenos/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-resumen-del-mercado-global-de-la-pera-2026-12-11",
+      "date": "2026-12-11",
+      "title": "El mercado europeo de la pera muestra cosechas desiguales entre países y oferta limitada en Grecia",
+      "summary": "La cosecha de pera en Europa es desigual: Italia recupera volúmenes, mientras España y Francia registran cosechas más reducidas. En Grecia, los daños por granizo limitan la oferta, y en el conjunto del continente predominan las peras de calibre pequeño.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901627/resumen-del-mercado-global-de-la-pera/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-el-kiwi-con-escaso-potencial-de-conservaci-n-podr-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Los envasadores griegos de kiwi buscan salida a fruta de menor capacidad de conservación",
+      "summary": "Los envasadores de kiwi de Grecia tienen dificultades para colocar la fruta que menos aguanta el almacenaje. Según el propietario de Kiwi Hellas, la calidad de los últimos kiwis disponibles en el mercado no es buena, y esa fruta podría suponer hasta el 40 % de las existencias.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9899936/el-kiwi-con-escaso-potencial-de-conservacion-podria-representar-hasta-el-40-del-total-de-las-existencias/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
     {
       "id": "m-top-tips-the-next-marketing-opportunities-may-come-2026-12-10",
       "date": "2026-12-10",
@@ -1730,18 +1814,6 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "europa"
-    },
-    {
-      "id": "wasde-noviembre-2026-11-10",
-      "date": "2026-11-10",
-      "ambito": "mundo",
-      "tag": "mercados",
-      "importancia": 4,
-      "title": "El USDA sitúa la cosecha de maíz de Estados Unidos en 15.893 millones de bushels",
-      "summary": "El informe WASDE de noviembre estima un rendimiento de 179,6 bushels por acre en maíz y existencias finales de 1.758 millones, con la soja en 53,3 bushels por acre y 4.574 millones de producción. La producción mundial de trigo queda en 827,51 millones de toneladas.",
-      "source": "USDA (informe WASDE)",
-      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf",
-      "status": "revisada"
     }
   ]
 }

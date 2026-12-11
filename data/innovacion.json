@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-10T21:41:35+00:00",
-  "checked": "2026-12-10T21:41:35+00:00",
+  "updated": "2026-12-11T22:42:30+00:00",
+  "checked": "2026-12-11T22:42:30+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-las-doce-uvas-de-nochevieja-estrenan-dise-o-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Moyca estrena imagen en el envase de sus doce uvas para Nochevidea con un nuevo concepto visual",
+      "summary": "La empresa Moyca ha actualizado el diseño de su envase de doce uvas para las fiestas de fin de año, con una propuesta visual centrada en la idea de los deseos. El formato busca hacer más cómodo el consumo de la fruta durante las campanadas.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901482/las-doce-uvas-de-nochevieja-estrenan-diseno/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
     {
       "id": "i-sakata-extender-los-recubrimientos-de-semillas-sin-2026-12-10",
       "date": "2026-12-10",
@@ -409,18 +421,6 @@
       "summary": "El robot de inaho, compacto y con batería, trabajó cada día junto a los recolectores de dos productores comerciales, uno en Países Bajos y otro en Bélgica, entre junio y agosto. Uno de ellos pasa a la fase de adopción para 2027. El artículo no da cifras de rendimiento.",
       "source": "HortiDaily (inaho)",
       "url": "https://www.hortidaily.com/article/9890382/harvest-robot-completes-summer-pilots-at-two-european-growers/",
-      "status": "revisada"
-    },
-    {
-      "id": "i-koppert-el-ejido-gestion-integrada-2026-11-10",
-      "date": "2026-11-10",
-      "ambito": "bioinsumos",
-      "tag": "innovacion",
-      "importancia": 5,
-      "title": "El Ejido y Koppert defienden la gestión integrada como respuesta al trips parvispinus",
-      "summary": "Ambos plantean un modelo basado en control biológico, higiene y aislamiento, plantas reservorio y químicos solo cuando sean compatibles con la fauna auxiliar. Koppert considera al ácaro depredador A. limonicus la opción más eficaz hoy, sin materias activas autorizadas eficaces. El Ayuntamiento pide actuar de forma colectiva y cumplir el protocolo de la Junta.",
-      "source": "Infoagro (Koppert)",
-      "url": "https://www.infoagro.com/noticias/2026/el_ayuntamiento_de_el_ejido_y_koppert_reconocen_la_importancia_de_la_l.asp",
       "status": "revisada"
     }
   ]
