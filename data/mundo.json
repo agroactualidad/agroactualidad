@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-11T22:42:30+00:00",
-  "checked": "2026-12-11T22:42:30+00:00",
+  "checked": "2026-12-12T21:20:26+00:00",
   "charts": [],
   "items": [
     {
@@ -820,19 +820,6 @@
       "summary": "Según el USDA, 65 siguen activos; Texas acumula 71 y Nuevo México 38. Arizona confirmó su sexto caso, cerca de Pearce (condado de Cochise), y amplió la zona infestada. El primer caso en el país se notificó el 3 de junio de 2026.",
       "source": "Agri-Pulse (USDA APHIS)",
       "url": "https://agri-pulse.com/articles/25504-daybreak-nov-13-permitting-reform-bill-gets-backing",
-      "status": "revisada"
-    },
-    {
-      "id": "w-mercosur-seis-meses-2026-11-11",
-      "date": "2026-11-11",
-      "ambito": "politica",
-      "pais": "UE y Mercosur",
-      "tag": "politica",
-      "importancia": 4,
-      "title": "Seis meses de acuerdo UE-Mercosur: cupos, salvaguardas y la duda del Tribunal de Justicia",
-      "summary": "El acuerdo provisional se aplica desde el 1 de mayo y eliminará aranceles sobre el 92 % de las importaciones del Mercosur en la UE. Hay cupos cerrados para carne de vacuno y aves, salvaguardas si los precios caen más de un 5 % y una reserva de 45.000 millones para compensar a los agricultores europeos. El Parlamento Europeo pidió en enero (334 votos a 324) que el Tribunal de Justicia revise el pacto; su opinión podría tardar hasta principios de 2028. ASAJA sostiene que no hay competencia justa si no se garantizan las normas de la UE; un analista de BBVA Research ve perdedores en el vacuno extensivo, el azúcar y el bioetanol.",
-      "source": "MercoPress",
-      "url": "https://en.mercopress.com/2026/11/11/eu-mercosur-deal-six-months-on-winners-losers-and-the-question-mark-over-europe-s-top-court",
       "status": "revisada"
     }
   ]
