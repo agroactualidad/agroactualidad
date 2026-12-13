@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-12T21:20:26+00:00",
-  "checked": "2026-12-12T21:20:26+00:00",
+  "updated": "2026-12-13T20:40:36+00:00",
+  "checked": "2026-12-13T20:40:36+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-cobank-biofuel-expansion-to-drive-2027-us-corn-oil-2026-12-11",
+      "date": "2026-12-11",
+      "title": "CoBank prevé que los biocombustibles impulsen el maíz y las oleaginosas de EE. UU. en 2027",
+      "summary": "CoBank prevé que la expansión de los biocombustibles dinamice los mercados de maíz y oleaginosas de Estados Unidos en 2027. Advierte de que las exportaciones afrontarán un dólar más fuerte y una competencia creciente.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23556-cobank-biofuel-expansion-to-drive-2027-us-corn-oilseed-markets",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-cucumber-prices-rise-almost-46-in-uzbekistan-in-no-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Los precios del pepino suben casi un 46 % en Uzbekistán en noviembre",
+      "summary": "En Uzbekistán, los precios de frutas y hortalizas tuvieron comportamientos dispares en noviembre, con subidas mensuales impulsadas por factores estacionales. El pepino se encareció casi un 46 % frente a octubre y el tomate un 38,4 %.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9900491/cucumber-prices-rise-almost-46-in-uzbekistan-in-november/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-en-1997-98-fue-exactamente-igual-una-cosecha-m-s-2026-12-11",
       "date": "2026-12-11",

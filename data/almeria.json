@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-11T22:42:30+00:00",
+  "updated": "2026-12-13T20:40:36+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "almer-a-is-proposing-a-summer-biological-control-p-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Piden un pacto institucional y control biológico en verano para frenar el trips en el pimiento almeriense",
+      "summary": "Las organizaciones agrarias de Almería reclaman con urgencia un acuerdo institucional para detener la caída del cultivo de pimiento por la expansión de Thrips parvispinus. Según datos de Coexphal, la plaga ha causado daños importantes en el cultivo. El sector propone además un programa de control biológico para el verano.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9901177/almeria-is-proposing-a-summer-biological-control-program-to-halt-the-spread-of-thrips-parvispinus/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "el-pimiento-alcanza-un-66-m-s-de-producci-n-comerc-2026-12-11",
       "date": "2026-12-11",
@@ -201,6 +212,6 @@
       "status": "revisada"
     }
   ],
-  "checked": "2026-12-12T21:20:26+00:00",
+  "checked": "2026-12-13T20:40:36+00:00",
   "charts": []
 }
