@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12T21:20:26+00:00",
-  "checked": "2026-12-13T20:40:36+00:00",
+  "checked": "2026-12-14T23:59:07+00:00",
   "charts": [],
   "items": [
     {
@@ -397,30 +397,6 @@
       "summary": "Unos 50 productores vieron el 11 de noviembre en Paran (Arava) las variedades de pimiento de Bayer. La SVPB1028, roja y pensada para exportar por su larga conservación, aún no es comercial. Bayer atribuye parte de la demanda del pimiento israelí a los problemas de trips en España y a la ola de calor en Países Bajos.",
       "source": "HortiDaily (Bayer)",
       "url": "https://www.hortidaily.com/article/9892732/bayer-introduces-red-export-bell-pepper-for-growers-in-arava-valley/",
-      "status": "revisada"
-    },
-    {
-      "id": "i-bull-qii-plataforma-autonoma-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "maquinaria",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Lanzan una plataforma autónoma que circula por invernaderos sin raíles",
-      "summary": "La Bull-Qii DS de Bogaerts se mueve en túneles, invernaderos de plástico y de cristal sin tubos-carril. Su uso principal es aplicar luz UV-C de noche en fresa, y puede servir para controlar oídio sin químicos o llevar otros equipos. No se aportan datos de velocidad ni autonomía.",
-      "source": "HortiDaily (Bogaerts)",
-      "url": "https://www.hortidaily.com/article/9892322/autonomous-driving-platform-for-greenhouses-without-rail-tubes-launched/",
-      "status": "revisada"
-    },
-    {
-      "id": "i-envases-murcia-exportaciones-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "envases",
-      "tag": "innovacion",
-      "importancia": 2,
-      "title": "Las exportaciones de envases y embalajes de Murcia suben un 3,2 % hasta agosto",
-      "summary": "Alcanzan 251,46 millones de euros, según las cifras que dio el consejero de Empresa, Luis Alberto Marín, en una visita a Sonoco. El dato es regional y no se detalla la estadística de origen.",
-      "source": "Infoagro",
-      "url": "https://www.infoagro.com/noticias/2026/las_exportaciones_del_sector_de_los_envases_y_embalajes_crecen_un_3_2_.asp",
       "status": "revisada"
     }
   ]

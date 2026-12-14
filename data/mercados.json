@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-13T20:40:36+00:00",
-  "checked": "2026-12-13T20:40:36+00:00",
+  "updated": "2026-12-14T23:59:07+00:00",
+  "checked": "2026-12-14T23:59:07+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-corn-and-soybean-prices-have-room-to-rally-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Los precios del maíz y la soja podrían subir, aunque la tendencia aún es incierta",
+      "summary": "Los precios del maíz y la soja tienen margen para repuntar, aunque no está claro que lo hagan. Un contrato con vencimiento en julio de 2027 se movió la semana pasada en el nivel más bajo del objetivo a corto plazo de un analista. La próxima cumbre del G20 se presenta como un factor impredecible para el mercado.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/marketing/corn-and-soybean-prices-have-room-to-rally",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-inflaci-n-anual-del-tomate-en-m-xico-cierra-noviem-2026-12-14",
+      "date": "2026-12-14",
+      "title": "La inflación anual del tomate en México alcanza el 76,82 % al cierre de noviembre",
+      "summary": "Según el Inegi, el precio del tomate en México registra una inflación anual del 76,82 % al terminar noviembre. Las previsiones apuntan a que el encarecimiento seguirá en el corto plazo.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902405/inflacion-anual-del-tomate-en-mexico-cierra-noviembre-en-76-82/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-los-pimientos-griegos-son-caros-de-comprar-y-dif-c-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Pimientos griegos: compra cara y venta difícil para los exportadores",
+      "summary": "Los exportadores griegos de pimiento tienen dificultades para trasladar a sus clientes los precios que pagan a los productores. Esa diferencia complica la venta de la campaña actual.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901074/los-pimientos-griegos-son-caros-de-comprar-y-dificiles-de-vender/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-el-precio-en-origen-del-pl-tano-de-canarias-cae-a-2026-12-14",
+      "date": "2026-12-14",
+      "title": "El plátano canario se abarata un 22 % en una semana y queda bajo su coste de producción",
+      "summary": "Según el Informe Semanal de Coyuntura del MAPA, el precio en origen del plátano de Canarias bajó con fuerza en la semana 49 hasta 0,69 euros por kilo. Con ese nivel, el producto queda por debajo de lo que cuesta producirlo.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902439/el-precio-en-origen-del-platano-de-canarias-cae-a-0-69-euros-por-kilo-por-debajo-de-costes/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
     {
       "id": "m-cobank-biofuel-expansion-to-drive-2027-us-corn-oil-2026-12-11",
       "date": "2026-12-11",

@@ -188,30 +188,8 @@
       "url": "https://www.moncloa.com/2026/11/14/andalucia-fitosanitarios-thrips-parvispinus-3467890/",
       "status": "revisada",
       "importancia": 5
-    },
-    {
-      "id": "estado-invernaderos-2026-11-13",
-      "date": "2026-11-13",
-      "tag": "campo",
-      "title": "Poniente en plena cosecha de tomate y pimiento; en Níjar, algunos pimientos con ciclos más cortos por el trips",
-      "summary": "El boletín de la Junta de Andalucía sobre la semana del 2 al 8 de noviembre describe buena cuajada y calidad en tomate y pimiento del Poniente, berenjena con rendimientos parecidos a otros años y calabacín y pepino con buena producción. En el Campo de Níjar, los invernaderos afectados por trips registran ciclos de producción más cortos.",
-      "source": "HortiDaily (boletín de la Junta de Andalucía)",
-      "url": "https://www.hortidaily.com/article/9892451/andalusia-s-greenhouse-crops-report-positive-week-as-harvest-season-advances/",
-      "status": "revisada",
-      "importancia": 3
-    },
-    {
-      "id": "coexphal-trips-carta-2026-11-13",
-      "date": "2026-11-13",
-      "tag": "sanidad",
-      "importancia": 5,
-      "title": "Coexphal cifra en 360.000 toneladas lo perdido por el trips en cuatro campañas y pide autorizar productos de emergencia",
-      "summary": "Según Coexphal, desde 2022/23 el volumen de pimiento comercializado en Almería ha caído de media un 10 % por campaña por cultivos destruidos y superficie sin plantar. La pérdida acumulada sería de 360.000 toneladas, 360 millones de euros en origen y 540 en destino. La asociación afirma que el 99 % de las explotaciones aplican gestión integrada y pide al Ministerio de Agricultura autorizar de urgencia materias activas ya permitidas excepcionalmente en otros países de la UE; envió una carta con una caja de pimientos afectados al ministro Luis Planas. Son cifras de la propia organización.",
-      "source": "HortiDaily (Coexphal)",
-      "url": "https://www.hortidaily.com/article/9891979/invasive-thrips-species-costs-almeria-pepper-sector-over-half-a-billion-euros-in-four-seasons/",
-      "status": "revisada"
     }
   ],
-  "checked": "2026-12-13T20:40:36+00:00",
+  "checked": "2026-12-14T23:59:07+00:00",
   "charts": []
 }

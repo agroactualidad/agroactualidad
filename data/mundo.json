@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-13T20:40:36+00:00",
-  "checked": "2026-12-13T20:40:36+00:00",
+  "updated": "2026-12-14T23:59:07+00:00",
+  "checked": "2026-12-14T23:59:07+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-la-primera-egypt-berry-conference-pondr-el-foco-en-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Egipto celebrará su primera conferencia de berries centrada en exportaciones y tecnología de cultivo",
+      "summary": "Egipto consolida sus exportaciones de fresa e invierte cada vez más en arándanos. Su primera Egypt Berry Conference abordará la rentabilidad a largo plazo y la competitividad internacional del sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901623/la-primera-egypt-berry-conference-pondra-el-foco-en-las-exportaciones-y-la-tecnologia-de-cultivo/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "Egipto"
+    },
+    {
+      "id": "w-estados-unidos-adquiere-mayor-protagonismo-en-la-e-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Chile reajusta sus previsiones de exportación de cereza tras las lluvias y apuesta por Estados Unidos",
+      "summary": "Las lluvias de octubre y noviembre han obligado a rebajar las previsiones de exportación de cereza chilena. Aun así, el sector mantiene su plan para diversificar mercados y reforzar su presencia en Estados Unidos.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902139/estados-unidos-adquiere-mayor-protagonismo-en-la-estrategia-de-diversificacion-de-las-cerezas-chilenas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "Chile"
+    },
     {
       "id": "w-queremos-crecer-junto-a-nuestros-clientes-est-n-d-2026-12-11",
       "date": "2026-12-11",
@@ -847,32 +873,6 @@
       "tag": "clima",
       "ambito": "empresas",
       "pais": "Nigeria"
-    },
-    {
-      "id": "w-ipc-alimentos-eeuu-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "economia",
-      "pais": "EE. UU.",
-      "tag": "mercados",
-      "importancia": 2,
-      "title": "Los precios de los alimentos en EE. UU. suben un 0,4 % en octubre tras tres meses estables",
-      "summary": "El IPC de octubre, publicado el 10 de noviembre, muestra que los alimentos del supermercado interrumpen tres meses de precios prácticamente planos. Un economista de Cal Poly espera que la inflación alimentaria siga algo elevada hasta final de 2026 y posiblemente a principios de 2027. No hubo IPC de octubre de 2025 por el cierre del Gobierno federal.",
-      "source": "Agri-Pulse",
-      "url": "https://agri-pulse.com/articles/25504-daybreak-nov-13-permitting-reform-bill-gets-backing",
-      "status": "revisada"
-    },
-    {
-      "id": "w-gusano-barrenador-eeuu-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "clima",
-      "pais": "EE. UU.",
-      "tag": "sanidad",
-      "importancia": 3,
-      "title": "EE. UU. suma 128 casos animales de gusano barrenador del Nuevo Mundo",
-      "summary": "Según el USDA, 65 siguen activos; Texas acumula 71 y Nuevo México 38. Arizona confirmó su sexto caso, cerca de Pearce (condado de Cochise), y amplió la zona infestada. El primer caso en el país se notificó el 3 de junio de 2026.",
-      "source": "Agri-Pulse (USDA APHIS)",
-      "url": "https://agri-pulse.com/articles/25504-daybreak-nov-13-permitting-reform-bill-gets-backing",
-      "status": "revisada"
     }
   ]
 }

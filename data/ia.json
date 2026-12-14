@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T17:30:32+00:00",
-  "checked": "2026-12-13T20:40:36+00:00",
+  "updated": "2026-12-14T23:59:07+00:00",
+  "checked": "2026-12-14T23:59:07+00:00",
   "charts": [
     {
       "id": "cosecha-mecanica",
@@ -24,6 +24,20 @@
     }
   ],
   "items": [
+    {
+      "id": "a-crean-un-sistema-inteligente-de-recogida-de-manzan-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Un consorcio catalán desarrolla un sistema inteligente que recoge del suelo las manzanas por aspiración",
+      "summary": "Un consorcio catalán liderado por FEMAC ha creado un sistema inteligente para recoger del suelo las manzanas mediante aspiración. La iniciativa ya cuenta con un primer prototipo en funcionamiento y busca mejorar la eficiencia de esta tarea.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902447/crean-un-sistema-inteligente-de-recogida-de-manzanas-del-suelo-por-aspiracion/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "robots",
+      "origen": "espana",
+      "pais": "Cataluña"
+    },
     {
       "id": "a-from-thermostats-to-data-driven-greenhouses-the-ne-2026-12-08",
       "date": "2026-12-08",
@@ -146,61 +160,6 @@
       "summary": "La empresa adapta la tecnología de sus robots a un kit con cámara, ordenador a bordo y esparcidor inteligente que se monta en tractores. Cuesta unos 25.000 dólares por unidad y tiene una cartera de unas 100 unidades para finales de 2027, mientras recauda 2 millones de dólares en su filial malasia.",
       "source": "AgNavigator (EarthSense)",
       "url": "https://www.agnavigator.com/Article/2026/11/16/earthsense-finds-a-faster-route-to-market-with-tractor-retrofits/",
-      "status": "revisada"
-    },
-    {
-      "id": "a-moyca-eficiencia-hidrica-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "sensores",
-      "tag": "innovacion",
-      "importancia": 4,
-      "title": "Moyca digitaliza el control del agua de 1.552 hectáreas con sensores en embalses y cabezales",
-      "summary": "El proyecto de año y medio instala sensores piezométricos en 42 balsas, de unos 2 millones de m³ en conjunto, y controla el riego con 52 cabezales con caudalímetro conectados a internet. Los datos se actualizan cada hora y generan alertas por nivel, posibles fugas y pérdidas por evaporación. La empresa, de uva de mesa sin semillas en Murcia, prepara un balance hídrico completo.",
-      "source": "Infoagro (Moyca)",
-      "url": "https://www.infoagro.com/noticias/2026/moyca_impulsa_la_eficiencia_hidrica_mediante_la_digitalizacion_del_con.asp",
-      "status": "revisada",
-      "origen": "espana",
-      "pais": "Murcia"
-    },
-    {
-      "id": "a-pixa-fresa-nocturna-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "robots",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Canadá financia un estudio de tres años sobre un robot que cosecha fresa de noche y detecta plagas",
-      "summary": "La Kwantlen Polytechnic University recibe 540.000 dólares canadienses de NSERC y Mitacs para probar el robot Pixa, de Nupeak Robotics. Estudiarán si puede recolectar de noche y si sus cámaras detectan plagas y enfermedades antes que las inspecciones manuales semanales. Los ensayos serán en invernaderos de investigación y, el tercer año, en uno comercial.",
-      "source": "HortiDaily (KPU)",
-      "url": "https://www.hortidaily.com/article/9892727/can-kpu-awarded-540k-to-study-ai-powered-robotics-for-strawberry-production/",
-      "status": "revisada",
-      "origen": "mundo",
-      "pais": "Canadá"
-    },
-    {
-      "id": "a-bull-qii-plataforma-autonoma-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "robots",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Lanzan una plataforma autónoma que circula por invernaderos sin raíles",
-      "summary": "La Bull-Qii DS de Bogaerts se mueve en túneles, invernaderos de plástico y de cristal sin tubos-carril. Su uso principal es aplicar luz UV-C de noche en fresa, y puede servir para controlar oídio sin químicos o llevar otros equipos. No se aportan datos de velocidad ni autonomía.",
-      "source": "HortiDaily (Bogaerts)",
-      "url": "https://www.hortidaily.com/article/9892322/autonomous-driving-platform-for-greenhouses-without-rail-tubes-launched/",
-      "status": "revisada",
-      "origen": "europa"
-    },
-    {
-      "id": "a-hexagon-senvisio-vinedo-2026-11-13",
-      "date": "2026-11-13",
-      "ambito": "sensores",
-      "origen": "europa",
-      "pais": "Italia (EIMA)",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Hexagon presenta Senvisio, una guía de tractor por cámaras que funciona sin señal de satélite",
-      "summary": "El sistema usa cámaras y procesamiento a bordo para detectar las filas de viñedo, huerto o cítricos, sin líneas guardadas, mapas ni GNSS. Se presentó en la feria EIMA de Bolonia y servirá para pulverizar, segar o abonar. La empresa prevé comercializarlo en 2027, como kit de adaptación o de fábrica.",
-      "source": "AgNavigator (Hexagon)",
-      "url": "https://www.agnavigator.com/Article/2026/11/13/hexagon-targets-satellite-blind-spots-with-vision-based-vineyard-steering/",
       "status": "revisada"
     }
   ]
