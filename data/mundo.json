@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-16T01:47:30+00:00",
-  "checked": "2026-12-16T01:47:30+00:00",
+  "updated": "2026-12-16T16:31:42+00:00",
+  "checked": "2026-12-16T16:31:42+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-las-lluvias-agravan-los-problemas-de-calidad-y-pro-2026-12-16",
+      "date": "2026-12-16",
+      "title": "Las lluvias y la escasa floración agravan la caída de producción y calidad del mango peruano",
+      "summary": "La campaña de mango en Piura registra una bajada fuerte de producción y calidad por la poca floración. Las lluvias continuas han favorecido la aparición de enfermedades fúngicas en la fruta. El presidente de Promango, la asociación de productores peruanos de mango, aporta la visión del sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903321/las-lluvias-agravan-los-problemas-de-calidad-y-produccion-del-mango-peruano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "campo",
+      "ambito": "clima",
+      "pais": "Perú"
+    },
+    {
+      "id": "w-solo-con-precios-competitivos-no-es-suficiente-pa-2026-12-16",
+      "date": "2026-12-16",
+      "title": "El precio no basta: claves para consolidar nuevos destinos de exportación de cítricos egipcios",
+      "summary": "Arranca la nueva campaña de cítricos en Egipto. El director de la exportadora E2M toma como ejemplo la experiencia de su empresa en Canadá para explicar cómo se abren nuevos destinos de exportación. Según el planteamiento de la noticia, competir en precio no garantiza un mercado exterior sostenible.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902005/solo-con-precios-competitivos-no-es-suficiente-para-construir-un-mercado-de-exportacion-sostenible/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Egipto"
+    },
     {
       "id": "w-un-exportador-sudafricano-de-fruta-se-convierte-en-2026-12-15",
       "date": "2026-12-15",
