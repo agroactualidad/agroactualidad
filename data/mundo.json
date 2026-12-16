@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-14T23:59:07+00:00",
-  "checked": "2026-12-14T23:59:07+00:00",
+  "updated": "2026-12-16T01:47:30+00:00",
+  "checked": "2026-12-16T01:47:30+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-un-exportador-sudafricano-de-fruta-se-convierte-en-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Exportadora sudafricana de fruta amplía su negocio con fincas propias y una holding en Países Bajos",
+      "summary": "Una empresa sudafricana de exportación de fruta, dedicada durante más de veinte años a la comercialización, se está convirtiendo en un grupo internacional. Para ello incorpora fincas propias, nuevas divisiones y una sociedad holding en los Países Bajos.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902074/un-exportador-sudafricano-de-fruta-se-convierte-en-grupo-internacional-con-produccion-propia/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Sudáfrica"
+    },
+    {
+      "id": "w-china-recibe-su-primer-cargamento-de-ciruelas-cher-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Llega a China el primer envío de ciruelas cherry sudafricanas tras abrirse el mercado",
+      "summary": "Un primer lote de ciruelas cherry de Sudáfrica llegó por vía aérea al aeropuerto de Shanghái en diciembre. Es la primera vez que esta fruta de hueso sudafricana entra en el mercado chino tras obtener el acceso fitosanitario.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902110/china-recibe-su-primer-cargamento-de-ciruelas-cherry-de-sudafrica-tras-la-apertura-del-mercado/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "China y Sudáfrica"
+    },
+    {
+      "id": "w-productores-ecuatorianos-se-unen-para-llevar-el-ag-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Productores de aguacate de Ecuador se agrupan para exportar su fruta a mercados internacionales",
+      "summary": "Los productores ecuatorianos de aguacate se unen para dar salida competitiva al exterior a su potencial productivo. Para lograrlo deben afrontar la dispersión de la producción, la necesidad de estandarizar procesos y la asistencia técnica en campo.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902134/productores-ecuatorianos-se-unen-para-llevar-el-aguacate-del-pais-a-los-mercados-internacionales/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Ecuador"
+    },
     {
       "id": "w-la-primera-egypt-berry-conference-pondr-el-foco-en-2026-12-14",
       "date": "2026-12-14",

@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-12T21:20:26+00:00",
-  "checked": "2026-12-14T23:59:07+00:00",
+  "updated": "2026-12-16T01:47:30+00:00",
+  "checked": "2026-12-16T01:47:30+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-hay-que-evaluar-el-envase-por-el-desperdicio-que-p-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Evaluar los envases por la merma que evitan, y no solo por su reciclabilidad",
+      "summary": "El artículo sostiene que los envases de fruta con atmósfera modificada deben valorarse según el desperdicio que previenen. Según explica, el estado de la fruta al llegar a Europa depende de cómo funcione el envase durante el trayecto. Un mal resultado puede obligar a reacondicionar la mercancía y elevar las pérdidas.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901598/hay-que-evaluar-el-envase-por-el-desperdicio-que-previene-no-solo-por-su-reciclabilidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
+    {
+      "id": "i-la-mandarina-havva-supera-las-expectativas-produc-2026-12-15",
+      "date": "2026-12-15",
+      "title": "La mandarina Havva supera las previsiones de producción y cotiza hasta un 20% más que otras variedades premium",
+      "summary": "La mandarina Havva ha iniciado su campaña con resultados por encima de lo esperado en productividad, calidad y respuesta comercial. Las primeras recolecciones comenzaron a finales de noviembre y la cosecha avanza a pleno ritmo en Huelva desde principios de diciembre.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902978/la-mandarina-havva-supera-las-expectativas-productivas-y-alcanza-precios-hasta-un-20-superiores-a-otras-variedades-premium/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-this-week-in-agribusiness-december-12-2026-2026-12-12",
       "date": "2026-12-12",

@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-14T23:59:07+00:00",
-  "checked": "2026-12-14T23:59:07+00:00",
+  "updated": "2026-12-16T01:47:30+00:00",
+  "checked": "2026-12-16T01:47:30+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-la-temporada-m-s-corta-de-mango-peruano-podr-a-abr-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Una temporada peruana de mango más corta podría abrir oportunidades a Brasil y México",
+      "summary": "El mercado estadounidense tiene mango suficiente para las promociones navideñas, pero crece la preocupación por el abastecimiento hacia finales del primer trimestre de 2027. Tras campañas más breves de lo previsto en México y Ecuador, el hueco de suministro podría beneficiar a otros orígenes como Brasil y México.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902522/la-temporada-mas-corta-de-mango-peruano-podria-abrir-oportunidades-para-brasil-y-mexico/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-los-20-principales-destinos-de-la-exportaci-n-espa-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Alemania, Francia y Reino Unido encabezan los destinos de la exportación española de frutas y hortalizas frescas",
+      "summary": "Un ranking recoge los veinte principales mercados de las frutas y hortalizas frescas españolas entre enero y septiembre de 2026, ordenados por volumen. Alemania, Francia y Reino Unido ocupan los primeros puestos, seguidos de Portugal y Países Bajos. Marruecos aparece también entre los destinos citados.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902875/los-20-principales-destinos-de-la-exportacion-espanola-de-frutas-y-hortalizas-frescas/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-actualmente-vendemos-m-s-de-500-cajas-de-champi-o-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Los champiñones premium tienen buena acogida en los mercados navideños alemanes",
+      "summary": "Los champiñones blancos, especialmente el calibre premium, son muy demandados en los mercados navideños de Alemania. Según un productor citado, en este momento las cantidades disponibles y los precios son bastante altos y estables.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901673/actualmente-vendemos-mas-de-500-cajas-de-champinones-de-primera-calidad-al-dia/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
     {
       "id": "m-corn-and-soybean-prices-have-room-to-rally-2026-12-14",
       "date": "2026-12-14",

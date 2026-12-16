@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-13T20:40:36+00:00",
+  "updated": "2026-12-16T01:47:30+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "coag-almer-a-pide-definir-la-propuesta-de-medidas-2026-12-15",
+      "date": "2026-12-15",
+      "title": "COAG Almería pide concretar las medidas para frenar la expansión del trips Thrips parvispinus",
+      "summary": "La COAG de Almería pide a la Consejería de Agricultura que desarrolle la propuesta de medidas contra la expansión del Thrips parvispinus. Entre ellas figura una pausa biológica de los cultivos durante el verano.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902556/coag-almeria-pide-definir-la-propuesta-de-medidas-para-frenar-la-expansion-del-thrips-parvispinus/",
+      "importancia": 5,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "almer-a-is-proposing-a-summer-biological-control-p-2026-12-11",
       "date": "2026-12-11",
@@ -177,19 +188,8 @@
       "source": "HortiDaily",
       "url": "https://www.hortidaily.com/article/9893024/spanish-government-urged-to-allow-effective-tools-against-thrips/",
       "status": "revisada"
-    },
-    {
-      "id": "thrips-fitosanitarios-2026-11-14",
-      "date": "2026-11-14",
-      "tag": "sanidad",
-      "title": "Andalucía pide al Gobierno autorizar contra el trips parvispinus los fitosanitarios que ya usan otros países europeos",
-      "summary": "El consejero de Agricultura, Ramón Fernández-Pacheco, reclama que España habilite productos ya disponibles en otros Estados miembros contra la plaga, que vuelve a amenazar el pimiento de Almería. La Consejería no ha concretado qué materias activas pide ni cifras de superficie afectada. Mientras tanto, el control se apoya en la vigilancia temprana y el control biológico.",
-      "source": "Moncloa",
-      "url": "https://www.moncloa.com/2026/11/14/andalucia-fitosanitarios-thrips-parvispinus-3467890/",
-      "status": "revisada",
-      "importancia": 5
     }
   ],
-  "checked": "2026-12-14T23:59:07+00:00",
+  "checked": "2026-12-16T01:47:30+00:00",
   "charts": []
 }
