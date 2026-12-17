@@ -1,28 +1,7 @@
 {
   "updated": "2026-12-14T23:59:07+00:00",
-  "checked": "2026-12-16T16:31:42+00:00",
-  "charts": [
-    {
-      "id": "cosecha-mecanica",
-      "title": "Cosecha de arándano: coste por kilo",
-      "unit": "A$/kg",
-      "date": "2026-11-16",
-      "decimals": 2,
-      "intro": "Cifras de la propia empresa Western Berry (Australia); no es un estudio independiente.",
-      "bars": [
-        {
-          "label": "Recolección manual",
-          "value": 6.0,
-          "src": "Western Berry, 16 nov"
-        },
-        {
-          "label": "Cosechadora mecánica",
-          "value": 0.5,
-          "src": "Western Berry, 16 nov"
-        }
-      ]
-    }
-  ],
+  "checked": "2026-12-17T12:08:19+00:00",
+  "charts": [],
   "items": [
     {
       "id": "a-crean-un-sistema-inteligente-de-recogida-de-manzan-2026-12-14",
@@ -92,75 +71,6 @@
       "ambito": "ia",
       "origen": "mundo",
       "pais": "Australia"
-    },
-    {
-      "id": "a-uga-researchers-use-plant-signals-to-make-indoor-l-2026-11-16",
-      "date": "2026-11-16",
-      "title": "Investigadores de la UGA usan señales de las plantas para hacer más eficiente la iluminación de interior",
-      "summary": "Investigadores de la Universidad de Georgia proponen regular la iluminación suplementaria de los invernaderos según señales de las propias plantas. Los sistemas tradicionales funcionan con temporizadores fijos o programaciones sencillas, lo que puede derivar en un gasto innecesario de luz.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9890283/uga-researchers-use-plant-signals-to-make-indoor-lighting-more-efficient/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "sensores",
-      "origen": "mundo",
-      "pais": "EE. UU."
-    },
-    {
-      "id": "a-trampa-luz-virtual-ia-2026-11-16",
-      "date": "2026-11-16",
-      "ambito": "ia",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "Un modelo de IA entrenado solo con imágenes sintéticas detecta insectos en trampas de invernadero",
-      "summary": "El estudio, publicado en Smart Agricultural Technology, crea un gemelo digital de una trampa luminosa y genera imágenes artificiales de cuatro especies de insectos sin etiquetado manual. El detector YOLO26n entrenado solo con ellas alcanza un 78,6 % de mAP50 en insectos reales. Con una métrica más estricta rinde mucho menos que el entrenado con datos reales (0,367 frente a 0,814).",
-      "source": "HortiDaily (Smart Agricultural Technology)",
-      "url": "https://www.hortidaily.com/article/9892918/using-a-virtual-light-trap-to-detect-pests-in-the-greenhouse/",
-      "status": "revisada",
-      "origen": "mundo"
-    },
-    {
-      "id": "a-western-berry-arandano-autonomo-2026-11-16",
-      "date": "2026-11-16",
-      "ambito": "robots",
-      "tag": "innovacion",
-      "importancia": 4,
-      "title": "Un productor australiano de arándano prueba tractores sin conductor y cosecha mecánica a una décima parte del coste",
-      "summary": "Western Berry, con 120 hectáreas al norte de Perth, ensaya tractores autónomos para pulverizar y una cosechadora mecánica con batería solar que recoge hasta 6 toneladas al día. Según la empresa, cuesta unos 0,50 dólares australianos por kilo frente a 6 de la recolección manual. Espera cosechar casi 1.500 toneladas y que a lo sumo la mitad se recoja a máquina.",
-      "source": "HortiDaily (Western Berry)",
-      "url": "https://www.hortidaily.com/article/9892923/blueberry-grower-in-australia-trials-driverless-tractors-and-autonomous-harvesting/",
-      "status": "revisada",
-      "origen": "mundo",
-      "pais": "Australia"
-    },
-    {
-      "id": "a-digitalizacion-invernadero-ciberseguridad-2026-11-16",
-      "date": "2026-11-16",
-      "ambito": "datos",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "La digitalización del invernadero trae nuevas herramientas y nuevos riesgos de ciberseguridad",
-      "summary": "Expertos de TNO advierten de que los sistemas de clima, energía y riego están conectados y que los proveedores suelen acceder en remoto, lo que expone a los cultivos ante un ataque. Recomiendan mapear qué está conectado, vigilar los accesos y preparar un plan de incidentes. Otros trabajos presentados analizan 16 técnicas para localizar sensores y robots.",
-      "source": "HortiDaily (TNO, 30MHz)",
-      "url": "https://www.hortidaily.com/article/9892775/greenhouse-digitalization-brings-new-tools-and-new-cybersecurity-risks/",
-      "status": "revisada",
-      "origen": "europa",
-      "pais": "Países Bajos"
-    },
-    {
-      "id": "a-earthsense-kit-tractor-2026-11-16",
-      "date": "2026-11-16",
-      "ambito": "ia",
-      "origen": "mundo",
-      "pais": "Malasia e Indonesia",
-      "tag": "innovacion",
-      "importancia": 3,
-      "title": "EarthSense lleva su abonado de precisión con IA a tractores ya existentes en palma de aceite",
-      "summary": "La empresa adapta la tecnología de sus robots a un kit con cámara, ordenador a bordo y esparcidor inteligente que se monta en tractores. Cuesta unos 25.000 dólares por unidad y tiene una cartera de unas 100 unidades para finales de 2027, mientras recauda 2 millones de dólares en su filial malasia.",
-      "source": "AgNavigator (EarthSense)",
-      "url": "https://www.agnavigator.com/Article/2026/11/16/earthsense-finds-a-faster-route-to-market-with-tractor-retrofits/",
-      "status": "revisada"
     }
   ]
 }

@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-16T01:47:30+00:00",
+  "updated": "2026-12-17T12:08:19+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "agroponiente-se-incorpora-al-comit-de-frutas-y-hor-2026-12-17",
+      "date": "2026-12-17",
+      "title": "Agroponiente se incorpora al Comité de Frutas y Hortalizas de AECOC",
+      "summary": "La empresa almeriense Agroponiente se suma al Comité de Frutas y Hortalizas de AECOC, un órgano que reúne a productores, comercializadores y grandes cadenas de distribución. Su consejero delegado, Imanol Almudí, será quien represente a la compañía en este comité.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/agroponiente-comite-frutas-hortalizas-aecoc/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados"
+    },
+    {
+      "id": "labretxa-f1-destaca-por-su-calibre-firmeza-y-renta-2026-12-17",
+      "date": "2026-12-17",
+      "title": "Sakata presenta en Almería LaBretxa F1, un pimiento Lamuyo de ciclo tardío con buen calibre y firmeza",
+      "summary": "La empresa Sakata ha dado a conocer en Almería su nueva variedad de pimiento Lamuyo rojo para ciclo tardío, ante productores y técnicos de las principales zonas de cultivo. Destaca por su potencial productivo, su calibre grande y su buena firmeza, lo que le da una calidad comercial atractiva para el productor.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/labretxa-f1-destaca-por-su-calibre-firmeza-y-rentabilidad-en-lamuyo-rojo/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "innovacion"
+    },
     {
       "id": "coag-almer-a-pide-definir-la-propuesta-de-medidas-2026-12-15",
       "date": "2026-12-15",
@@ -177,19 +199,8 @@
       "importancia": 5,
       "status": "auto",
       "tag": "sanidad"
-    },
-    {
-      "id": "berja-trips-6-por-ciento-2026-11-16",
-      "date": "2026-11-16",
-      "tag": "sanidad",
-      "importancia": 4,
-      "title": "La Junta: el trips afecta ya al 6 % de la superficie de pimiento, frente al 3,5 % de la campaña anterior",
-      "summary": "En una visita a un invernadero de Berja, el consejero Ramón Fernández-Pacheco dijo que el pimiento afectado ha subido del 3,5 % entre octubre y diciembre pasados al 6 % a finales de octubre. Almería produce cerca de un millón de toneladas en unas 13.500 hectáreas. Considera «insuficientes» las herramientas actuales, incluidos los protocolos de control biológico de la Junta, y sostiene que la solución pasa por autorizar materias activas.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893024/spanish-government-urged-to-allow-effective-tools-against-thrips/",
-      "status": "revisada"
     }
   ],
-  "checked": "2026-12-16T16:31:42+00:00",
+  "checked": "2026-12-17T12:08:19+00:00",
   "charts": []
 }

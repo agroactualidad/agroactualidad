@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-16T16:31:42+00:00",
-  "checked": "2026-12-16T16:31:42+00:00",
+  "updated": "2026-12-17T12:08:19+00:00",
+  "checked": "2026-12-17T12:08:19+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-malas-perspectivas-agrarias-para-la-ce-advierten-d-2026-12-17",
+      "date": "2026-12-17",
+      "title": "Unión de Uniones ve insuficientes las previsiones de la CE: menos agricultores no mejoraría la renta agraria",
+      "summary": "Unión de Uniones considera preocupantes las perspectivas agrarias de la Comisión Europea hasta 2035, porque chocan con los objetivos de la política que impulsa Bruselas. Según esas mismas estimaciones, la renta por trabajador agrario apenas crecería en la próxima década, principalmente por la reducción de la mano de obra.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/malas-perspectivas-agrarias-para-la-ce-advierten-de-que-perder-agricultores-no-puede-ser-la-formula-europea-para-mejorar-la-renta-agraria/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "economia",
+      "pais": "UE"
+    },
+    {
+      "id": "w-3-farmers-say-weather-rewrote-the-2026-cotton-seas-2026-12-17",
+      "date": "2026-12-17",
+      "title": "Tres algodoneros de EE. UU. describen una campaña 2026 marcada por inundaciones, sequía y rendimientos desiguales",
+      "summary": "Tres productores de algodón de distintos estados estadounidenses relatan una temporada 2026 muy inestable por el clima. Las inundaciones y la sequía han provocado rindes irregulares en el Cotton Belt.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/cotton/3-farmers-say-weather-rewrote-the-2026-cotton-season",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "EE. UU."
+    },
     {
       "id": "w-las-lluvias-agravan-los-problemas-de-calidad-y-pro-2026-12-16",
       "date": "2026-12-16",
@@ -899,45 +925,6 @@
       "tag": "clima",
       "ambito": "clima",
       "pais": "Perú"
-    },
-    {
-      "id": "w-usda-grants-support-oats-research-2026-11-16",
-      "date": "2026-11-16",
-      "title": "EE. UU. concede más de un millón de dólares para investigar la avena",
-      "summary": "El Departamento de Agricultura de Estados Unidos (USDA) ha destinado ayudas a un laboratorio universitario de cereales de grano pequeño. La financiación supera el millón de dólares y se dirige a la investigación sobre la avena.",
-      "source": "World-Grain",
-      "url": "https://www.world-grain.com/articles/23461-usda-grants-support-oats-research",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "politica",
-      "pais": "EE. UU."
-    },
-    {
-      "id": "w-tyson-sees-beef-woes-easing-as-cattle-supplies-imp-2026-11-16",
-      "date": "2026-11-16",
-      "title": "Tyson prevé mejorar su negocio de vacuno con más oferta de ganado",
-      "summary": "La empresa Tyson espera una recuperación de su división de carne de vacuno gracias al aumento del suministro de animales. El cierre de algunas plantas también reduciría costes. Esto podría aliviar la escasez de reses que ha durado varios años.",
-      "source": "Farm Progress",
-      "url": "https://www.farmprogress.com/livestock/tyson-sees-beef-woes-easing-as-cattle-supplies-improve",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "EE. UU."
-    },
-    {
-      "id": "w-nigeria-secures-3m-investment-in-climate-smart-agr-2026-11-16",
-      "date": "2026-11-16",
-      "title": "Nigeria consigue 3 millones de dólares de inversión para invernaderos agrícolas climáticamente inteligentes",
-      "summary": "Nigeria ha cerrado un acuerdo de inversión por valor de 3 millones de dólares para un proyecto de cultivo en invernadero en el estado de Kano. La iniciativa busca atraer capital privado, reforzar la seguridad alimentaria y fomentar una producción agrícola sostenible. El anuncio se enmarca en la cumbre climática COP31, que se celebra en Türkiye.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893018/nigeria-secures-3m-investment-in-climate-smart-agriculture-at-cop31/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "clima",
-      "ambito": "empresas",
-      "pais": "Nigeria"
     }
   ]
 }
