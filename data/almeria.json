@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-17T12:08:19+00:00",
+  "updated": "2026-12-18T11:48:56+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "la-sand-a-desbanca-a-la-naranja-como-fruta-espa-ol-2026-12-18",
+      "date": "2026-12-18",
+      "title": "La sandía pasa a liderar las exportaciones de fruta española hasta septiembre, por delante de la naranja",
+      "summary": "Durante los nueve primeros meses de 2026, la sandía encabezó las ventas al exterior de fruta de origen español, con 906.937 toneladas y un aumento del 13 % interanual. La naranja quedó en segundo lugar, con 861.038 toneladas, un 10 % menos que en el mismo periodo.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/la-sandia-desbanca-a-la-naranja-como-fruta-espanola-mas-exportada-hasta-septiembre/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "agroponiente-se-incorpora-al-comit-de-frutas-y-hor-2026-12-17",
       "date": "2026-12-17",
@@ -188,19 +199,8 @@
       "importancia": 4,
       "status": "auto",
       "tag": "logistica"
-    },
-    {
-      "id": "alertan-de-ya-hay-en-almer-a-m-s-de-1-200-hect-rea-2026-11-17",
-      "date": "2026-11-17",
-      "title": "COAG alerta de más de 1.200 hectáreas de pimiento arrancadas en Almería por el trips parvispinus",
-      "summary": "La organización agraria COAG de Almería advierte de que la expansión del trips parvispinus ya ha obligado a arrancar más de 1.200 hectáreas de pimiento en la provincia. La plaga empieza a extenderse también a cultivos como el pepino y pone en riesgo la continuidad de miles de agricultores. Como posible respuesta se plantea una parada biológica controlada.",
-      "source": "Agroinformación",
-      "url": "https://agroinformacion.com/alertan-de-ya-hay-en-almeria-mas-de-1-200-hectareas-de-pimiento-arrancadas-por-la-plaga-del-parvispinus-y-barajan-un-paro-biologico-controlado/",
-      "importancia": 5,
-      "status": "auto",
-      "tag": "sanidad"
     }
   ],
-  "checked": "2026-12-17T12:08:19+00:00",
+  "checked": "2026-12-18T11:48:56+00:00",
   "charts": []
 }

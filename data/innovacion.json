@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-17T12:08:19+00:00",
-  "checked": "2026-12-17T12:08:19+00:00",
+  "updated": "2026-12-18T11:48:56+00:00",
+  "checked": "2026-12-18T11:48:56+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-agrofresh-anuncia-el-lanzamiento-en-europa-de-smar-2026-12-18",
+      "date": "2026-12-18",
+      "title": "AgroFresh lanzará en Europa SmartFresh Sheets en el primer trimestre de 2027",
+      "summary": "AgroFresh anuncia que llevará a Europa SmartFresh Sheets a partir del primer trimestre de 2027. Se trata de una tecnología pensada para proteger la calidad de la fruta desde el interior del embalaje. La información procede de eComercio Agrario.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/agrofresh-anuncia-el-lanzamiento-en-europa-de-smartfresh-sheets-en-el-primer-trimestre-de-2027/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
     {
       "id": "i-labretxa-f1-aporta-calibre-firmeza-y-rentabilidad-2026-12-17",
       "date": "2026-12-17",
@@ -371,42 +383,6 @@
       "source": "HortiDaily",
       "url": "https://www.hortidaily.com/article/9894098/plant-based-coir-bag-shows-no-degradation-after-six-months-in-the-greenhouse/",
       "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "envases"
-    },
-    {
-      "id": "i-kelp-based-biostimulant-cuts-inputs-while-boosting-2026-11-17",
-      "date": "2026-11-17",
-      "title": "Bioestimulante a base de algas kelp reduce insumos y favorece el desarrollo radicular",
-      "summary": "Kelp Blue centra su producción en la macroalga parda Macrocystis pyrifera, de crecimiento rápido y sin necesidad de agua dulce ni de tierra. Según el extracto, sus compuestos bioactivos tienen interés agrícola, en un contexto de cuotas de recolección silvestre cada vez más restrictivas.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9892777/kelp-based-biostimulant-cuts-inputs-while-boosting-root-development-and-yields/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "bioinsumos"
-    },
-    {
-      "id": "i-estas-peras-de-color-rojo-intenso-est-n-listas-pa-2026-11-17",
-      "date": "2026-11-17",
-      "title": "Dos nuevas variedades de pera roja intensa buscan ampliar su presencia en tiendas europeas",
-      "summary": "Tras años de desarrollo, dos variedades de pera de tono rojo intenso han despertado el interés de una gran cadena de distribución. La empresa quiere comercializarlas a mayor escala en sus tiendas de Europa.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9890951/estas-peras-de-color-rojo-intenso-estan-listas-para-conquistar-el-mercado/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "variedades"
-    },
-    {
-      "id": "i-nuestros-films-para-pal-s-combinan-ventilaci-n-e-2026-11-17",
-      "date": "2026-11-17",
-      "title": "Tama Group destaca sus films para palés, que combinan ventilación e innovación",
-      "summary": "Tama Group, propiedad de los kibutz Mishmar Ha'emek y Gal'ed y fundada en 1950, empezó con mallas para pacas y cosechadoras de algodón. Ahora la empresa promociona sus films para palés, que unen ventilación e innovación.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9892420/nuestros-films-para-pales-combinan-ventilacion-e-innovacion/",
-      "importancia": 1,
       "status": "auto",
       "tag": "innovacion",
       "ambito": "envases"
