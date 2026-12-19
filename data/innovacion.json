@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-18T11:48:56+00:00",
-  "checked": "2026-12-18T11:48:56+00:00",
+  "updated": "2026-12-19T11:16:48+00:00",
+  "checked": "2026-12-19T11:16:48+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-nueva-variedad-h-brida-de-pera-desarrollada-en-la-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Un nuevo híbrido de pera de la India aguanta tres meses en almacén sin perder firmeza",
+      "summary": "El Instituto Central de Horticultura Templada del ICAR, con sede en Srinagar (India), ha desarrollado un híbrido de pera euroasiática con mayor vida útil tanto en almacenamiento como en el punto de venta. Su lanzamiento está previsto en los próximos dos o tres meses.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903949/nueva-variedad-hibrida-de-pera-desarrollada-en-la-india-mantiene-su-firmeza-tras-tres-meses-de-almacenamiento/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-agrofresh-anuncia-el-lanzamiento-en-europa-de-smar-2026-12-18",
       "date": "2026-12-18",

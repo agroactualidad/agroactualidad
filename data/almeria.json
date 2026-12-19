@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-18T11:48:56+00:00",
+  "updated": "2026-12-19T11:16:48+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "los-precios-de-las-hortalizas-de-almer-a-y-granada-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Las hortalizas de Almería y Granada recuperan precio tras varias semanas de caídas",
+      "summary": "Tras varias semanas de cotizaciones a la baja, los precios de las hortalizas protegidas de Almería y Granada muestran una recuperación en las semanas 49 y 50. Las caídas previas se habían producido con alta disponibilidad de producto, especialmente en berenjena, calabacín y pepino. El extracto disponible no detalla la magnitud de la subida.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904419/los-precios-de-las-hortalizas-de-almeria-y-granada-recuperan-terreno-tras-varias-semanas-de-caidas/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "la-sand-a-desbanca-a-la-naranja-como-fruta-espa-ol-2026-12-18",
       "date": "2026-12-18",
@@ -201,6 +212,6 @@
       "tag": "logistica"
     }
   ],
-  "checked": "2026-12-18T11:48:56+00:00",
+  "checked": "2026-12-19T11:16:48+00:00",
   "charts": []
 }

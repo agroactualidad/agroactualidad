@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-18T11:48:56+00:00",
-  "checked": "2026-12-18T11:48:56+00:00",
+  "updated": "2026-12-19T11:16:48+00:00",
+  "checked": "2026-12-19T11:16:48+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-ecuador-afronta-una-creciente-incertidumbre-sobre-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Las lluvias intensas en la costa de Ecuador generan dudas sobre la producción de plátano verde",
+      "summary": "Las precipitaciones desde septiembre en la costa ecuatoriana superan lo previsto y empiezan a afectar a la actividad agroexportadora. La producción y las exportaciones de mango han caído un 70 %, y las lluvias complican también el trabajo en el campo.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904072/ecuador-afronta-una-creciente-incertidumbre-sobre-la-produccion-de-platano-verde-ante-la-intensificacion-de-las-lluvias/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "Ecuador"
+    },
+    {
+      "id": "w-los-exportadores-egipcios-de-d-tiles-piden-m-s-cla-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Exportadores egipcios de dátiles piden más claridad sobre los cupos de Marruecos y Turquía antes del Ramadán",
+      "summary": "Los exportadores egipcios de dátiles ven avances positivos en sus dos principales mercados de cara al Ramadán, pero ninguno de los dos países ha publicado todavía un calendario concreto. Según el extracto, Marruecos fijó un cupo mediante una comunicación oficial de su ministerio de comercio exterior.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903429/los-exportadores-egipcios-de-datiles-piden-mas-claridad-en-los-cupos-de-marruecos-y-turquia-antes-del-ramadan/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "Egipto"
+    },
+    {
+      "id": "w-vhm-muestra-su-evoluci-n-de-fabricante-de-m-quinas-2026-12-18",
+      "date": "2026-12-18",
+      "title": "VHM pasa de fabricante de máquinas agrícolas a arquitecto de sistemas",
+      "summary": "La empresa neerlandesa VHM Machinery, con sede en Ens, nació de pruebas con maquinaria en un almacén de una explotación familiar hace veinte años. Hoy emplea a unas sesenta personas y su trayectoria ilustra un cambio de enfoque hacia el diseño de sistemas.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9897799/vhm-muestra-su-evolucion-de-fabricante-de-maquinas-a-arquitecto-de-sistemas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "empresas",
+      "pais": "Países Bajos"
+    },
     {
       "id": "w-how-s-the-weather-in-brazil-weather-risks-have-tra-2026-12-18",
       "date": "2026-12-18",
@@ -756,58 +795,6 @@
       "tag": "mercados",
       "ambito": "politica",
       "pais": "EE. UU. y Canadá"
-    },
-    {
-      "id": "w-thailand-opening-markets-wider-to-u-s-to-secure-tr-2026-11-18",
-      "date": "2026-11-18",
-      "title": "Tailandia abre su mercado a EE. UU. para cerrar un acuerdo comercial",
-      "summary": "Tailandia está cerca de cerrar un acuerdo comercial con Estados Unidos. Según la información disponible, el país se compromete a comprar soja estadounidense y a abrir su mercado a la carne de cerdo y a otros productos agrarios de EE. UU.",
-      "source": "Farm Progress",
-      "url": "https://www.farmprogress.com/farm-policy/thailand-opening-markets-wider-to-u-s-to-secure-trade-deal",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "politica",
-      "pais": "Tailandia y EE. UU."
-    },
-    {
-      "id": "w-we-re-fully-committed-to-hass-avocados-growth-2026-11-18",
-      "date": "2026-11-18",
-      "title": "La cooperativa israelí Granot apuesta por crecer con el aguacate Hass",
-      "summary": "La cooperativa israelí Granot Agricultural Farms, fundada hace casi siete décadas, reúne la producción de 43 kibutz y es la mayor de Israel en aguacate. Desde 2020, sus productores asumieron directamente la exportación, un paso que su área de marketing considera decisivo.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893600/we-re-fully-committed-to-hass-avocados-growth/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Israel"
-    },
-    {
-      "id": "w-guanajuato-s-strawberry-industry-on-high-alert-ove-2026-11-18",
-      "date": "2026-11-18",
-      "title": "Alerta en Guanajuato por enfermedades fúngicas que afectan a los cultivos de fresa",
-      "summary": "Los cultivos de fresa en Guanajuato, México, siguen bajo vigilancia fitosanitaria por enfermedades causadas por hongos que pueden provocar podredumbres y propagarse entre las plantas. El comité fitosanitario estatal desarrolla campañas de seguimiento y control en las zonas productoras.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893850/guanajuato-s-strawberry-industry-on-high-alert-over-fungal-diseases/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "sanidad",
-      "ambito": "clima",
-      "pais": "México"
-    },
-    {
-      "id": "w-why-cgmmv-resistance-matters-for-cucumber-growers-2026-11-18",
-      "date": "2026-11-18",
-      "title": "Por qué la resistencia al CGMMV importa a los productores de pepino",
-      "summary": "El virus del mosaico verde moteado del pepino (CGMMV) cobra importancia en las zonas productoras de este cultivo. La resistencia genética pasa así de ser un rasgo complementario a un elemento central de la protección del cultivo. Para el productor, su valor está en preservar el potencial productivo de la planta.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9894002/why-cgmmv-resistance-matters-for-cucumber-growers/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "sanidad",
-      "ambito": "clima",
-      "pais": "Mundial"
     }
   ]
 }

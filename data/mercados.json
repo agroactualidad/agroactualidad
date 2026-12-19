@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-18T11:48:56+00:00",
-  "checked": "2026-12-18T11:48:56+00:00",
+  "updated": "2026-12-19T11:16:48+00:00",
+  "checked": "2026-12-19T11:16:48+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-hasta-la-propia-xunta-empieza-a-asumir-que-los-pre-2026-12-19",
+      "date": "2026-12-19",
+      "title": "La Xunta admite que los precios de la leche en los últimos contratos son insuficientes",
+      "summary": "La Xunta reconoce que los precios de la leche han subido en los contratos recientes, pero los considera insuficientes. Su valoración coincide con la del conjunto del sector, que se opone con firmeza a las últimas propuestas de la industria y la distribución.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-creo-que-la-gala-de-calidad-ser-m-s-dif-cil-de-co-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Un exportador polaco de manzanas Gala amplía destinos a Bangladés y ve precios al alza",
+      "summary": "Una empresa polaca exportadora de manzanas ha incorporado Bangladés a sus mercados en esta campaña. La cotización de la variedad Gala se ha encarecido levemente desde el inicio de la temporada. Su responsable anticipaba en octubre un fuerte aumento de las ventas al exterior.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903985/creo-que-la-gala-de-calidad-sera-mas-dificil-de-conseguir-conforme-avance-la-temporada/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-resumen-del-mercado-global-de-la-papaya-2026-12-18",
+      "date": "2026-12-18",
+      "title": "La demanda de papaya crece en Europa ante la campaña navideña mientras la oferta brasileña varía",
+      "summary": "El mercado mundial de la papaya muestra una oferta irregular al acercarse la campaña de Navidad. En Europa aumenta la demanda, con mejores ventas previstas en Italia y Alemania para las fiestas.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903977/resumen-del-mercado-global-de-la-papaya/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-con-las-existencias-actuales-es-casi-imposible-no-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Las existencias actuales hacen muy probable un buen año para la manzana de calidad",
+      "summary": "El mercado de fruta de pepita está en calma, como suele ocurrir en diciembre, con poca actividad comercial. Según una empresa holandesa del sector, el responsable confía en que las cosechas más reducidas de esta campaña tengan un efecto favorable.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9902479/con-las-existencias-actuales-es-casi-imposible-no-tener-un-buen-ano-para-las-manzanas-de-calidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-la-escasez-de-patata-en-el-noroeste-de-europa-impu-2026-12-18",
+      "date": "2026-12-18",
+      "title": "La escasez de patata en el noroeste europeo adelanta la contratación para la cosecha de 2027",
+      "summary": "Los precios de la patata en el noroeste de Europa se mantienen estables al alza durante las fiestas navideñas, con el índice KT en 27,86 EUR por 100 kg, 0,17 EUR más que la semana anterior. El mercado está sostenido por una oferta libre reducida y una intensa actividad de contratación.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904404/la-escasez-de-patata-en-el-noroeste-de-europa-impulsa-la-contratacion-temprana-para-la-cosecha-de-2027/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
     {
       "id": "m-los-hogares-espa-oles-gastan-1-875-euros-por-perso-2026-12-18",
       "date": "2026-12-18",
@@ -1694,30 +1754,6 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "mundo"
-    },
-    {
-      "id": "m-higher-yields-expected-to-lift-south-korean-strawb-2026-11-18",
-      "date": "2026-11-18",
-      "title": "Corea del Sur prevé más fresa por mejores plantones y clima, con subidas de hasta un 20 %",
-      "summary": "La oferta de fresa en Corea del Sur sigue siendo escasa al inicio de la campaña 2026/27, con pequeños volúmenes que se agotan rápido. Según una empresa del sector, unos plantones más sanos y un clima más favorable apuntan a una cosecha mayor.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893610/higher-yields-expected-to-lift-south-korean-strawberry-supplies-by-up-to-20/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-spain-has-produced-4-5-million-tons-of-greenhouse-2026-11-18",
-      "date": "2026-11-18",
-      "title": "España alcanza 4,5 millones de toneladas de hortalizas de invernadero en la campaña 2025/26",
-      "summary": "La producción española de hortalizas de invernadero llegó a unas 4,5 millones de toneladas en la campaña 2025/26, un volumen similar al de la temporada anterior. Según los datos presentados en una reunión del sector, la cifra supera en un 4 % la media de los últimos cinco años.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9893833/spain-has-produced-4-5-million-tons-of-greenhouse-vegetables-in-the-2025-26-season/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "espana"
     }
   ]
 }
