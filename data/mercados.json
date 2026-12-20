@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T11:16:48+00:00",
-  "checked": "2026-12-19T11:16:48+00:00",
+  "updated": "2026-12-20T11:26:44+00:00",
+  "checked": "2026-12-20T11:26:44+00:00",
   "charts": [],
   "items": [
     {
@@ -14,6 +14,66 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "espana"
+    },
+    {
+      "id": "m-la-fruta-ex-tica-sigue-cara-y-la-campa-a-de-fruta-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Mercado mayorista de Karlsruhe: fruta exótica cara y campaña de pepita complicada",
+      "summary": "El mercado mayorista de Karlsruhe, en Alemania, presenta una actividad contenida desde octubre, sobre todo en el segmento de vendedores de mercados al aire libre. Según el extracto, la situación política influye en esa calma, y se prevé una campaña de fruta de pepita difícil.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9903496/la-fruta-exotica-sigue-cara-y-la-campana-de-fruta-de-pepita-se-preve-complicada/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-el-principal-reto-para-la-comercializaci-n-de-cle-2026-12-18",
+      "date": "2026-12-18",
+      "title": "La calidad de la clementina se convierte en el principal reto para su comercialización",
+      "summary": "Esta campaña, la calidad de la fruta es uno de los mayores obstáculos para vender clementinas. Las plagas, favorecidas por temperaturas altas en verano y otoño, han complicado sobre todo la primera parte de la temporada.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904424/el-principal-reto-para-la-comercializacion-de-clementina-esta-siendo-sin-duda-la-calidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-necesitamos-valorizar-la-lima-tahit-brasile-a-y-n-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Brasil recuperará su producción de lima Tahití en 2027, pero preocupa el exceso de oferta y el calibre pequeño",
+      "summary": "Tras una campaña afectada por el clima y con poca disponibilidad, Brasil espera volver a sus niveles habituales de producción de lima Tahití a comienzos de 2027. El artículo plantea que, más que aumentar la oferta sin control, hace falta dar más valor al producto.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904421/necesitamos-valorizar-la-lima-tahiti-brasilena-y-no-simplemente-aumentar-la-oferta-a-cualquier-precio/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-sand-a-y-naranja-lideran-la-exportaci-n-espa-ola-d-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Sandía y naranja encabezan las exportaciones españolas de fruta; lechuga y pimiento, las de hortaliza",
+      "summary": "Entre enero y septiembre de 2026, la sandía y la naranja son las frutas españolas que más se exportan en volumen. En hortalizas, la lechuga y el pimiento lideran las ventas al exterior, seguidos del pepino y el tomate.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904262/sandia-y-naranja-lideran-la-exportacion-espanola-de-frutas-y-lechuga-y-pimiento-la-de-hortalizas/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-colombia-exported-12-133-tons-of-passion-fruit-bet-2026-12-18",
+      "date": "2026-12-18",
+      "title": "Colombia exporta 12.133 toneladas de fruta de la pasión hasta octubre de 2026",
+      "summary": "Las exportaciones colombianas de gulupa, maracuyá y granadilla crecieron un 15,3 % en los diez primeros meses de 2026 respecto al mismo periodo de 2025. Según el Instituto Colombiano Agropecuario, en ese intervalo se certificaron 12.133 toneladas de estas frutas para la exportación.",
+      "source": "FreshPlaza (inglés)",
+      "url": "https://www.freshplaza.com/north-america/article/9904028/colombia-exported-12-133-tons-of-passion-fruit-between-january-and-october-2026/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
     },
     {
       "id": "m-creo-que-la-gala-de-calidad-ser-m-s-dif-cil-de-co-2026-12-18",
@@ -1726,30 +1786,6 @@
       "summary": "Tras un fuerte repunte de precios la semana pasada, por la oferta limitada, la cereza chilena transportada por avión empieza a llegar en mayor cantidad al mercado chino. Por ello, los precios se están moderando gradualmente desde sus niveles más altos recientes.",
       "source": "FreshPlaza (inglés)",
       "url": "https://www.freshplaza.com/north-america/article/9894769/increased-air-freight-arrivals-of-chilean-cherries-trigger-price-correction-from-recent-highs/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-high-orange-juice-stocks-expected-to-pressure-braz-2026-11-19",
-      "date": "2026-11-19",
-      "title": "Las altas existencias de zumo de naranja presionarían a la baja los precios de la naranja en Brasil",
-      "summary": "La recuperación de las existencias de zumo de naranja en la campaña 2025/26 apunta a una oferta alta hasta junio de 2027, lo que limita la subida de precios que pagan las industrias. Una simulación preliminar de Cepea estima que las existencias podrían superar las 300.000 toneladas a 30 de junio de 2027.",
-      "source": "FreshPlaza (inglés)",
-      "url": "https://www.freshplaza.com/north-america/article/9894402/high-orange-juice-stocks-expected-to-pressure-brazilian-orange-prices/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-massachusetts-fresh-cranberry-volume-up-while-othe-2026-11-19",
-      "date": "2026-11-19",
-      "title": "El volumen de arándano fresco de Massachusetts sube mientras otras regiones registran descensos",
-      "summary": "El precio del arándano fresco está algo por encima del de 2025, mientras que el del destinado a procesado ha bajado un poco. Según un responsable del sector, Quebec y Wisconsin podrían tener un volumen total entre un 10 y un 15 % inferior, aunque aún no hay cifras definitivas de la cosecha.",
-      "source": "FreshPlaza (inglés)",
-      "url": "https://www.freshplaza.com/north-america/article/9894318/massachusetts-fresh-cranberry-volume-up-while-other-regions-drop/",
       "importancia": 2,
       "status": "auto",
       "tag": "mercados",
