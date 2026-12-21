@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-19T11:16:48+00:00",
-  "checked": "2026-12-20T11:26:44+00:00",
+  "updated": "2026-12-21T13:53:03+00:00",
+  "checked": "2026-12-21T13:53:03+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-more-capacity-less-manual-labour-new-complete-crat-2026-12-21",
+      "date": "2026-12-21",
+      "title": "Nueva línea completa de lavado de cajas reduce el trabajo manual y eleva la capacidad",
+      "summary": "Una empresa logística ya utiliza un sistema completo de lavado de cajas de Limex, capaz de tratar unas 4.000 cajas por hora. La instalación retira las etiquetas y elimina el agua residual mediante soplado. Limex ha participado desde el inicio del proyecto, pasando de suministrar equipos a ofrecer la instalación completa.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9902643/more-capacity-less-manual-labour-new-complete-crate-washing-line-unveiled/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
+    {
+      "id": "i-bio-based-net-packaging-offers-alternative-for-fre-2026-12-21",
+      "date": "2026-12-21",
+      "title": "Un sistema de envasado con redes biobasadas ofrece una alternativa para productos frescos",
+      "summary": "La empresa Poly-clip System presentará net-pak®, un sistema de envasado que combina redes de base biológica, un clip biodegradable, bioetiquetas y tecnología de máquinas. La muestra se celebrará en Fruit Logistica 2027, en Berlín, del 3 al 5 de febrero. La compañía también mostrará su catálogo de maquinaria para la industria de frutas y hortalizas.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903351/bio-based-net-packaging-offers-alternative-for-fresh-produce/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
+    {
+      "id": "i-growing-2-35-times-more-strawberries-per-square-me-2026-12-21",
+      "date": "2026-12-21",
+      "title": "Cultivo de fresas en tres niveles logra 2,35 veces más producción por metro cuadrado en Bélgica",
+      "summary": "Una empresa belga ensayó un sistema de fresas en tres niveles dentro de invernadero y obtuvo, en primavera de 2026, unas 2,35 veces más fruta por metro cuadrado de suelo que con un cultivo convencional de un solo nivel. Los datos reflejan el potencial de aprovechar la altura en la producción protegida.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903898/growing-2-35-times-more-strawberries-per-square-metre-across-three-cultivation-layers/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "maquinaria"
+    },
     {
       "id": "i-nueva-variedad-h-brida-de-pera-desarrollada-en-la-2026-12-18",
       "date": "2026-12-18",
@@ -326,42 +362,6 @@
       "status": "auto",
       "tag": "innovacion",
       "ambito": "maquinaria"
-    },
-    {
-      "id": "i-the-fruit-lid-and-cartonboard-punnet-allow-fresh-2026-11-20",
-      "date": "2026-11-20",
-      "title": "Una tapa para fruta y una bandeja de cartón permiten que el producto fresco respire",
-      "summary": "Ravenwood Packaging adapta su tecnología de etiquetado sin soporte al sector de productos frescos. Propone una tapa para fruta que sustituiría al film plástico convencional. La empresa, que inicialmente diseñó sus máquinas para carne, pescado y aves, trabaja ahora en aplicaciones para más tipos de alimentos.",
-      "source": "FreshPlaza (inglés)",
-      "url": "https://www.freshplaza.com/north-america/article/9893431/the-fruit-lid-and-cartonboard-punnet-allow-fresh-produce-to-breathe/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "envases"
-    },
-    {
-      "id": "i-new-potato-sorter-handles-up-to-100-tons-per-hour-2026-11-20",
-      "date": "2026-11-20",
-      "title": "Tomra presenta en Bélgica una nueva clasificadora de patata con capacidad de hasta 100 toneladas por hora",
-      "summary": "Tomra Food mostrará su sistema de clasificación de patata Tomra 4A en la feria Interpom 2026, que se celebrará en Kortrijk (Bélgica) entre finales de noviembre y principios de diciembre. Los visitantes podrán ver la máquina en su stand, asistir a demostraciones y conversar con especialistas de la empresa.",
-      "source": "FreshPlaza (inglés)",
-      "url": "https://www.freshplaza.com/north-america/article/9895064/new-potato-sorter-handles-up-to-100-tons-per-hour/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
-    },
-    {
-      "id": "i-in-5-to-10-years-seedless-bell-peppers-should-be-2026-11-20",
-      "date": "2026-11-20",
-      "title": "Pimientos sin semillas podrían convertirse en estándar de mercado en 5 a 10 años",
-      "summary": "Una empresa israelí de mejora genética, relativamente nueva, prueba sus productos directamente en las explotaciones de los productores. Su director ejecutivo quiere centrarse en variedades y genética en lugar de en la gestión de fincas. La noticia sitúa estas pruebas en un contexto de desarrollo de nuevas variedades de pimiento sin semillas.",
-      "source": "FreshPlaza (inglés)",
-      "url": "https://www.freshplaza.com/north-america/article/9894517/in-5-to-10-years-seedless-bell-peppers-should-be-a-market-standard/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "variedades"
     }
   ]
 }

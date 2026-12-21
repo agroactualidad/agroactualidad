@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-14T23:59:07+00:00",
-  "checked": "2026-12-20T11:26:44+00:00",
+  "updated": "2026-12-21T13:53:03+00:00",
+  "checked": "2026-12-21T13:53:03+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "a-year-overview-automation-2026-12-21",
+      "date": "2026-12-21",
+      "title": "La automatización llega a la rutina diaria de los productores de horticultura en invernadero",
+      "summary": "En 2026 la automatización pasó de las ferias a las explotaciones agrícolas. Una nueva instalación en Mississippi usa sistemas de mesas móviles para producir hasta tres millones de cabezas de lechuga al año. En Zeeland, otra empresa productora ganó confianza en una solución de eternal.ag a inicios del verano.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904745/year-overview-automation/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "robots",
+      "origen": "mundo",
+      "pais": "EE. UU."
+    },
     {
       "id": "a-crean-un-sistema-inteligente-de-recogida-de-manzan-2026-12-14",
       "date": "2026-12-14",
@@ -57,20 +71,6 @@
       "ambito": "robots",
       "origen": "mundo",
       "pais": "EE. UU."
-    },
-    {
-      "id": "a-la-ia-mejora-la-predicci-n-de-la-madurez-y-calidad-2026-11-20",
-      "date": "2026-11-20",
-      "title": "La IA mejora la predicción de la madurez y calidad del mango",
-      "summary": "Un investigador de la CQUniversity Australia ha estudiado cómo la inteligencia artificial y los modelos de aprendizaje profundo pueden mejorar la estimación del contenido de materia seca en el mango. Para ello se emplea la espectroscopía de infrarrojo cercano. El contenido de materia seca es un indicador relevante de la madurez y la calidad de la fruta.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9894185/la-ia-mejora-la-prediccion-de-la-madurez-y-calidad-del-mango/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "ia",
-      "origen": "mundo",
-      "pais": "Australia"
     }
   ]
 }

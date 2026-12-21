@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-19T11:16:48+00:00",
+  "updated": "2026-12-21T13:53:03+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "we-are-in-a-market-driven-by-a-shortage-of-supply-2026-12-21",
+      "date": "2026-12-21",
+      "title": "El pimiento en Francia sube o baja de precio según color y origen por la escasez de oferta",
+      "summary": "Con la proximidad de las fiestas, el mercado francés del pimiento presenta fuertes diferencias de precio según el color y la procedencia. Los problemas en las zonas productoras de Almería y Agadir reducen la oferta, aunque no es temporada de máximo consumo. Según el texto, el mercado está marcado más por la falta de producto que por la demanda.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904739/we-are-in-a-market-driven-by-a-shortage-of-supply-rather-than-by-demand/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "los-precios-de-las-hortalizas-de-almer-a-y-granada-2026-12-18",
       "date": "2026-12-18",
@@ -199,19 +210,8 @@
       "importancia": 5,
       "status": "auto",
       "tag": "mercados"
-    },
-    {
-      "id": "alcanzado-un-preacuerdo-para-renovar-el-convenio-c-2026-11-20",
-      "date": "2026-11-20",
-      "title": "Preacuerdo para renovar el convenio del manipulado hortofrutícola de Almería",
-      "summary": "Las organizaciones empresariales y sindicales de la mesa negociadora han alcanzado un preacuerdo para renovar el convenio de manipulado y envasado de frutas, hortalizas y flores en Almería. Si se confirma, el nuevo texto se firmaría el 27 de noviembre. El convenio regula las condiciones laborales del sector en la provincia.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895155/alcanzado-un-preacuerdo-para-renovar-el-convenio-colectivo-del-manipulado-hortofruticola-de-almeria/",
-      "importancia": 4,
-      "status": "auto",
-      "tag": "logistica"
     }
   ],
-  "checked": "2026-12-20T11:26:44+00:00",
+  "checked": "2026-12-21T13:53:03+00:00",
   "charts": []
 }
