@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-21T13:53:03+00:00",
-  "checked": "2026-12-21T13:53:03+00:00",
+  "updated": "2026-12-22T13:14:45+00:00",
+  "checked": "2026-12-22T13:14:45+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "a-agroz-and-harvest-hive-to-deploy-ai-robotics-in-ca-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Agroz y Harvest Hive desplegarán robótica con IA en Cameron Highlands",
+      "summary": "La filial de Agroz, Agroz Group Sdn Bhd, ha firmado un acuerdo de colaboración estratégica con Harvest Hive, proveedor de soluciones agrícolas en Cameron Highlands (Pahang, Malasia). El objetivo es desplegar robótica con inteligencia artificial en esa zona. El extracto no detalla más condiciones.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903841/agroz-and-harvest-hive-to-deploy-ai-robotics-in-cameron-highlands/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "robots",
+      "origen": "mundo",
+      "pais": "Malasia"
+    },
     {
       "id": "a-year-overview-automation-2026-12-21",
       "date": "2026-12-21",

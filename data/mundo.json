@@ -1,8 +1,60 @@
 {
-  "updated": "2026-12-21T13:53:03+00:00",
-  "checked": "2026-12-21T13:53:03+00:00",
+  "updated": "2026-12-22T13:14:45+00:00",
+  "checked": "2026-12-22T13:14:45+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-china-opens-market-to-fresh-egyptian-strawberries-2026-12-22",
+      "date": "2026-12-22",
+      "title": "China autoriza por primera vez la entrada de fresas frescas procedentes de Egipto",
+      "summary": "China ha concedido acceso oficial a su mercado a las fresas frescas egipcias, algo que no había ocurrido antes tras largas negociaciones técnicas. El avance se apoya en un protocolo conjunto de exportación y en un memorando de entendimiento firmado entre ambas partes.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903601/china-opens-market-to-fresh-egyptian-strawberries/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "politica",
+      "pais": "Egipto"
+    },
+    {
+      "id": "w-australia-new-esperance-glasshouse-to-boost-agricu-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Australia invierte en un nuevo invernadero de investigación agrícola en Esperance",
+      "summary": "El Gobierno de Australia Occidental financia un invernadero de 1,66 millones de dólares en Esperance para investigación agrícola. El proyecto, cofinanciado con un organismo de investigación del grano, busca ayudar a los agricultores locales a obtener cultivos más productivos y rentables.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904451/australia-new-esperance-glasshouse-to-boost-agricultural-research/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "politica",
+      "pais": "Australia"
+    },
+    {
+      "id": "w-what-are-uk-growers-really-paid-2026-12-22",
+      "date": "2026-12-22",
+      "title": "¿Cuánto cobran realmente los productores hortícolas británicos?",
+      "summary": "En Reino Unido, las promociones navideñas de las grandes cadenas de supermercados han llevado los precios de algunas hortalizas a un mínimo histórico. La noticia se pregunta quién asume el coste de estas promociones y anuncia una nueva iniciativa para abordar la situación de los productores.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904780/what-are-uk-growers-really-paid/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "Reino Unido"
+    },
+    {
+      "id": "w-produce-associations-celebrate-historic-farm-bill-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Las asociaciones de productores celebran en el Senado de EE. UU. la aprobación de la nueva Farm Bill",
+      "summary": "Las asociaciones del sector de productos frescos aplauden que el Senado estadounidense haya aprobado una ley agraria bipartidista de 2026. Consideran que supone un avance importante para los cultivos especializados tras varios años sin una actualización de este marco legal.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904443/produce-associations-celebrate-historic-farm-bill-victory/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
     {
       "id": "w-new-farm-bill-clears-congress-with-year-round-e15-2026-12-21",
       "date": "2026-12-21",

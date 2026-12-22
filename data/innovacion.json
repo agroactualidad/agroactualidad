@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-21T13:53:03+00:00",
-  "checked": "2026-12-21T13:53:03+00:00",
+  "updated": "2026-12-22T13:14:45+00:00",
+  "checked": "2026-12-22T13:14:45+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-designing-breeding-facilities-that-combine-plant-p-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Diseño de instalaciones de mejora vegetal que combinan producción de plántulas y ensayos de enfermedades",
+      "summary": "Las instalaciones multifuncionales de mejora pueden albergar producción vegetal y ensayos de enfermedades en zonas separadas y con control independiente dentro de un mismo complejo de invernaderos. Las zonas de producción mantienen el material de cría en condiciones estables, mientras que la distribución, la ventilación y los protocolos de higiene aíslan los ensayos.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903379/designing-breeding-facilities-that-combine-plant-production-and-disease-trials/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
+    {
+      "id": "i-inari-and-terrana-biosciences-join-forces-to-accel-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Inari y Terrana Biosciences unen fuerzas para acelerar la innovación en semillas",
+      "summary": "Las dos compañías han anunciado una colaboración para intercambiar y desarrollar conjuntamente tecnologías. El objetivo es identificar, validar y poner en el mercado rasgos vegetales y soluciones de control biológico para varios cultivos.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9903837/inari-and-terrana-biosciences-join-forces-to-accelerate-seed-innovation/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
+    {
+      "id": "i-where-post-harvest-meets-packaging-innovation-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Innovación en envases para alargar la vida útil de productos frescos",
+      "summary": "Un reportaje visita las instalaciones de I+D y fabricación de StePacPPC en Israel para conocer su desarrollo de envases que prolongan la conservación de frutas y hortalizas. También analiza cómo la empresa afronta los retos que plantea el reglamento europeo de envases y residuos de envases.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904811/where-post-harvest-meets-packaging-innovation/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
+    {
+      "id": "i-demand-for-multicolored-strawberry-assortments-do-2026-12-22",
+      "date": "2026-12-22",
+      "title": "Se duplica la demanda de surtidos de fresas multicolor en el mercado chino",
+      "summary": "La fresa es una categoría clave en el mercado invernal de China, y la variedad de colores disponibles está aumentando. La producción de fresas de distintos colores también ha crecido, según una productora de la provincia china de Shandong.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905245/demand-for-multicolored-strawberry-assortments-doubles/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-more-capacity-less-manual-labour-new-complete-crat-2026-12-21",
       "date": "2026-12-21",
