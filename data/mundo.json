@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-22T13:14:45+00:00",
-  "checked": "2026-12-22T13:14:45+00:00",
+  "updated": "2026-12-23T12:56:35+00:00",
+  "checked": "2026-12-23T12:56:35+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-african-swine-fever-inches-closer-to-u-s-vets-urge-2026-12-23",
+      "date": "2026-12-23",
+      "title": "La peste porcina africana se acerca a EE. UU. y los veterinarios piden precaución",
+      "summary": "La peste porcina africana todavía no ha llegado a Estados Unidos, aunque ya se ha detectado en el Caribe. Los expertos alertan de que, si el virus entra en el país, su rápida expansión podría causar daños graves en toda la cadena, desde la granja hasta el supermercado.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/hog-and-pork-news/african-swine-fever-inches-closer-to-u-s-vets-urge-caution",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "sanidad",
+      "ambito": "clima",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-supreme-fruits-impulsa-la-mandarina-tang-gold-en-p-2026-12-23",
+      "date": "2026-12-23",
+      "title": "Supreme Fruits promociona su mandarina Tang Gold en el mercado portugués",
+      "summary": "La compañía portuguesa Supreme Fruits, especializada en cítricos y frutas tropicales, pasó a ser propiedad total del grupo Jerónimo Martins el año pasado. Según la información disponible, la empresa busca consolidarse como socio integrado de la gran distribución y no solo como proveedor.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/supreme-fruits-impulsa-la-mandarina-tang-gold-en-portugal/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Portugal"
+    },
     {
       "id": "w-china-opens-market-to-fresh-egyptian-strawberries-2026-12-22",
       "date": "2026-12-22",
