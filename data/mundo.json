@@ -1,8 +1,99 @@
 {
-  "updated": "2026-12-23T12:56:35+00:00",
-  "checked": "2026-12-23T12:56:35+00:00",
+  "updated": "2026-12-24T13:00:40+00:00",
+  "checked": "2026-12-24T13:00:40+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-wnl-horti-insulation-goes-independent-and-launches-2026-12-24",
+      "date": "2026-12-24",
+      "title": "WNL Horti Insulation se independiza de BOAL Group y firma una alianza estratégica con Biersteker",
+      "summary": "La empresa neerlandesa WNL Horti Insulation, especializada en aislamiento de invernaderos, deja de formar parte de BOAL Group tras siete años. Seguirá como compañía independiente, dirigida por Gert Hollaar y Jeffrey Verboon. El cambio cuenta con el respaldo de una alianza estratégica con Biersteker.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9898794/wnl-horti-insulation-goes-independent-and-launches-strategic-partnership-with-biersteker/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Países Bajos"
+    },
+    {
+      "id": "w-when-is-a-breeder-allowed-to-sell-a-new-variety-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Cuándo puede un obtentor comercializar una nueva variedad vegetal en los Países Bajos y la UE",
+      "summary": "La noticia explica que, en los Países Bajos y en la UE, usar una variedad vegetal existente para desarrollar otra nueva suele estar permitido por la excepción del obtentor. Sin embargo, cuando el obtentor quiere vender la nueva variedad entran en juego otros derechos, sobre todo si se parece mucho a la original.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9899335/when-is-a-breeder-allowed-to-sell-a-new-variety/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "Países Bajos y UE"
+    },
+    {
+      "id": "w-u-s-berry-supplier-plans-cultivation-trials-in-vie-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Un proveedor estadounidense de bayas prepara ensayos de cultivo en Vietnam",
+      "summary": "La empresa estadounidense Gem-Pack Berries, que hoy se abastece en EE. UU. y México, planea entrar en Vietnam mediante alianzas con viveros y productores locales. Para ello pretende evaluar cómo se adaptan distintas variedades de bayas a las condiciones climáticas y de suelo de la región.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904709/u-s-berry-supplier-plans-cultivation-trials-in-vietnam/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Vietnam"
+    },
+    {
+      "id": "w-winterwood-invests-in-the-future-of-berries-with-c-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Winterwood amplía su superficie de arándanos en 2026 y mantiene su inversión global",
+      "summary": "La empresa familiar Winterwood ha añadido 82 hectáreas de arándanos en 2026 y sigue invirtiendo en sus operaciones internacionales. La decisión responde a la confianza a largo plazo en el mercado mundial de frutos rojos y al interés creciente por arándanos de calidad premium.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905171/winterwood-invests-in-the-future-of-berries-with-continued-expansion/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "Mundial"
+    },
+    {
+      "id": "w-looking-back-on-a-year-full-of-greenhouse-projects-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Balance anual de proyectos de invernaderos de la constructora neerlandesa Kerklaan",
+      "summary": "La empresa neerlandesa Kerklaan Greenhouses ha realizado en Países Bajos y Bélgica diversas obras, entre ellas instalaciones nuevas y trabajos de renovación y reconstrucción de invernaderos existentes. Ha recopilado una selección de estos proyectos en un resumen de fin de año.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905701/looking-back-on-a-year-full-of-greenhouse-projects/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "empresas",
+      "pais": "Países Bajos y Bélgica"
+    },
+    {
+      "id": "w-ifpa-congratulates-under-secretary-of-agriculture-2026-12-24",
+      "date": "2026-12-24",
+      "title": "La IFPA felicita a Gregory Ibach por su confirmación en el Senado como subsecretario de Comercio del USDA",
+      "summary": "La Asociación Internacional de Productos Frescos (IFPA) ha felicitado a Gregory Ibach tras ser confirmado por el Senado de EE. UU. para dirigir el área de comercio y asuntos agrícolas exteriores del Departamento de Agricultura. La organización destaca su perfil como agricultor de Nebraska.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905436/ifpa-congratulates-under-secretary-of-agriculture-for-trade-and-foreign-agricultural-affairs/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-2026-12-24",
+      "date": "2026-12-24",
+      "title": "El Niño reduce la previsión de maíz en Brasil y amenaza la cosecha de soja",
+      "summary": "El fenómeno de El Niño está afectando a los cultivos brasileños, con una rebaja en las estimaciones de maíz. Las previsiones de soja también se ven presionadas, mientras Argentina podría beneficiarse de la situación.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "Brasil"
+    },
     {
       "id": "w-african-swine-fever-inches-closer-to-u-s-vets-urge-2026-12-23",
       "date": "2026-12-23",
@@ -938,19 +1029,6 @@
       "tag": "mercados",
       "ambito": "politica",
       "pais": "Perú"
-    },
-    {
-      "id": "w-chile-firma-con-filipinas-su-primer-acuerdo-comerc-2026-11-23",
-      "date": "2026-11-23",
-      "title": "Chile firma con Filipinas su primer acuerdo comercial con un país del Sudeste Asiático",
-      "summary": "Chile ha suscrito en Shenzhen un acuerdo de asociación económica integral con Filipinas, que lo convierte en el primer país latinoamericano con un tratado comercial de este tipo con esa nación. El pacto amplía la red de acuerdos comerciales chilena hasta el número 37.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895456/chile-firma-con-filipinas-su-primer-acuerdo-comercial-con-un-pais-del-sudeste-asiatico/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "politica",
-      "pais": "Chile y Filipinas"
     }
   ]
 }

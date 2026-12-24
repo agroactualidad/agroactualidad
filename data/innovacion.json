@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-22T13:14:45+00:00",
-  "checked": "2026-12-23T12:56:35+00:00",
+  "updated": "2026-12-24T13:00:40+00:00",
+  "checked": "2026-12-24T13:00:40+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-reka-india-wins-agri-business-summit-award-2026-fo-2026-12-24",
+      "date": "2026-12-24",
+      "title": "La india REKA gana un premio del Agri Business Summit 2026 por sus soluciones con micorrizas",
+      "summary": "La empresa india REKA ha obtenido un premio del Agri Business Summit Award 2026 en la categoría de bioestimulantes y biológicos, concretamente soluciones micorrícicas. La distinción fue recogida por una de sus investigadoras en un acto celebrado en Gandhinagar, Gujarat, tras la decisión de un jurado.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9904588/reka-india-wins-agri-business-summit-award-2026-for-its-work-on-mycorrhiza/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "bioinsumos"
+    },
     {
       "id": "i-designing-breeding-facilities-that-combine-plant-p-2026-12-22",
       "date": "2026-12-22",

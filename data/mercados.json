@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-23T12:56:35+00:00",
-  "checked": "2026-12-23T12:56:35+00:00",
+  "updated": "2026-12-24T13:00:40+00:00",
+  "checked": "2026-12-24T13:00:40+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-bringing-flavor-back-to-the-forefront-of-spain-s-v-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Recuperar el sabor en el tomate de rama del mercado español",
+      "summary": "El texto subraya el peso del tomate en la cocina española, presente en ensaladas, pan con tomate, gazpacho, salmorejo y guisos. A partir de ahí plantea la necesidad de devolver el sabor al primer plano del mercado del tomate de rama.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905684/bringing-flavor-back-to-the-forefront-of-spain-s-vine-tomato-market/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-mexican-tomato-prices-surge-58-20-as-inflation-acc-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Los precios del tomate en México suben un 58 % interanual y aceleran la inflación",
+      "summary": "La inflación anual de México subió en diciembre por encima de lo previsto por el consenso del mercado. El tomate fue uno de los productos que más contribuyeron al alza, con precios que crecieron más de la mitad en un año.",
+      "source": "HortiDaily",
+      "url": "https://www.hortidaily.com/article/9905859/mexican-tomato-prices-surge-58-20-as-inflation-accelerates/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-we-find-the-locally-grown-rockmelons-normally-eat-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Melones de Mildura y Red Cliffs con buena oferta y precios rentables en Melbourne",
+      "summary": "Los melones de las zonas australianas de Mildura y Red Cliffs están bien abastecidos y se venden a precios que resultan rentables tanto para productores como para minoristas. Un comerciante del mercado de Melbourne destaca la buena calidad de la fruta local.",
+      "source": "FreshPlaza (inglés)",
+      "url": "https://www.freshplaza.com/north-america/article/9905843/we-find-the-locally-grown-rockmelons-normally-eat-better-than-the-queensland-ones/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-el-porqu-de-la-falta-de-rentabilidad-de-cada-euro-2026-12-23",
       "date": "2026-12-23",
@@ -1622,42 +1658,6 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "mundo"
-    },
-    {
-      "id": "m-sweden-s-grain-harvest-returns-to-average-levels-2026-11-23",
-      "date": "2026-11-23",
-      "title": "La cosecha de cereal de Suecia vuelve a niveles medios",
-      "summary": "La cosecha de cereal de Suecia recupera volúmenes medios. El extracto anticipa condiciones difíciles para 2027.",
-      "source": "World-Grain",
-      "url": "https://www.world-grain.com/articles/23486-swedens-grain-harvest-returns-to-average-levels",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-la-temporada-egipcia-de-fresas-arranca-con-una-sem-2026-11-23",
-      "date": "2026-11-23",
-      "title": "Egipto y Jordania adelantan su campaña de fresas con envíos ya rumbo a Europa",
-      "summary": "La temporada de fresas de Egipto y Jordania ha empezado antes de lo habitual. Una empresa belga ya recibe camiones a diario, aunque los principales exportadores egipcios todavía no han iniciado sus envíos.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9894662/la-temporada-egipcia-de-fresas-arranca-con-una-semana-de-adelanto-y-buenas-perspectivas-en-el-mercado-europeo/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-caen-las-exportaciones-de-cebolla-mientras-crecen-2026-11-23",
-      "date": "2026-11-23",
-      "title": "Las exportaciones de cebolla se frenan mientras suben las de patata",
-      "summary": "Tras varias semanas de mucha actividad, las ventas de cebolla al exterior han perdido ritmo. Un responsable de la empresa neerlandesa Mulder Onions señala que el mercado se ha calmado desde mediados de la semana anterior, aunque no cree que la situación se mantenga. Por el contrario, las exportaciones de patata están aumentando.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895050/caen-las-exportaciones-de-cebolla-mientras-crecen-las-de-patata/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
     }
   ]
 }
