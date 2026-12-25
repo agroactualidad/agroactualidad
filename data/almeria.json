@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-22T13:14:45+00:00",
+  "updated": "2026-12-25T12:53:28+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "estamos-en-un-mercado-m-s-sostenido-por-la-falta-2026-12-24",
+      "date": "2026-12-24",
+      "title": "La falta de oferta, más que la demanda, sostiene el mercado francés del pimiento antes de Navidad",
+      "summary": "El mercado francés del pimiento registra fuertes diferencias de precio según el color y el origen en vísperas de las fiestas navideñas. Las dificultades en las zonas productoras de Almería y Agadir reducen la disponibilidad en una época que ya es poco favorable de por sí.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904397/estamos-en-un-mercado-mas-sostenido-por-la-falta-de-oferta-que-por-la-demanda/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "almer-a-s-horticulture-sector-ended-the-25-26-seas-2026-12-22",
       "date": "2026-12-22",
@@ -234,6 +245,6 @@
       "tag": "mercados"
     }
   ],
-  "checked": "2026-12-24T13:00:40+00:00",
+  "checked": "2026-12-25T12:53:28+00:00",
   "charts": []
 }

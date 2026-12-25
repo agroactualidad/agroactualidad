@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-24T13:00:40+00:00",
-  "checked": "2026-12-24T13:00:40+00:00",
+  "updated": "2026-12-25T12:53:28+00:00",
+  "checked": "2026-12-25T12:53:28+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-la-gente-prueba-cosas-nuevas-y-as-es-como-el-sect-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Los tomates morados Purple Bliss fidelizan a los clientes de las fruterías australianas",
+      "summary": "Un distribuidor de Melbourne asegura que el tomate Purple Bliss está logrando que los clientes de las fruterías independientes repitan la compra. Según explica, la curiosidad inicial por el tomate morado se ha convertido en fidelidad.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9901087/la-gente-prueba-cosas-nuevas-y-asi-es-como-el-sector-crece-y-se-desarrolla/",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-reka-india-wins-agri-business-summit-award-2026-fo-2026-12-24",
       "date": "2026-12-24",
@@ -398,30 +410,6 @@
       "status": "auto",
       "tag": "innovacion",
       "ambito": "variedades"
-    },
-    {
-      "id": "i-nueva-maquinaria-de-procesamiento-de-patata-para-m-2026-11-24",
-      "date": "2026-11-24",
-      "title": "Urschel presentará en Interpom nuevas máquinas para procesar patata con más eficiencia de corte",
-      "summary": "Urschel mostrará en la feria Interpom, entre el 29 de noviembre y el 1 de diciembre de 2026, su gama de equipos para procesar patata. Entre los modelos figuran cortadoras, un dicer y un molino de discos. Las máquinas buscan mejorar la eficiencia de corte y la capacidad de procesado.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9894199/nueva-maquinaria-de-procesamiento-de-patata-para-mejorar-la-eficiencia-de-corte-y-la-capacidad/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
-    },
-    {
-      "id": "i-nueva-clasificadora-de-patatas-que-maneja-hasta-10-2026-11-24",
-      "date": "2026-11-24",
-      "title": "Tomra presenta en Bélgica una clasificadora de patata que procesa hasta 100 toneladas por hora",
-      "summary": "La empresa Tomra Food expondrá su sistema de clasificación de patata Tomra 4A en la feria Interpom 2026, celebrada en Kortrijk (Bélgica). Los asistentes podrán ver la máquina en funcionamiento y recibir demostraciones de los especialistas de la compañía.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895117/nueva-clasificadora-de-patatas-que-maneja-hasta-100-toneladas-por-hora/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
     }
   ]
 }

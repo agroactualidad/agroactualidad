@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-24T13:00:40+00:00",
-  "checked": "2026-12-24T13:00:40+00:00",
+  "updated": "2026-12-25T12:53:28+00:00",
+  "checked": "2026-12-25T12:53:28+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-top-tips-don-t-be-dazed-by-the-holidays-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Consejos para tomar decisiones de comercialización de grano sin agobios en las fiestas",
+      "summary": "El artículo ofrece recomendaciones para no dejarse abrumar por las fiestas navideñas. Según el extracto, las decisiones de comercialización de grano aún están pendientes cuando 2026 se acerca a su fin.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/management/top-tips-don-t-be-dazed-by-the-holidays",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-los-precios-de-la-manzana-son-razonables-pero-con-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Mercado belga de fruta de pepita: excedente de calibres pequeños en pera y menor stock de manzana",
+      "summary": "El mercado belga de fruta de pepita afronta este año varios retos. En la pera Conferencia, el excedente de calibres pequeños presiona los precios, mientras que las existencias de manzana están muy por debajo de las del año pasado.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905694/los-precios-de-la-manzana-son-razonables-pero-con-la-oferta-actual-podrian-subir-perfectamente-entre-20-y-30-centimos/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-desde-hace-dos-semanas-se-observa-una-recuperaci-2026-12-24",
+      "date": "2026-12-24",
+      "title": "La demanda de apionabo holandés repunta tras dos semanas y se plantea reducir la superficie cultivada",
+      "summary": "La demanda de apionabo de origen neerlandés ha crecido en las últimas semanas, lo que complica la logística del transporte internacional de cara al cierre del año. Una empresa del sector destaca que ha recibido pedidos relevantes. El titular sugiere además recortar la superficie de cultivo para mejorar la situación estructural del mercado.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905928/desde-hace-dos-semanas-se-observa-una-recuperacion-en-el-mercado-del-apionabo-pero-deberia-reducirse-la-superficie-cultivada-para-una-mejora-estructural/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-moldavia-cierra-2026-con-una-recuperaci-n-s-lida-e-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Moldavia logra una buena recuperación de la producción de manzana, cereza y albaricoque en 2026",
+      "summary": "La fruta moldava repunta en 2026 tras las heladas de primavera de 2025, que causaron pérdidas importantes. El director ejecutivo de Moldova Fruct señala que el dato de volumen solo explica una parte de la situación del sector.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905759/moldavia-cierra-2026-con-una-recuperacion-solida-en-manzana-cereza-y-albaricoque/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
+    },
+    {
+      "id": "m-el-exceso-de-calibres-peque-os-y-la-competencia-in-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Los calibres pequeños y la competencia frenan las exportaciones de aguacate marroquí",
+      "summary": "Las ventas al exterior de aguacate de Marruecos se estancan en una etapa habitual de final de año. Los precios quedan por debajo de los de la campaña anterior por la fuerte rivalidad y el exceso de fruta de calibre pequeño.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905722/el-exceso-de-calibres-pequenos-y-la-competencia-internacional-frenan-las-exportaciones-de-aguacate-marroqui/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-bringing-flavor-back-to-the-forefront-of-spain-s-v-2026-12-24",
       "date": "2026-12-24",
@@ -1622,42 +1682,6 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "europa"
-    },
-    {
-      "id": "m-la-pera-griega-remonta-tras-un-septiembre-flojo-2026-11-24",
-      "date": "2026-11-24",
-      "title": "La pera griega se recupera en otoño tras unas ventas flojas en septiembre",
-      "summary": "La campaña de la pera griega arrancó despacio, con ventas en septiembre por debajo de lo previsto. Desde octubre la demanda muestra signos de mejora, y la variedad Santa María gana peso a medida que se agotan las Ercolini.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9893302/la-pera-griega-remonta-tras-un-septiembre-flojo/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-inicio-temprano-para-los-viticultores-namibios-2026-11-24",
-      "date": "2026-11-24",
-      "title": "La campaña de uva en Namibia arranca antes de lo habitual",
-      "summary": "La temporada de uva en Namibia y en el norte-sur de Sudáfrica empieza con un adelanto notable. En el valle de Aussenkehr el envasado comenzó en la semana 44, el inicio más temprano registrado hasta ahora por los grandes productores.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895044/inicio-temprano-para-los-viticultores-namibios/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-la-temporada-de-uva-china-en-la-india-concluye-con-2026-11-24",
-      "date": "2026-11-24",
-      "title": "La campaña de uva china en la India cierra con márgenes sólidos, pero con un final más difícil",
-      "summary": "La temporada de importación de uva china en la India termina con un balance rentable para los importadores. Las últimas semanas, sin embargo, fueron más complicadas por el encarecimiento de las compras, la calidad irregular y la llegada concentrada de fruta al final del ciclo.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895112/la-temporada-de-uva-china-en-la-india-concluye-con-buenos-margenes-pero-con-una-recta-final-mas-complicada/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
     }
   ]
 }

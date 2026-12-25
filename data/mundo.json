@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-24T13:00:40+00:00",
-  "checked": "2026-12-24T13:00:40+00:00",
+  "updated": "2026-12-25T12:53:28+00:00",
+  "checked": "2026-12-25T12:53:28+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-el-ni-o-altera-las-previsiones-de-exportaci-n-de-l-2026-12-24",
+      "date": "2026-12-24",
+      "title": "El Niño trastoca las previsiones exportadoras de empresas agrícolas del norte de Perú",
+      "summary": "Las lluvias y las altas temperaturas asociadas a El Niño obligan a revisar la producción y las ventas al exterior de las agroexportadoras del norte de Perú. Los productores de uva de mesa han adelantado la cosecha para reducir el daño de las precipitaciones.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905839/el-nino-altera-las-previsiones-de-exportacion-de-los-productores-del-norte-del-peru/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "Perú"
+    },
+    {
+      "id": "w-el-autoabastecimiento-de-ajo-en-filipinas-cae-al-4-2026-12-24",
+      "date": "2026-12-24",
+      "title": "La producción nacional de ajo en Filipinas solo cubre el 4,4% del consumo y se aleja de la meta del 20%",
+      "summary": "La autosuficiencia de ajo de Filipinas bajó en 2025 hasta el 4,4 % del suministro total, frente al 4,7 % de 2024. El Departamento de Agricultura se había fijado en 2024 el objetivo de elevarla hasta el 20 %.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905329/el-autoabastecimiento-de-ajo-en-filipinas-cae-al-4-4-lejos-del-objetivo-del-20/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "Filipinas"
+    },
     {
       "id": "w-wnl-horti-insulation-goes-independent-and-launches-2026-12-24",
       "date": "2026-12-24",
@@ -1003,32 +1029,6 @@
       "tag": "mercados",
       "ambito": "politica",
       "pais": "Mali"
-    },
-    {
-      "id": "w-este-a-o-est-marcado-por-grandes-disparidades-reg-2026-11-24",
-      "date": "2026-11-24",
-      "title": "Luonnosta Holland, filial neerlandesa de una firma finlandesa de patata, apuesta por el comercio internacional",
-      "summary": "La filial neerlandesa de la empresa finlandesa Luonnosta opera desde Róterdam desde 2020. Su matriz, de origen cooperativo con productores de patata, se orienta cada vez más al comercio internacional. El extracto no detalla las cifras ni el alcance de la campaña de este año.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895095/este-ano-esta-marcado-por-grandes-disparidades-regionales-por-lo-que-nuestra-amplia-red-esta-resultando-muy-valiosa/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Finlandia y Países Bajos"
-    },
-    {
-      "id": "w-per-ampl-a-a-39-los-mercados-habilitados-para-expo-2026-11-24",
-      "date": "2026-11-24",
-      "title": "Perú amplía a 39 los destinos para exportar pitahaya tras la apertura del mercado boliviano",
-      "summary": "La entrada en Bolivia eleva a 39 los mercados autorizados para la pitahaya peruana. Se destaca la cercanía geográfica de este país, con más de 11 millones de habitantes, y la posibilidad de transportar la fruta por carretera.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895464/peru-amplia-a-39-los-mercados-habilitados-para-exportar-pitahaya-tras-abrir-bolivia/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "politica",
-      "pais": "Perú"
     }
   ]
 }
