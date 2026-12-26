@@ -1,8 +1,21 @@
 {
-  "updated": "2026-12-25T12:53:28+00:00",
-  "checked": "2026-12-25T12:53:28+00:00",
+  "updated": "2026-12-26T12:11:04+00:00",
+  "checked": "2026-12-26T12:11:04+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-las-ventas-en-europa-y-am-rica-del-norte-se-manti-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Un fabricante japonés de peladoras de fruta amplía sus ventas y gana presencia en América Latina",
+      "summary": "La empresa japonesa Astra está extendiendo con rapidez su actividad internacional, y América Latina figura entre sus mercados de mayor crecimiento. En tres años ha pasado de exportar a unos 50 países a tener presencia en 74.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905732/las-ventas-en-europa-y-america-del-norte-se-mantienen-estables-pero-america-latina-ha-crecido-mas-de-lo-que-esperabamos/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "empresas",
+      "pais": "América Latina"
+    },
     {
       "id": "w-el-ni-o-altera-las-previsiones-de-exportaci-n-de-l-2026-12-24",
       "date": "2026-12-24",
@@ -1016,19 +1029,6 @@
       "tag": "mercados",
       "ambito": "clima",
       "pais": "Sudáfrica"
-    },
-    {
-      "id": "w-mali-busca-reforzar-las-salidas-de-su-mango-en-el-2026-11-25",
-      "date": "2026-11-25",
-      "title": "Mali diversifica las exportaciones de mango hacia Marruecos ante las restricciones fitosanitarias europeas",
-      "summary": "Los exportadores de mango de Mali buscan nuevos destinos ante las restricciones fitosanitarias de la UE. La interprofesional del sector se reunió con una asociación marroquí para avanzar en esa diversificación comercial.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895625/mali-busca-reforzar-las-salidas-de-su-mango-en-el-mercado-marroqui/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "politica",
-      "pais": "Mali"
     }
   ]
 }

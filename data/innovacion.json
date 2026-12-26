@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-25T12:53:28+00:00",
-  "checked": "2026-12-25T12:53:28+00:00",
+  "updated": "2026-12-26T12:11:04+00:00",
+  "checked": "2026-12-26T12:11:04+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-la-demanda-de-surtidos-de-fresas-de-varios-colores-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Crece en China la demanda de fresas de varios colores gracias a nuevas variedades",
+      "summary": "El mercado chino de frutas de invierno concede un lugar destacado a la fresa, y la oferta de fresas de distintos colores aumenta de forma progresiva. Esta expansión se apoya en la incorporación de nuevas variedades, con la intervención de empresas especializadas en el cultivo y la comercialización.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9904990/la-demanda-de-surtidos-de-fresas-de-varios-colores-se-duplica-en-china/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-la-gente-prueba-cosas-nuevas-y-as-es-como-el-sect-2026-12-24",
       "date": "2026-12-24",
@@ -394,18 +406,6 @@
       "summary": "Los cambios del clima y la búsqueda de alternativas llevan a algunas explotaciones hortícolas francesas a interesarse por el jengibre y la cúrcuma. Una nueva oferta de plantas lanzada en 2026 por la firma Voltz está despertando un interés considerable entre los productores.",
       "source": "FreshPlaza España",
       "url": "https://www.freshplaza.es/spain/article/9895621/jengibre-y-curcuma-seran-los-cultivos-del-futuro-en-francia/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "variedades"
-    },
-    {
-      "id": "i-con-esta-variedad-cubrimos-las-necesidades-de-la-2026-11-25",
-      "date": "2026-11-25",
-      "title": "BASF Nunhems presenta en Albacete una nueva cebolla de día largo, la Labomba F1",
-      "summary": "Nunhems, la división de BASF, ha presentado en Barrax (Albacete) su nueva cebolla de día largo Labomba F1. Según la empresa, es una variedad rústica con alto rendimiento y buena capacidad de conservación.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9896340/con-esta-variedad-cubrimos-las-necesidades-de-la-industria-los-empaquetadores-y-los-mercados-mayoristas/",
       "importancia": 2,
       "status": "auto",
       "tag": "innovacion",
