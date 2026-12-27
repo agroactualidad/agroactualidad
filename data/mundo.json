@@ -1,8 +1,47 @@
 {
-  "updated": "2026-12-26T12:11:04+00:00",
-  "checked": "2026-12-26T12:11:04+00:00",
+  "updated": "2026-12-27T12:25:09+00:00",
+  "checked": "2026-12-27T12:25:09+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-this-week-in-agribusiness-december-26-2026-2026-12-26",
+      "date": "2026-12-26",
+      "title": "Balance del USDA en 2026 y prioridades para 2027",
+      "summary": "Los responsables del Departamento de Agricultura de EE. UU. hacen balance del año 2026, con asuntos como el gusano barrenador, el comercio, los comedores escolares y las ayudas al combustible. También adelantan las prioridades que marcará Rollins para 2027.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/week-agribusiness/this-week-in-agribusiness-december-26-2026",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-los-problemas-log-sticos-en-la-frontera-exterior-d-2026-12-24",
+      "date": "2026-12-24",
+      "title": "Los problemas logísticos en la frontera exterior de la UE pesarán sobre el mercado de producto turco",
+      "summary": "Se anticipa que las dificultades logísticas en la frontera exterior de la UE condicionarán el mercado de producto turco el año que viene. El texto presenta a Kadi Fresh GmbH, mayorista de Dortmund que importa directamente producción de Antalya y ofrece también lácteos y otros productos.",
+      "source": "FreshPlaza España",
+      "url": "https://www.freshplaza.es/spain/article/9905801/los-problemas-logisticos-en-la-frontera-exterior-de-la-ue-marcaran-el-mercado-de-producto-turco-el-proximo-ano/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "logistica",
+      "ambito": "economia",
+      "pais": "UE y Turquía"
+    },
+    {
+      "id": "w-trump-signs-major-farm-policy-package-with-support-2026-12-24",
+      "date": "2026-12-24",
+      "title": "EE. UU.: el presidente firma una ley agraria quinquenal que legaliza el E15 todo el año",
+      "summary": "El presidente estadounidense ha firmado un paquete de política agraria con vigencia de cinco años. Incluye la legalización del uso de mezclas E15 durante todo el año, lo que beneficia a los productores de maíz y de etanol.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/farm-policy/trump-signs-major-farm-policy-package-with-support-for-ethanol",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
     {
       "id": "w-las-ventas-en-europa-y-am-rica-del-norte-se-manti-2026-12-24",
       "date": "2026-12-24",
@@ -990,45 +1029,6 @@
       "tag": "politica",
       "ambito": "politica",
       "pais": "UE y Reino Unido"
-    },
-    {
-      "id": "w-el-chalion-de-poitou-despierta-un-inter-s-crecient-2026-11-26",
-      "date": "2026-11-26",
-      "title": "Crece el interés por exportar la cebolla échalion de Poitou",
-      "summary": "Una empresa francesa fundada en 2019 agrupa a doce productores de la región de Vienne en torno a la cebolla échalion tradicional del Mirebalais. Su objetivo es conservar las características de este producto regional, cultivado en la zona desde los años ochenta, mientras aumenta el interés por venderlo fuera del país.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9893399/el-echalion-de-poitou-despierta-un-interes-creciente-en-la-exportacion/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Francia"
-    },
-    {
-      "id": "w-podr-a-egipto-convertirse-en-la-pr-xima-gran-pote-2026-11-26",
-      "date": "2026-11-26",
-      "title": "Egipto podría emerger como nueva potencia mundial del arándano",
-      "summary": "El sector internacional del arándano avanza hacia una nueva etapa, con la producción extendiéndose a zonas geográficas diferentes. El comercio global abre oportunidades inéditas y los países emergentes captan el interés de inversores y empresas de la cadena de suministro.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895561/podria-egipto-convertirse-en-la-proxima-gran-potencia-mundial-del-arandano/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Egipto"
-    },
-    {
-      "id": "w-las-exportaciones-sudafricanas-de-c-tricos-y-uvas-2026-11-26",
-      "date": "2026-11-26",
-      "title": "Sudáfrica prevé menos exportaciones de cítricos y uva en 2027 por trabas comerciales y clima",
-      "summary": "El sector frutícola sudafricano anticipa caídas en sus exportaciones de cara a 2027 por restricciones comerciales y dificultades climáticas. Aunque los embalses se han recuperado tras las lluvias de la temporada 2025-26, las inundaciones en varias zonas del Cabo complican la situación.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9896031/las-exportaciones-sudafricanas-de-citricos-y-uvas-se-enfrentan-a-caidas-de-cara-a-2027/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "clima",
-      "pais": "Sudáfrica"
     }
   ]
 }

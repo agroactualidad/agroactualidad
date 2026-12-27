@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26T12:11:04+00:00",
-  "checked": "2026-12-26T12:11:04+00:00",
+  "checked": "2026-12-27T12:25:09+00:00",
   "charts": [],
   "items": [
     {
@@ -398,18 +398,6 @@
       "status": "auto",
       "tag": "innovacion",
       "ambito": "envases"
-    },
-    {
-      "id": "i-jengibre-y-c-rcuma-ser-n-los-cultivos-del-futuro-e-2026-11-26",
-      "date": "2026-11-26",
-      "title": "El jengibre y la cúrcuma ganan terreno como nuevos cultivos en Francia",
-      "summary": "Los cambios del clima y la búsqueda de alternativas llevan a algunas explotaciones hortícolas francesas a interesarse por el jengibre y la cúrcuma. Una nueva oferta de plantas lanzada en 2026 por la firma Voltz está despertando un interés considerable entre los productores.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895621/jengibre-y-curcuma-seran-los-cultivos-del-futuro-en-francia/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "variedades"
     }
   ]
 }
