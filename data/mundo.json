@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-27T12:25:09+00:00",
-  "checked": "2026-12-27T12:25:09+00:00",
+  "updated": "2026-12-28T15:11:46+00:00",
+  "checked": "2026-12-28T15:11:46+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-usda-to-change-hog-market-reports-as-pork-losses-d-2026-12-28",
+      "date": "2026-12-28",
+      "title": "El USDA modificará sus informes de mercado porcino ante el aumento de las pérdidas de los productores",
+      "summary": "El Departamento de Agricultura de EE. UU. unificará en sus informes los cerdos vendidos por productores y por mataderos. La medida llega mientras los ganaderos de porcino acumulan pérdidas de más de 50 dólares por animal.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/tv-and-radio/usda-to-change-hog-market-reports-as-pork-losses-deepen",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-el-ni-o-s-grip-tests-brazil-soy-2026-12-28",
+      "date": "2026-12-28",
+      "title": "El Niño y un cambio en la corriente en chorro amenazan los cultivos de Brasil",
+      "summary": "Un desplazamiento de la corriente en chorro, vinculado al fenómeno de El Niño, pone en riesgo las cosechas brasileñas. La soja aparece entre los cultivos expuestos a esta alteración climática.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23606-el-ninos-grip-tests-brazil-soy",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "clima",
+      "ambito": "clima",
+      "pais": "Brasil"
+    },
     {
       "id": "w-this-week-in-agribusiness-december-26-2026-2026-12-26",
       "date": "2026-12-26",
@@ -951,84 +977,6 @@
       "tag": "campo",
       "ambito": "clima",
       "pais": "Grecia"
-    },
-    {
-      "id": "w-crece-el-inter-s-por-las-frutas-tropicales-deshidr-2026-11-27",
-      "date": "2026-11-27",
-      "title": "El fenómeno de El Niño impulsa la apuesta de exportadores sudamericanos por la fruta deshidratada",
-      "summary": "Un exportador de frutas y hortalizas amplía su oferta de fruta deshidratada como respuesta a los daños que El Niño causa en cultivos de varios países sudamericanos. La empresa busca reforzar un segmento alternativo dentro del sector frutícola.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9896412/crece-el-interes-por-las-frutas-tropicales-deshidratadas/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "clima",
-      "pais": "Sudamérica"
-    },
-    {
-      "id": "w-kazakhstan-expands-greenhouse-production-but-winte-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Kazajistán amplía la producción en invernadero, pero siguen creciendo las importaciones de hortalizas de invierno",
-      "summary": "La producción de hortalizas en invernadero de Kazajistán subió un 25,3 % interanual entre enero y septiembre de 2026, hasta 166.700 toneladas. El crecimiento vino acompañado de una fuerte ampliación de la superficie protegida, sobre todo en la región meridional de Turkestán. Mientras tanto, las importaciones de hortalizas de invierno siguen aumentando.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9896732/kazakhstan-expands-greenhouse-production-but-winter-vegetable-imports-continue-to-rise/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "economia",
-      "pais": "Kazajistán"
-    },
-    {
-      "id": "w-our-smallest-packaging-is-a-full-truckload-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Su envase más pequeño ya equivale a una carga completa de camión",
-      "summary": "La empresa neerlandesa Comgoed empezó como mayorista de compost hace 25 años y, con el tiempo, amplió su gama de productos y servicios. Hoy cuenta con divisiones especializadas, según el extracto disponible.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9896388/our-smallest-packaging-is-a-full-truckload/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "logistica",
-      "ambito": "empresas",
-      "pais": "Países Bajos"
-    },
-    {
-      "id": "w-timfog-responds-to-granting-of-temporary-moratoriu-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Timfog obtiene una moratoria temporal en su proceso de concordato",
-      "summary": "La empresa turca de sistemas de climatización para invernaderos Timfog ha informado de su situación financiera. Según explica, un procedimiento legal de reestructuración de deudas le ha concedido una moratoria temporal.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9897187/timfog-responds-to-granting-of-temporary-moratorium/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Turquía"
-    },
-    {
-      "id": "w-la-ue-ha-importado-m-s-frutas-y-hortalizas-de-or-g-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Las importaciones de frutas y hortalizas extracomunitarias a la UE siguen aumentando en 2026",
-      "summary": "Las compras y ventas exteriores de frutas y hortalizas frescas de la Unión Europea mantienen su tendencia al alza este año. Según datos provisionales de los primeros meses, el crecimiento global es moderado, y el valor de ambos flujos comerciales también ha subido.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9895974/la-ue-ha-importado-mas-frutas-y-hortalizas-de-origenes-extracomunitarios-tambien-en-2026/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "economia",
-      "pais": "UE"
-    },
-    {
-      "id": "w-ue-y-reino-unido-crean-un-espacio-fitosanitario-co-2026-11-27",
-      "date": "2026-11-27",
-      "title": "UE y Reino Unido eliminan certificados fitosanitarios en el comercio de frutas y hortalizas",
-      "summary": "Bruselas cierra un pacto post-Brexit que crea un espacio sanitario y fitosanitario común entre la Unión Europea y Reino Unido. El acuerdo suprime los certificados que hasta ahora se exigían para vender vegetales y productos agroalimentarios entre ambas zonas, con el objetivo de reducir trabas al comercio hortofrutícola.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9896347/ue-y-reino-unido-crean-un-espacio-fitosanitario-comun-para-reducir-trabas-al-comercio-hortofruticola/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "politica",
-      "ambito": "politica",
-      "pais": "UE y Reino Unido"
     }
   ]
 }

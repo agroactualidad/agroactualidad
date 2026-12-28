@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26T12:11:04+00:00",
-  "checked": "2026-12-27T12:25:09+00:00",
+  "checked": "2026-12-28T15:11:46+00:00",
   "charts": [],
   "items": [
     {
@@ -362,42 +362,6 @@
       "status": "auto",
       "tag": "innovacion",
       "ambito": "maquinaria"
-    },
-    {
-      "id": "i-geothermal-cooling-and-substrate-free-growing-for-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Refrigeración geotérmica y cultivo sin sustrato para invernaderos del Golfo",
-      "summary": "Las explotaciones de invernadero en climas cálidos necesitan reducir el consumo energético sin perder producción fiable. Se presenta SOMA, la extensión en el Golfo de una tecnología india llamada Eeki, orientada a este reto.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9897182/geothermal-cooling-and-substrate-free-growing-for-the-gulf-greenhouse-market/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
-    },
-    {
-      "id": "i-climate-controlled-chambers-help-shorten-breeding-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Cámaras con clima controlado acortan los tiempos de mejora genética en una empresa de semillas italiana",
-      "summary": "La empresa italiana de semillas SIS, con sede en la provincia de Bolonia, ha terminado un proyecto de investigación e innovación para instalar cámaras de clima controlado. En la obra han colaborado Monti&C., en la parte estructural, y C-LED, en la iluminación. El objetivo es reducir los plazos de los programas de cría.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9896474/climate-controlled-chambers-help-shorten-breeding-times/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "variedades"
-    },
-    {
-      "id": "i-la-tapa-y-la-bandeja-de-cart-n-permiten-que-los-p-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Ravenwood adapta una tapa de cartón sin film plástico para la fruta fresca",
-      "summary": "Ravenwood Packaging está adaptando a la horticultura su tecnología de etiquetado linerless, sin papel soporte siliconado. Propone una tapa para fruta que sustituya al film plástico convencional. La empresa, que empezó desarrollando maquinaria para otros sectores, busca envases que mantengan frescos los productos.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9893811/la-tapa-y-la-bandeja-de-carton-permiten-que-los-productos-frescos-respiren/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "envases"
     }
   ]
 }

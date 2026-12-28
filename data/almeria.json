@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-25T12:53:28+00:00",
+  "updated": "2026-12-28T15:11:46+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "hortyfruta-decide-activar-la-extensi-n-de-norma-pa-2026-12-28",
+      "date": "2026-12-28",
+      "title": "Hortyfruta activa la Extensión de Norma para el pepino almeriense de invernadero convencional",
+      "summary": "Hortyfruta vigila el comportamiento de los productos hortofrutícolas en las fechas navideñas y ha decidido aplicar la Extensión de Norma al pepino Almería cultivado en invernadero convencional. La medida responde a una coyuntura que el propio sector considera preocupante en esta campaña, con plagas y temperaturas como factores agravantes.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/hortyfruta-decide-activar-la-extension-de-norma-para-el-pepino-almeria-cultivado-bajo-invernadero-en-agricultura-convencional/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "estamos-en-un-mercado-m-s-sostenido-por-la-falta-2026-12-24",
       "date": "2026-12-24",
@@ -199,52 +210,8 @@
       "importancia": 3,
       "status": "auto",
       "tag": "campo"
-    },
-    {
-      "id": "spain-s-agriculture-minister-rules-out-a-pepper-sh-2026-11-27",
-      "date": "2026-11-27",
-      "title": "El ministro descarta una escasez de pimiento en Europa por la plaga de trips en Almería",
-      "summary": "Luis Planas descarta que la plaga de trips que afecta a la horticultura almeriense provoque una falta de producto en los mercados europeos. Sin embargo, reconoce que la plaga encarece la producción y reduce la rentabilidad de las explotaciones. Lo dijo durante una visita que realizó a una explotación.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9896908/spain-s-agriculture-minister-rules-out-a-pepper-shortage-caused-by-thrips/",
-      "importancia": 4,
-      "status": "auto",
-      "tag": "sanidad"
-    },
-    {
-      "id": "el-thrips-parvispinus-tensiona-el-mercado-del-pimi-2026-11-27",
-      "date": "2026-11-27",
-      "title": "La plaga Thrips parvispinus reduce la oferta de pimiento almeriense y eleva la incertidumbre del mercado",
-      "summary": "La escasez de pimiento de categoría I sin daños visibles por Thrips parvispinus limita la oferta de Almería, principal proveedor europeo en otoño e invierno. Esta falta de producto está empujando los precios al alza y aumentando la incertidumbre en el mercado.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897252/el-thrips-parvispinus-tensiona-el-mercado-del-pimiento-y-aumenta-la-incertidumbre-en-almeria/",
-      "importancia": 4,
-      "status": "auto",
-      "tag": "mercados"
-    },
-    {
-      "id": "infoagro-exhibition-2027-to-expand-its-floor-space-2026-11-27",
-      "date": "2026-11-27",
-      "title": "La feria Infoagro Exhibition 2027 amplía su superficie de exposición un 5% en Aguadulce",
-      "summary": "La sexta edición de Infoagro Exhibition se celebrará en Aguadulce del 5 al 7 de mayo de 2027. El certamen, situado en una zona rodeada de más de 33.000 hectáreas de invernaderos, reunirá de nuevo a la agricultura intensiva. Además, su espacio expositivo crecerá un 5%.",
-      "source": "HortiDaily",
-      "url": "https://www.hortidaily.com/article/9895999/infoagro-exhibition-2027-to-expand-its-floor-space-by-5/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "innovacion"
-    },
-    {
-      "id": "almer-a-exporta-pepino-por-931-millones-de-euros-r-2026-11-27",
-      "date": "2026-11-27",
-      "title": "Almería bate su récord histórico de ingresos por exportación de pepino en la campaña 2025/2026",
-      "summary": "Los exportadores de Almería cierran la campaña 2025/2026 con los mayores ingresos de su historia por la venta de pepino al extranjero. La cifra alcanza 931,43 millones de euros por unos 559,2 millones de kilos, según el servicio estadístico Estacom.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897215/almeria-exporta-pepino-por-931-millones-de-euros-record-historico-en-la-campana-2025-2026/",
-      "importancia": 5,
-      "status": "auto",
-      "tag": "mercados"
     }
   ],
-  "checked": "2026-12-27T12:25:09+00:00",
+  "checked": "2026-12-28T15:11:46+00:00",
   "charts": []
 }
