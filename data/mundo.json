@@ -1,8 +1,21 @@
 {
-  "updated": "2026-12-28T15:11:46+00:00",
-  "checked": "2026-12-28T15:11:46+00:00",
+  "updated": "2026-12-29T14:17:22+00:00",
+  "checked": "2026-12-29T14:17:22+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-minnesota-agriculture-is-stronger-than-ever-2026-12-29",
+      "date": "2026-12-29",
+      "title": "La agricultura de Minnesota sale reforzada tras inundaciones, sequía y pandemia",
+      "summary": "Tras sufrir inundaciones, sequía, una pandemia y la gripe aviar, el sector agrario de Minnesota se ha recuperado con más fortaleza. Según el texto, han sido clave la resiliencia de los agricultores, las ayudas de emergencia, la inversión en alimentos locales y programas para la nueva generación.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/farm-policy/minnesota-agriculture-is-stronger-than-ever",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
     {
       "id": "w-usda-to-change-hog-market-reports-as-pork-losses-d-2026-12-28",
       "date": "2026-12-28",

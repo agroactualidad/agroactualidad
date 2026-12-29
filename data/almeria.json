@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-28T15:11:46+00:00",
+  "updated": "2026-12-29T14:17:22+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "hortyfruta-activa-la-extensi-n-de-norma-para-pepin-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Solo podrán venderse en fresco las categorías extra y primera de pepino Almería",
+      "summary": "A partir de la fecha de aplicación, las segundas categorías de pepino Almería dejan de poder comercializarse. Solo saldrán al mercado las categorías extra y primera destinadas al consumo en fresco. La medida alcanza a todos los operadores de Andalucía, en un contexto de campaña complicado por las plagas.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/hortyfruta-activa-la-extension-de-norma-para-pepino/",
+      "importancia": 5,
+      "status": "auto",
+      "tag": "mercados"
+    },
     {
       "id": "hortyfruta-decide-activar-la-extensi-n-de-norma-pa-2026-12-28",
       "date": "2026-12-28",
@@ -212,6 +223,6 @@
       "tag": "campo"
     }
   ],
-  "checked": "2026-12-28T15:11:46+00:00",
+  "checked": "2026-12-29T14:17:22+00:00",
   "charts": []
 }
