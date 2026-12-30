@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-29T14:17:22+00:00",
-  "checked": "2026-12-29T14:17:22+00:00",
+  "updated": "2026-12-30T13:27:41+00:00",
+  "checked": "2026-12-30T13:27:41+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-denuncian-que-la-industria-plantea-una-bajada-en-e-2026-12-30",
+      "date": "2026-12-30",
+      "title": "COAG denuncia que la industria quiere bajar el precio de la leche de cabra mientras los costes suben",
+      "summary": "COAG alerta de que la industria láctea aprovechará la renovación de contratos del próximo trimestre para proponer recortes en el precio de la leche de cabra en origen. Mientras tanto, el coste de la alimentación del ganado sigue subiendo con fuerza y el sector está perdiendo granjas.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/denuncian-que-la-industria-plantea-una-bajada-en-el-precio-de-la-leche-de-cabra-mientras-que-los-costes-se-disparan-y-desaparecen-un-tercio-de-las-granjas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-recurrida-la-orden-que-regula-las-ayudas-de-la-jun-2026-12-30",
+      "date": "2026-12-30",
+      "title": "ASAJA León recurre la orden de ayudas de la Junta de CyL por el alza de gasóleo y fertilizantes",
+      "summary": "ASAJA León ha presentado un recurso contencioso-administrativo contra la Orden AGR/1349/2026, de 3 de diciembre, de la Consejería de Agricultura de la Junta de Castilla y León. La orden regula ayudas directas a explotaciones agrarias para compensar la subida de costes del gasóleo y los fertilizantes.",
+      "source": "Agroinformación",
+      "url": "https://agroinformacion.com/recurrida-la-orden-que-regula-las-ayudas-de-la-junta-de-cyl-por-la-subida-de-los-costes-en-la-agricultura-en-el-gasoleo-y-los-fertilizantes/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-the-wisdom-of-suderman-grain-market-tips-for-2027-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Consejos del analista Arlan Suderman para los mercados de granos en 2027",
+      "summary": "El analista Arlan Suderman, que se retira de su puesto, aconseja a los agricultores proteger sus márgenes, escalonar las ventas de cosecha y apoyarse en asesores de confianza y en su entorno familiar. Según el texto, los mercados de granos volátiles pondrán a prueba la disciplina de los productores en 2027.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/marketing/the-wisdom-of-suderman-grain-market-tips-for-2027",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-el-trigo-duro-pierde-terreno-en-c-rdoba-cultivar-u-2026-12-30",
+      "date": "2026-12-30",
+      "title": "El trigo duro pierde terreno en Córdoba por el alza de costes del cereal de secano",
+      "summary": "En la campiña cordobesa los agricultores están cambiando sus siembras por el encarecimiento de fertilizantes y combustibles, y por precios de venta que no cubren costes. El trigo blando y el triticale ganan superficie frente al trigo duro y la cebada, según ASAJA Córdoba. La asociación señala que el coste de cultivar una hectárea de secano se ha disparado respecto a la campaña 2019/20.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/el-trigo-duro-pierde-terreno-en-cordoba-cultivar-una-hectarea-de-cereal-de-secano-cuesta-casi-el-doble-que-en-2019-20/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-espa-a-ha-gastado-4-818-millones-de-euros-en-compr-2026-12-30",
+      "date": "2026-12-30",
+      "title": "España importa frutas y hortalizas por casi 4.800 millones de euros hasta octubre",
+      "summary": "Entre enero y octubre, las compras españolas de frutas y hortalizas a otros países sumaron unos 4.818 millones de euros. Las frutas concentran la mayor parte, con 3.504 millones tras subir un 8 %, mientras que las hortalizas bajaron un 2 % hasta 1.313 millones.",
+      "source": "Hortoinfo",
+      "url": "https://hortoinfo.es/espana-ha-gastado-4-818-millones-de-euros-en-comprar-frutas-y-hortalizas-a-otros-paises-de-enero-a-octubre/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-la-temporada-nacional-arranca-con-buenas-expectati-2026-12-30",
+      "date": "2026-12-30",
+      "title": "El negocio citrícola inicia la campaña nacional tras terminar las importaciones del hemisferio sur",
+      "summary": "La entidad Frutínter da por iniciada la campaña nacional de cítricos después de cerrar la fase de importación desde Egipto, Sudáfrica y Argentina. Según su comercial, estas compras mantienen la oferta activa en los meses en que la producción local no cubre la demanda.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/la-temporada-nacional-arranca-con-buenas-expectativas/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
     {
       "id": "m-del-enfado-se-pasa-ya-a-la-acci-n-convocan-una-con-2026-12-29",
       "date": "2026-12-29",

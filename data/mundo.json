@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-29T14:17:22+00:00",
-  "checked": "2026-12-29T14:17:22+00:00",
+  "updated": "2026-12-30T13:27:41+00:00",
+  "checked": "2026-12-30T13:27:41+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-trump-orders-epa-to-speed-up-4-pesticide-safety-re-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Trump ordena a la EPA acelerar cuatro revisiones de seguridad de pesticidas, entre ellas la del glifosato",
+      "summary": "El presidente estadounidense ha pedido a la Agencia de Protección Ambiental que concluya cuatro evaluaciones de seguridad de plaguicidas, incluida la del glifosato, antes de enero de 2029. La orden llega poco después de firmar una ley agraria que había aplazado esas revisiones hasta 2031.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/tv-and-radio/trump-orders-epa-to-speed-up-4-pesticide-safety-reviews",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "politica",
+      "ambito": "politica",
+      "pais": "EE. UU."
+    },
+    {
+      "id": "w-study-missouri-agriculture-delivers-121-billion-ec-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Un estudio cifra en 121.000 millones de dólares el impulso económico de la agricultura de Missouri",
+      "summary": "Un estudio atribuye a la agricultura de Missouri un impacto económico de 121.000 millones de dólares. Según el extracto, la diversidad de actividades, desde el procesado de carne de vacuno y aves hasta los cultivos y la silvicultura, sostiene la actividad económica y el empleo.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/farm-business/study-missouri-agriculture-delivers-121-billion-economic-boost",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "economia",
+      "pais": "EE. UU."
+    },
     {
       "id": "w-minnesota-agriculture-is-stronger-than-ever-2026-12-29",
       "date": "2026-12-29",

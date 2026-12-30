@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-29T14:17:22+00:00",
+  "updated": "2026-12-30T13:27:41+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "los-mercados-comunitarios-siguen-prefiriendo-al-pi-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Almería pierde un 17 % de ventas de pimiento en la UE desde 2020, pero sigue siendo la preferida",
+      "summary": "Entre enero y septiembre, las ventas de pimiento almeriense en la UE han bajado de unos 338 millones de kilos en 2020 a unos 281 millones en 2026. Pese a esta caída, los mercados comunitarios siguen prefiriéndolo frente a otros orígenes.",
+      "source": "Hortoinfo",
+      "url": "https://hortoinfo.es/los-mercados-comunitarios-siguen-prefiriendo-al-pimiento-de-almeria-sobre-los-demas-aunque-su-venta-baja-un-17-en-seis-anos/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "mercados"
+    },
+    {
+      "id": "publicadas-en-el-boja-las-medidas-obligatorias-par-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Nuevas medidas obligatorias contra el Thrips parvispinus en invernaderos de Almería y Granada",
+      "summary": "El BOJA ha publicado medidas obligatorias para combatir el Thrips parvispinus. Se actualizan los protocolos de arranque y de lucha biológica en cultivos de invernadero y semilleros. Los agricultores deberán declarar los cultivos previstos, sus fechas de finalización y el momento previsto de arranque.",
+      "source": "Hortoinfo",
+      "url": "https://hortoinfo.es/publicadas-en-el-boja-las-medidas-obligatorias-para-luchar-contra-el-thrips-parvispinus-en-invernaderos-de-almeria-y-granada/",
+      "importancia": 4,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "hortyfruta-activa-la-extensi-n-de-norma-para-pepin-2026-12-29",
       "date": "2026-12-29",
@@ -223,6 +245,6 @@
       "tag": "campo"
     }
   ],
-  "checked": "2026-12-29T14:17:22+00:00",
+  "checked": "2026-12-30T13:27:41+00:00",
   "charts": []
 }
