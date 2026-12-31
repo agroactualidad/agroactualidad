@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-30T13:27:41+00:00",
+  "updated": "2026-12-31T13:42:40+00:00",
   "stats": [],
   "items": [
+    {
+      "id": "thrips-parvispinus-ya-son-obligatorias-las-medidas-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Almería y Granada: medidas obligatorias contra el Thrips parvispinus en invernaderos",
+      "summary": "La Junta de Andalucía ha publicado en el BOJA las medidas fitosanitarias de control obligatorias frente al Thrips parvispinus en invernaderos de Almería y Granada que cultivan hortalizas como pimiento, tomate o melón. El incumplimiento se considera infracción grave y puede acarrear sanciones de 3.001 a 120.000 euros.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/medidas-obligatorias-thrips-parvispinus-almeria-granada/",
+      "importancia": 5,
+      "status": "auto",
+      "tag": "sanidad"
+    },
     {
       "id": "los-mercados-comunitarios-siguen-prefiriendo-al-pi-2026-12-30",
       "date": "2026-12-30",
@@ -232,19 +243,8 @@
       "importancia": 3,
       "status": "auto",
       "tag": "innovacion"
-    },
-    {
-      "id": "hemos-dividido-la-producci-n-entre-espa-a-y-portu-2026-11-30",
-      "date": "2026-11-30",
-      "title": "Almeriprim inicia la recolección de sus hortalizas singulares ante la campaña navideña",
-      "summary": "Almeriprim ha empezado a recoger sus hortalizas más singulares, coincidiendo con la bajada de temperaturas y el pico de ventas de las fiestas. La responsable de ventas de la empresa explica que la producción se reparte entre España y Portugal.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897326/hemos-dividido-la-produccion-entre-espana-y-portugal/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "campo"
     }
   ],
-  "checked": "2026-12-30T13:27:41+00:00",
+  "checked": "2026-12-31T13:42:40+00:00",
   "charts": []
 }
