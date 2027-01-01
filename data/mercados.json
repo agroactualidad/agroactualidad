@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-31T13:42:40+00:00",
-  "checked": "2026-12-31T13:42:40+00:00",
+  "updated": "2027-01-01T14:14:36+00:00",
+  "checked": "2027-01-01T14:14:36+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-planted-area-weather-support-brazil-s-soybean-crop-2026-12-31",
+      "date": "2026-12-31",
+      "title": "La superficie sembrada y el clima impulsan la cosecha de soja de Brasil",
+      "summary": "Según FAS, la producción de soja de Brasil crecerá un 2 % en la campaña 2026-27, hasta 184 millones de toneladas. El aumento se apoya en la superficie sembrada y en unas condiciones meteorológicas favorables.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23624-planted-area-weather-support-brazils-soybean-crop",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-primera-propuesta-para-revisar-la-norma-de-retirad-2026-12-31",
       "date": "2026-12-31",
@@ -62,6 +74,42 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "espana"
+    },
+    {
+      "id": "m-bangladesh-enjoys-very-good-rice-harvest-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Bangladesh prevé una cosecha de arroz muy buena en la campaña 2026-27",
+      "summary": "La previsión del FAS para Bangladesh sube hasta 37,4 millones de toneladas de arroz en la campaña 2026-27. El dato describe un buen estado de la cosecha en el país asiático.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23617-bangladesh-enjoys-very-good-rice-harvest",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-4-trends-impacting-grain-prices-in-2027-2026-12-30",
+      "date": "2026-12-30",
+      "title": "Cuatro tendencias que marcarán los precios del grano en 2027",
+      "summary": "Un análisis de mercado recomienda a los agricultores que vendan grano vigilar el clima en Sudamérica, las cifras finales de producción de EE. UU. de enero, la demanda de biocombustibles y las señales de superficie de siembra de primavera. Estos factores serían clave para definir la estrategia de precios de cara a 2027.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/marketing/4-trends-impacting-grain-prices-in-2027",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-tenemos-un-diferencial-de-calidad-y-el-reto-es-lo-2026-12-30",
+      "date": "2026-12-30",
+      "title": "El kiwi verde mantiene buena posición en la distribución pese a la llegada de nuevas variedades",
+      "summary": "El mercado del kiwi está cambiando en sus modelos de comercialización. Aun así, la variedad verde tradicional conserva una posición sólida en la distribución, y se destaca que su demanda tiende a crecer en varias cadenas comerciales.",
+      "source": "Revista Mercados",
+      "url": "https://revistamercados.com/tenemos-un-diferencial-de-calidad-y-el-reto-es-lograr-continuidad/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
     },
     {
       "id": "m-cooperativas-plantea-la-gesti-n-conjunta-de-fincas-2026-12-30",
@@ -146,6 +194,30 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "espana"
+    },
+    {
+      "id": "m-sell-your-2027-soybean-crop-in-4-steps-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Cuatro pasos para vender la cosecha de soja de 2027",
+      "summary": "El artículo propone vender la producción en tramos del 25 % y tener en cuenta las posibles caídas y subidas de precio. También plantea incorporar la propia visión del productor sobre el mercado. El objetivo es diseñar un plan completo de cosecha con potencial de beneficio.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/soybean/sell-your-2027-soybean-crop-in-4-steps",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
+    {
+      "id": "m-eu-cereal-export-value-increases-on-wheat-volumes-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Sube el valor de las exportaciones de cereales de la UE por el aumento del volumen de trigo",
+      "summary": "Entre enero y octubre, el valor total de las exportaciones de cereales de la Unión Europea creció un 9 %. El aumento se debe en buena parte a los mayores volúmenes de trigo exportados.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23615-eu-cereal-export-value-increases-on-wheat-volumes",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "europa"
     },
     {
       "id": "m-del-enfado-se-pasa-ya-a-la-acci-n-convocan-una-con-2026-12-29",
@@ -1634,78 +1706,6 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "mundo"
-    },
-    {
-      "id": "m-el-futuro-del-aguacate-exige-un-enfoque-global-y-2026-12-01",
-      "date": "2026-12-01",
-      "title": "El aguacate europeo necesita un enfoque global y más flexibilidad para crecer",
-      "summary": "El mercado europeo del aguacate aún tiene margen de crecimiento. Según Sigfrido Molina, de Sigfrido Fruit, el futuro del producto dependerá menos del volumen y más de la calidad y la fiabilidad. La empresa familiar española lleva 14 años en el sector.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897313/el-futuro-del-aguacate-exige-un-enfoque-global-y-una-mayor-flexibilidad/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-hay-producto-y-es-bueno-el-mercado-debe-valorarlo-2026-12-01",
-      "date": "2026-12-01",
-      "title": "Arranca la recolección de cítricos en Catania con buena calidad y volúmenes interesantes",
-      "summary": "Han empezado las tareas de recogida de cítricos en Catania, Italia, pese a temperaturas superiores a la media. Los responsables destacan la excelente calidad del producto y la satisfacción con el primer tramo de la campaña, y piden que el mercado valore más esa fruta.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897371/hay-producto-y-es-bueno-el-mercado-debe-valorarlo-mas/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-los-precios-de-las-naranjas-en-la-ue-caen-un-16-an-2026-12-01",
-      "date": "2026-12-01",
-      "title": "Caen un 16% los precios de la naranja en la UE por el aumento de las importaciones de cítricos",
-      "summary": "En octubre de 2026, los precios europeos de naranjas y limones bajaron frente al mismo mes del año anterior, mientras las importaciones de naranjas, pequeños cítricos y limones aumentaron. Los datos proceden del panel de seguimiento de cítricos de la Comisión Europea, actualizado el 25 de noviembre de 2026.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897897/los-precios-de-las-naranjas-en-la-ue-caen-un-16-ante-el-aumento-de-las-importaciones-de-citricos/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-espa-a-consolida-su-liderazgo-en-el-cultivo-europe-2026-12-01",
-      "date": "2026-12-01",
-      "title": "España mantiene el liderazgo europeo en producción de arándanos en la campaña 2025/2026",
-      "summary": "España siguió como primer productor de arándanos de la Unión Europea en la campaña 2025/2026, con 69.060 toneladas recogidas, según el Observatorio de Precios y Mercados andaluz. La superficie cultivada creció un 12,8% entre 2022 y 2026, con un avance interanual del 3,7%.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897898/espana-consolida-su-liderazgo-en-el-cultivo-europeo-de-arandanos/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "espana"
-    },
-    {
-      "id": "m-la-oferta-de-ajo-fresco-es-ajustada-en-ee-uu-antes-2026-12-01",
-      "date": "2026-12-01",
-      "title": "Escasez de ajo fresco en EE. UU. y precios firmes antes de la campaña argentina",
-      "summary": "La oferta de ajo fresco en Estados Unidos es limitada y los precios se sostienen. Las lluvias durante la cosecha en China han reducido las llegadas, y los tiempos de transporte marítimo desde ese país se han alargado, provocando retrasos importantes.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897914/la-oferta-de-ajo-fresco-es-ajustada-en-ee-uu-antes-de-la-temporada-argentina/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-las-exportaciones-de-fresas-griegas-crecen-a-o-tr-2026-12-01",
-      "date": "2026-12-01",
-      "title": "La campaña de fresa griega arranca antes de lo habitual con envíos a inicios de noviembre",
-      "summary": "La temporada de fresa griega ha comenzado con adelanto, y los primeros envíos llegaron a principios de noviembre, unas dos o tres semanas antes de lo normal. Según el extracto, el clima favorable del otoño en origen y la creciente profesionalización del sector explican este inicio temprano.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897967/las-exportaciones-de-fresas-griegas-crecen-ano-tras-ano/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
     }
   ]
 }

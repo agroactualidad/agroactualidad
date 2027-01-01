@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31T13:42:40+00:00",
-  "checked": "2026-12-31T13:42:40+00:00",
+  "checked": "2027-01-01T14:14:36+00:00",
   "charts": [],
   "items": [
     {
@@ -964,19 +964,6 @@
       "tag": "mercados",
       "ambito": "empresas",
       "pais": "Perú"
-    },
-    {
-      "id": "w-usda-sets-per-acre-rates-for-harvest-fuel-relief-2026-12-01",
-      "date": "2026-12-01",
-      "title": "EE. UU. fija las tarifas por acre de la ayuda al combustible para la cosecha",
-      "summary": "El USDA ha publicado las cuantías por acre del Programa de Alivio del Combustible para la Cosecha, que cubre maíz, soja, trigo, algodón y arroz. Las solicitudes se abrirán en enero.",
-      "source": "Farm Progress",
-      "url": "https://www.farmprogress.com/farm-policy/usda-sets-per-acre-rates-for-harvest-fuel-relief",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "politica",
-      "ambito": "politica",
-      "pais": "EE. UU."
     }
   ]
 }

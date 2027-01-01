@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-26T12:11:04+00:00",
-  "checked": "2026-12-31T13:42:40+00:00",
+  "updated": "2027-01-01T14:14:36+00:00",
+  "checked": "2027-01-01T14:14:36+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-isu-research-advances-maize-breeding-2026-12-29",
+      "date": "2026-12-29",
+      "title": "El ISU avanza en la mejora del maíz con edición génica",
+      "summary": "Un estudio del ISU muestra que la edición génica puede sincronizar la floración del maíz tropical y del templado. Se trata de un avance en la mejora genética de este cereal.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23614-isu-research-advances-maize-breeding",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "variedades"
+    },
     {
       "id": "i-la-demanda-de-surtidos-de-fresas-de-varios-colores-2026-12-24",
       "date": "2026-12-24",
@@ -347,18 +359,6 @@
       "source": "FreshPlaza España",
       "url": "https://www.freshplaza.es/spain/article/9897847/un-nuevo-proceso-permite-fabricar-paneles-de-automoviles-con-fibras-de-hojas-de-pina/",
       "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
-    },
-    {
-      "id": "i-new-irrigation-tech-could-boost-water-use-efficien-2026-12-01",
-      "date": "2026-12-01",
-      "title": "Investigadores del Medio Sur de EE. UU. presentan innovaciones en riego por surcos para mejorar el uso del agua",
-      "summary": "Investigadores de la región del Medio Sur de EE. UU. analizan novedades en sistemas de cultivo con riego por surcos. El objetivo es conservar las aguas subterráneas y mejorar la rentabilidad de las explotaciones.",
-      "source": "Farm Progress",
-      "url": "https://www.farmprogress.com/technology/new-irrigation-tech-could-boost-water-use-efficiency",
-      "importancia": 2,
       "status": "auto",
       "tag": "innovacion",
       "ambito": "maquinaria"
