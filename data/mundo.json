@@ -1,8 +1,21 @@
 {
-  "updated": "2026-12-31T13:42:40+00:00",
-  "checked": "2027-01-01T14:14:36+00:00",
+  "updated": "2027-01-02T12:51:01+00:00",
+  "checked": "2027-01-02T12:51:01+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "w-qu-alimentos-vigilar-la-uni-n-europea-para-contro-2026-12-31",
+      "date": "2026-12-31",
+      "title": "La UE prepara un nuevo programa de control de residuos de plaguicidas para 2027-2029",
+      "summary": "La Unión Europea aplicará desde el 1 de enero un nuevo programa comunitario de control de residuos de plaguicidas para el periodo 2027-2029. El extracto no especifica qué alimentos se vigilarán.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/que-alimentos-vigilara-la-union-europea-para-controlar-los-residuos-de-plaguicidas-en-2027/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "sanidad",
+      "ambito": "politica",
+      "pais": "UE"
+    },
     {
       "id": "w-ecuador-s-feed-industry-warns-of-corn-shortage-2026-12-30",
       "date": "2026-12-30",
@@ -41,6 +54,19 @@
       "tag": "mercados",
       "ambito": "economia",
       "pais": "EE. UU."
+    },
+    {
+      "id": "w-poland-s-bread-culture-meets-volatile-harvest-2026-12-29",
+      "date": "2026-12-29",
+      "title": "La molinería polaca recurre más al tratamiento de la harina ante cosechas poco estables",
+      "summary": "Los molineros de Polonia dependen cada vez más del tratamiento de la harina para mantener una producción constante. Lo hacen en un contexto de cosechas irregulares.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23613-polands-bread-culture-meets-volatile-harvest",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "campo",
+      "ambito": "empresas",
+      "pais": "Polonia"
     },
     {
       "id": "w-minnesota-agriculture-is-stronger-than-ever-2026-12-29",
@@ -925,45 +951,6 @@
       "tag": "mercados",
       "ambito": "empresas",
       "pais": "Israel"
-    },
-    {
-      "id": "w-china-abre-nuevas-oportunidades-a-la-fruta-extranj-2026-12-02",
-      "date": "2026-12-02",
-      "title": "China amplía el acceso y rebaja aranceles a proveedores extranjeros de fruta y apoya a sus productores",
-      "summary": "China busca mejorar la calidad de su producción frutícola y, a la vez, facilita el acceso a varios proveedores extranjeros con menores aranceles. La fruta importada tendrá que competir en un mercado interno cada vez más exigente.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9898352/china-abre-nuevas-oportunidades-a-la-fruta-extranjera-con-cambios-en-sus-politicas-comerciales/",
-      "importancia": 3,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "politica",
-      "pais": "China"
-    },
-    {
-      "id": "w-las-lluvias-dejan-manchas-internas-en-el-ajo-argen-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Las lluvias en Argentina dejan manchas internas en el ajo y aumentan el descarte",
-      "summary": "La campaña argentina de ajo entra en su fase comercial más intensa con problemas de calidad causados por el clima. Aunque las precipitaciones cesaron a tiempo para evitar daños mayores, han dejado afecciones en el interior del bulbo que elevan las pérdidas en selección.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9898488/las-lluvias-dejan-manchas-internas-en-el-ajo-argentino-y-elevan-el-descarte/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "campo",
-      "ambito": "clima",
-      "pais": "Argentina"
-    },
-    {
-      "id": "w-este-a-o-hemos-exportado-casi-un-25-menos-de-mand-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Una empresa peruana exporta un 25% menos de mandarina tras centrarse en la calidad",
-      "summary": "La compañía peruana Siembra Alta ha cerrado su campaña de exportación de mandarinas, que terminó hace unas semanas. Según su gerente general, este año las ventas al exterior han caído cerca de un cuarto, mientras la empresa ha priorizado la calidad del producto.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9898491/este-ano-hemos-exportado-casi-un-25-menos-de-mandarina-porque-nos-hemos-enfocado-mas-en-calidad/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "empresas",
-      "pais": "Perú"
     }
   ]
 }

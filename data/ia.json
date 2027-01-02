@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22T13:14:45+00:00",
-  "checked": "2027-01-01T14:14:36+00:00",
+  "checked": "2027-01-02T12:51:01+00:00",
   "charts": [],
   "items": [
     {
@@ -71,20 +71,6 @@
       "ambito": "robots",
       "origen": "europa",
       "pais": "Países Bajos"
-    },
-    {
-      "id": "a-un-robot-logra-un-92-de-xito-en-el-agarre-de-racim-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Un robot autónomo logra un 92 % de aciertos al agarrar racimos de arándanos en pruebas de campo",
-      "summary": "Investigadores del Instituto de Tecnología de Georgia han creado la startup Fructus Robotics para desarrollar un sistema autónomo de recolección de arándanos. La iniciativa busca compensar la falta de mano de obra y reducir los daños en la fruta que provoca la cosecha mecánica. En pruebas de campo, el robot alcanzó un 92 % de éxito al agarrar los racimos.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897893/un-robot-logra-un-92-de-exito-en-el-agarre-de-racimos-de-arandanos-en-pruebas-de-campo/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "robots",
-      "origen": "mundo",
-      "pais": "EE. UU."
     }
   ]
 }

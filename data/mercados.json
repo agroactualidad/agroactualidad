@@ -1,8 +1,44 @@
 {
-  "updated": "2027-01-01T14:14:36+00:00",
-  "checked": "2027-01-01T14:14:36+00:00",
+  "updated": "2027-01-02T12:51:01+00:00",
+  "checked": "2027-01-02T12:51:01+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "m-el-sector-hortofrut-cola-murciano-afronta-2027-con-2027-01-02",
+      "date": "2027-01-02",
+      "title": "Murcia afronta 2027 con la rentabilidad y el agua como retos clave para su sector hortofrutícola",
+      "summary": "Proexport calcula unas exportaciones de 3.400 millones de euros al cierre de 2026, pero advierte de que será difícil recuperar el crecimiento de los volúmenes comercializados. Los costes elevados, la incertidumbre hídrica y la mayor competencia internacional complican el escenario para el sector.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/el-sector-hortofruticola-murciano-afronta-2027-con-la-rentabilidad-y-el-agua-como-grandes-desafios/",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-el-campo-espa-ol-necesita-ya-47-c-ntimos-en-insumo-2027-01-02",
+      "date": "2027-01-02",
+      "title": "Los insumos absorben 47 céntimos de cada euro producido en el campo español, según COAG",
+      "summary": "El balance económico de COAG alerta de que el sector agrario español está perdiendo poder adquisitivo. Los ingresos por producción caen mientras suben los gastos en energía y otros medios de producción.",
+      "source": "eComercio Agrario",
+      "url": "https://ecomercioagrario.com/el-campo-espanol-necesita-ya-47-centimos-en-insumos-por-cada-euro-que-produce/",
+      "importancia": 3,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "espana"
+    },
+    {
+      "id": "m-usda-exports-unknown-buys-soybeans-2026-12-31",
+      "date": "2026-12-31",
+      "title": "El USDA registra compras de soja por compradores no identificados",
+      "summary": "Los datos de ventas de exportación del USDA recogen compras de soja a destinatarios no identificados. La información llega con el inicio de la campaña 2026-27 de maíz y soja, que arrancó el 1 de septiembre.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/marketing/flash-sales",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
+    },
     {
       "id": "m-planted-area-weather-support-brazil-s-soybean-crop-2026-12-31",
       "date": "2026-12-31",
@@ -194,6 +230,18 @@
       "status": "auto",
       "tag": "mercados",
       "ambito": "espana"
+    },
+    {
+      "id": "m-fas-brazil-s-corn-crop-area-rising-with-demand-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Brasil prevé ampliar su cosecha de maíz por la mayor rentabilidad y la demanda de etanol",
+      "summary": "Un informe de la FAS apunta a que la superficie de maíz en Brasil crece impulsada por la rentabilidad del cultivo y la demanda de etanol. Las previsiones sitúan la producción en 146 millones de toneladas.",
+      "source": "World-Grain",
+      "url": "https://www.world-grain.com/articles/23612-fas-brazils-corn-crop-area-rising-with-demand",
+      "importancia": 2,
+      "status": "auto",
+      "tag": "mercados",
+      "ambito": "mundo"
     },
     {
       "id": "m-sell-your-2027-soybean-crop-in-4-steps-2026-12-29",
@@ -1642,66 +1690,6 @@
       "summary": "La campaña australiana de mango está cobrando impulso tras un arranque lento y tardío. Sin embargo, los productores temen que los precios caigan más deprisa de lo que pueden soportar.",
       "source": "FreshPlaza España",
       "url": "https://www.freshplaza.es/spain/article/9897343/preocupan-los-precios-en-la-temporada-de-mango-australiana/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-castilla-y-le-n-publica-el-estudio-de-costes-de-pr-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Castilla y León publica un estudio de costes de la remolacha azucarera con ocho escenarios de cultivo",
-      "summary": "La Consejería de Agricultura de Castilla y León ha difundido un estudio sobre lo que cuesta producir remolacha azucarera en la comunidad. Distingue ocho escenarios según el sistema de riego y la modalidad de cultivo. Los rendimientos de referencia se sitúan entre 104,06 y 109,10 toneladas por hectárea.",
-      "source": "Agroinformación",
-      "url": "https://agroinformacion.com/castilla-y-leon-publica-el-estudio-de-costes-de-produccion-de-remolacha-azucarera-con-ocho-escenarios-segun-el-sistema-de-riego-y-tipo-de-cultivo/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "espana"
-    },
-    {
-      "id": "m-a-veces-hay-que-seleccionar-con-cuidado-pero-la-o-2026-12-02",
-      "date": "2026-12-02",
-      "title": "La oferta de cítricos en Bélgica se amplía con clementinas españolas e italianas",
-      "summary": "Un mayorista belga de frutas y hortalizas ya trabaja en plena temporada de cítricos y ha recibido las primeras clementinas españolas y variedades italianas. En las próximas semanas incorporará naranjas sanguinas y otras variedades especiales a su oferta.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897816/a-veces-hay-que-seleccionar-con-cuidado-pero-la-oferta-de-citricos-es-cada-vez-mas-amplia/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "europa"
-    },
-    {
-      "id": "m-italia-lidera-las-exportaciones-mundiales-de-manza-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Italia encabeza las exportaciones mundiales de manzana con el 17% del mercado",
-      "summary": "Italia volvió a ser el mayor exportador mundial de manzana en la campaña 2025/26, por segundo año consecutivo. Según datos de ISMEA basados en cifras del ITC, su cuota fue del 17%, por delante de Estados Unidos (14%) y China (13%).",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9898371/italia-lidera-las-exportaciones-mundiales-de-manzana-con-una-cuota-de-mercado-del-17/",
-      "importancia": 2,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-este-a-o-la-cosecha-de-mandarina-china-ha-sido-ab-2026-12-02",
-      "date": "2026-12-02",
-      "title": "La cosecha china de mandarina es abundante y las exportaciones a Rusia se intensifican en diciembre",
-      "summary": "Las exportaciones chinas a Rusia alcanzan su temporada alta en diciembre por la demanda de las fiestas de Año Nuevo. Una empresa con experiencia en ese mercado envía actualmente mandarina china y mango camboyano, y la campaña de mandarina de este año se describe como abundante.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9896943/este-ano-la-cosecha-de-mandarina-china-ha-sido-abundante/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "mercados",
-      "ambito": "mundo"
-    },
-    {
-      "id": "m-este-a-o-notamos-m-s-cautela-en-la-temporada-de-f-2026-12-02",
-      "date": "2026-12-02",
-      "title": "La temporada de fresa egipcia arranca con cautela por el clima y el stock de la campaña anterior",
-      "summary": "La nueva campaña de fresa egipcia empieza con prudencia, condicionada por el clima y por el stock que quedó de la temporada anterior. Según un responsable de la empresa EgyBerries, la fruta fresca ya llega a los mercados de exportación y las primeras partidas destinadas a congelación empiezan a salir.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9898389/este-ano-notamos-mas-cautela-en-la-temporada-de-fresas-egipcias/",
       "importancia": 2,
       "status": "auto",
       "tag": "mercados",

@@ -1,8 +1,20 @@
 {
-  "updated": "2027-01-01T14:14:36+00:00",
-  "checked": "2027-01-01T14:14:36+00:00",
+  "updated": "2027-01-02T12:51:01+00:00",
+  "checked": "2027-01-02T12:51:01+00:00",
   "charts": [],
   "items": [
+    {
+      "id": "i-more-grain-storage-means-less-time-harvesting-2026-12-29",
+      "date": "2026-12-29",
+      "title": "Un agricultor de Dakota del Sur amplía su almacenamiento de grano para acelerar la cosecha",
+      "summary": "Un agricultor de Dakota del Sur ha incorporado un nuevo sistema de manejo de grano (GSI). Según el extracto, esta mejora debería hacer que la próxima cosecha sea la más eficiente de su explotación.",
+      "source": "Farm Progress",
+      "url": "https://www.farmprogress.com/farm-operations/more-grain-storage-means-less-time-harvesting",
+      "importancia": 1,
+      "status": "auto",
+      "tag": "innovacion",
+      "ambito": "envases"
+    },
     {
       "id": "i-isu-research-advances-maize-breeding-2026-12-29",
       "date": "2026-12-29",
@@ -350,18 +362,6 @@
       "status": "auto",
       "tag": "innovacion",
       "ambito": "variedades"
-    },
-    {
-      "id": "i-un-nuevo-proceso-permite-fabricar-paneles-de-autom-2026-12-02",
-      "date": "2026-12-02",
-      "title": "Nissan y Food Reborn desarrollan paneles de carrocería con fibras obtenidas de hojas de piña",
-      "summary": "Nissan y Food Reborn han creado conjuntamente los primeros paneles exteriores de carrocería de automóviles fabricados con plástico reforzado con fibras naturales. Las fibras proceden de hojas de piña, un residuo agrícola que se aprovecha como materia prima industrial.",
-      "source": "FreshPlaza España",
-      "url": "https://www.freshplaza.es/spain/article/9897847/un-nuevo-proceso-permite-fabricar-paneles-de-automoviles-con-fibras-de-hojas-de-pina/",
-      "importancia": 1,
-      "status": "auto",
-      "tag": "innovacion",
-      "ambito": "maquinaria"
     }
   ]
 }
